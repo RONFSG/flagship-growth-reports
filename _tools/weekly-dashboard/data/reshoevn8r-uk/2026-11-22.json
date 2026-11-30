@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP (native). Refreshed 2026-12-01.",
+  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP (native). Total Sales = revenue (gross incl. VAT) to match Seller Central. Refreshed 2026-12-01.",
   "week": {
     "start": "2026-11-22",
     "end": "2026-11-28"
@@ -10,7 +10,7 @@
   },
   "current": {
     "revenue": 3097.46,
-    "productSales": 2611.39,
+    "productSales": 3097.46,
     "salesTaxes": 486.69,
     "units": 136,
     "ppcSpend": 728.11,
@@ -28,7 +28,7 @@
     "ppcClicks": 573,
     "ppcImpressions": 531746,
     "ppcOrders": 77,
-    "productSales": 2399.38
+    "productSales": 2882.24
   },
   "daily": [
     {
