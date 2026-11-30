@@ -3,22 +3,22 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 228.0,
-   "avail": 224.0,
+   "total": 215.0,
+   "avail": 206.0,
    "inbound": 0.0,
-   "wkAvg": 12.0,
-   "l30": 50.88,
+   "wkAvg": 15.0,
+   "l30": 58.0,
    "n": 1,
    "asins": [
     "B0G3T7LL5V"
    ]
   },
   "g2": {
-   "total": 102.0,
-   "avail": 141.0,
-   "inbound": 1.0,
-   "wkAvg": 8.0,
-   "l30": 35.52,
+   "total": 79.0,
+   "avail": 122.0,
+   "inbound": 0.0,
+   "wkAvg": 13.0,
+   "l30": 47.0,
    "n": 2,
    "asins": [
     "B0DSGQV1T5",
@@ -26,35 +26,35 @@
    ]
   },
   "g3": {
-   "total": 572.0,
-   "avail": 611.0,
+   "total": 556.0,
+   "avail": 536.0,
    "inbound": 0.0,
-   "wkAvg": 21.0,
-   "l30": 94.08,
+   "wkAvg": 27.0,
+   "l30": 92.0,
    "n": 8,
    "asins": [
     "B0G3TDWNYR",
     "B0GS3N2NM3",
-    "B0DSGPTRFW",
-    "B0G3T5N7YB",
     "B0DSGRTT4G",
+    "B0G3T5N7YB",
+    "B0DSGPTRFW",
     "B0G3TD92RY",
     "B0DSGRTT4G",
     "B0DSGPTRFW"
    ]
   },
   "g4": {
-   "total": 258.0,
-   "avail": 346.0,
+   "total": 249.0,
+   "avail": 333.0,
    "inbound": 0.0,
-   "wkAvg": 9.0,
-   "l30": 36.480000000000004,
+   "wkAvg": 11.0,
+   "l30": 38.0,
    "n": 8,
    "asins": [
     "B0DQMW3NKY",
-    "B0H95FVH51",
-    "B0H91128PR",
     "B0DQM4KJXS",
+    "B0H91128PR",
+    "B0H95FVH51",
     "B0DQM48GQ7",
     "B0DQM48GQ7",
     "B0DQM4KJXS",
@@ -62,11 +62,11 @@
    ]
   },
   "g5": {
-   "total": 84.0,
-   "avail": 108.0,
+   "total": 76.0,
+   "avail": 117.0,
    "inbound": 0.0,
-   "wkAvg": 2.0,
-   "l30": 10.6,
+   "wkAvg": 5.0,
+   "l30": 16.0,
    "n": 6,
    "asins": [
     "B0FWGYCLWB",
@@ -82,26 +82,47 @@
    "avail": 9.0,
    "inbound": 0.0,
    "wkAvg": 1.0,
-   "l30": 2.88,
+   "l30": 3.0,
    "n": 1,
    "asins": [
     "B0GS3NDXQ3"
    ]
   },
   "pr": {
-   "total": 0.0,
-   "avail": 0.0,
-   "inbound": 0.0,
-   "wkAvg": 0.0,
-   "l30": 0.0,
-   "n": 2,
-   "asins": [
-    "B0HHQ9ZZTB",
-    "B0HKY3WXW9"
-   ]
+   "total": 0,
+   "avail": 0,
+   "inbound": 0,
+   "wkAvg": 0,
+   "l30": 0,
+   "n": 0,
+   "asins": []
   }
  },
  "skus": [
+  {
+   "asin": "B0DSGQV1T5",
+   "sku": "YO-IYAH-06DA",
+   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12 &16oz Cans - Black",
+   "status": "Active",
+   "total": 79.0,
+   "avail": 76.0,
+   "inbound": 0.0,
+   "wkAvg": 13.0,
+   "l30": 47.0,
+   "wkLeft": 6.0
+  },
+  {
+   "asin": "B0G3TDWNYR",
+   "sku": "XG-RW1Z-JV0R",
+   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans",
+   "status": "Active",
+   "total": 45.0,
+   "avail": 44.0,
+   "inbound": 0.0,
+   "wkAvg": 5.0,
+   "l30": 16.0,
+   "wkLeft": 9.0
+  },
   {
    "asin": "B0DQMW3NKY",
    "sku": "RA-J75Y-AWW6",
@@ -115,6 +136,18 @@
    "wkLeft": 0.0
   },
   {
+   "asin": "B0FWGYCLWB",
+   "sku": "9T-EXE3-0LKY",
+   "name": "CaddyO Elegant Leather Insulated Wine Tote Chiller, This Wine Chiller Tote will\u2026",
+   "status": "Active",
+   "total": 4.0,
+   "avail": 4.0,
+   "inbound": 0.0,
+   "wkAvg": 2.0,
+   "l30": 6.0,
+   "wkLeft": 2.0
+  },
+  {
    "asin": "B0GS3NDXQ3",
    "sku": "619364107081",
    "name": "CaddyO Wrapsulator Black Regular and Purple Slim. Beverage Cooler. Gets Colder With\u2026",
@@ -123,55 +156,31 @@
    "avail": 9.0,
    "inbound": 0.0,
    "wkAvg": 1.0,
-   "l30": 2.88,
+   "l30": 3.0,
    "wkLeft": 9.0
-  },
-  {
-   "asin": "B0FWGYCLWB",
-   "sku": "9T-EXE3-0LKY",
-   "name": "CaddyO Elegant Leather Insulated Wine Tote Chiller, This Wine Chiller Tote will\u2026",
-   "status": "Active",
-   "total": 9.0,
-   "avail": 9.0,
-   "inbound": 0.0,
-   "wkAvg": 1.0,
-   "l30": 2.88,
-   "wkLeft": 9.0
-  },
-  {
-   "asin": "B0G3TDWNYR",
-   "sku": "XG-RW1Z-JV0R",
-   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans",
-   "status": "Active",
-   "total": 47.0,
-   "avail": 47.0,
-   "inbound": 0.0,
-   "wkAvg": 4.0,
-   "l30": 18.24,
-   "wkLeft": 12.0
-  },
-  {
-   "asin": "B0DSGQV1T5",
-   "sku": "YO-IYAH-06DA",
-   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12 &16oz Cans - Black",
-   "status": "Active",
-   "total": 102.0,
-   "avail": 95.0,
-   "inbound": 1.0,
-   "wkAvg": 8.0,
-   "l30": 35.52,
-   "wkLeft": 13.0
   },
   {
    "asin": "B0FY41L5SB",
    "sku": "LT-8Q1X-SD42",
    "name": "CaddyO Elegant Nylon Insulated Wine Tote Chiller. This Wine Chiller Tote will actual\u2026",
    "status": "Active",
-   "total": 13.0,
-   "avail": 13.0,
+   "total": 11.0,
+   "avail": 11.0,
    "inbound": 0.0,
-   "wkAvg": 0.0,
-   "l30": 1.92,
+   "wkAvg": 1.0,
+   "l30": 4.0,
+   "wkLeft": 11.0
+  },
+  {
+   "asin": "B0DQM4KJXS",
+   "sku": "ST-PHQW-MN3K",
+   "name": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
+   "status": "Active",
+   "total": 26.0,
+   "avail": 25.0,
+   "inbound": 0.0,
+   "wkAvg": 2.0,
+   "l30": 5.0,
    "wkLeft": 13.0
   },
   {
@@ -179,48 +188,72 @@
    "sku": "T9-SOAD-KPHO",
    "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Blue",
    "status": "Active",
-   "total": 228.0,
-   "avail": 224.0,
+   "total": 215.0,
+   "avail": 206.0,
    "inbound": 0.0,
-   "wkAvg": 12.0,
-   "l30": 50.88,
-   "wkLeft": 19.0
+   "wkAvg": 15.0,
+   "l30": 58.0,
+   "wkLeft": 14.0
   },
   {
    "asin": "B0GS3N2NM3",
    "sku": "619364093353",
    "name": "CaddyO Wrapsulator Insulated Can Cooler Sleeve for 12 & 16 oz Cans, Regular",
    "status": "Active",
-   "total": 39.0,
-   "avail": 38.0,
+   "total": 35.0,
+   "avail": 28.0,
    "inbound": 0.0,
    "wkAvg": 2.0,
-   "l30": 8.64,
-   "wkLeft": 20.0
-  },
-  {
-   "asin": "B0H95FVH51",
-   "sku": "634607066505",
-   "name": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
-   "status": "Active",
-   "total": 76.0,
-   "avail": 76.0,
-   "inbound": 0.0,
-   "wkAvg": 3.0,
-   "l30": 11.52,
-   "wkLeft": 25.0
+   "l30": 6.0,
+   "wkLeft": 18.0
   },
   {
    "asin": "B0H91128PR",
    "sku": "634607366353",
    "name": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
    "status": "Active",
-   "total": 79.0,
-   "avail": 78.0,
+   "total": 77.0,
+   "avail": 76.0,
+   "inbound": 0.0,
+   "wkAvg": 4.0,
+   "l30": 14.0,
+   "wkLeft": 19.0
+  },
+  {
+   "asin": "B0DSGRTT4G",
+   "sku": "QL-QWBL-0LY2",
+   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Camo",
+   "status": "Active",
+   "total": 75.0,
+   "avail": 75.0,
+   "inbound": 0.0,
+   "wkAvg": 4.0,
+   "l30": 14.0,
+   "wkLeft": 19.0
+  },
+  {
+   "asin": "B0G3T5N7YB",
+   "sku": "3A-1HW9-DYZZ",
+   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans",
+   "status": "Active",
+   "total": 222.0,
+   "avail": 192.0,
+   "inbound": 0.0,
+   "wkAvg": 10.0,
+   "l30": 37.0,
+   "wkLeft": 22.0
+  },
+  {
+   "asin": "B0H95FVH51",
+   "sku": "634607066505",
+   "name": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
+   "status": "Active",
+   "total": 73.0,
+   "avail": 72.0,
    "inbound": 0.0,
    "wkAvg": 3.0,
-   "l30": 12.48,
-   "wkLeft": 26.0
+   "l30": 11.0,
+   "wkLeft": 24.0
   },
   {
    "asin": "B0DSGPTRFW",
@@ -228,83 +261,47 @@
    "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Grey",
    "status": "Active",
    "total": 52.0,
-   "avail": 51.0,
+   "avail": 28.0,
    "inbound": 0.0,
    "wkAvg": 2.0,
-   "l30": 9.6,
+   "l30": 7.0,
    "wkLeft": 26.0
-  },
-  {
-   "asin": "B0DQM4KJXS",
-   "sku": "ST-PHQW-MN3K",
-   "name": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
-   "status": "Active",
-   "total": 27.0,
-   "avail": 27.0,
-   "inbound": 0.0,
-   "wkAvg": 1.0,
-   "l30": 4.8,
-   "wkLeft": 27.0
-  },
-  {
-   "asin": "B0G3T5N7YB",
-   "sku": "3A-1HW9-DYZZ",
-   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans",
-   "status": "Active",
-   "total": 228.0,
-   "avail": 227.0,
-   "inbound": 0.0,
-   "wkAvg": 8.0,
-   "l30": 34.56,
-   "wkLeft": 29.0
-  },
-  {
-   "asin": "B0DQM48GQ7",
-   "sku": "63-X2TE-ZAVZ",
-   "name": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
-   "status": "Active",
-   "total": 76.0,
-   "avail": 75.0,
-   "inbound": 0.0,
-   "wkAvg": 2.0,
-   "l30": 7.68,
-   "wkLeft": 38.0
-  },
-  {
-   "asin": "B0DSGRTT4G",
-   "sku": "QL-QWBL-0LY2",
-   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Camo",
-   "status": "Active",
-   "total": 78.0,
-   "avail": 77.0,
-   "inbound": 0.0,
-   "wkAvg": 2.0,
-   "l30": 10.56,
-   "wkLeft": 39.0
-  },
-  {
-   "asin": "B0G3TD92RY",
-   "sku": "ZT-GNV1-3A2R",
-   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Red",
-   "status": "Active",
-   "total": 128.0,
-   "avail": 128.0,
-   "inbound": 0.0,
-   "wkAvg": 3.0,
-   "l30": 12.48,
-   "wkLeft": 43.0
   },
   {
    "asin": "B0FY3ZJHM8",
    "sku": "PU-SXNY-CNH5",
    "name": "CaddyO Black Insulated Nylon Dual Travel Tote bag with 2 Iceless Chillers",
    "status": "Active",
-   "total": 62.0,
-   "avail": 44.0,
+   "total": 61.0,
+   "avail": 60.0,
    "inbound": 0.0,
-   "wkAvg": 1.0,
-   "l30": 4.8,
-   "wkLeft": 62.0
+   "wkAvg": 2.0,
+   "l30": 6.0,
+   "wkLeft": 31.0
+  },
+  {
+   "asin": "B0G3TD92RY",
+   "sku": "ZT-GNV1-3A2R",
+   "name": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Red",
+   "status": "Active",
+   "total": 127.0,
+   "avail": 126.0,
+   "inbound": 0.0,
+   "wkAvg": 4.0,
+   "l30": 12.0,
+   "wkLeft": 32.0
+  },
+  {
+   "asin": "B0DQM48GQ7",
+   "sku": "63-X2TE-ZAVZ",
+   "name": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
+   "status": "Active",
+   "total": 73.0,
+   "avail": 70.0,
+   "inbound": 0.0,
+   "wkAvg": 2.0,
+   "l30": 8.0,
+   "wkLeft": 37.0
   },
   {
    "asin": "B0DQM48GQ7",
@@ -399,7 +396,7 @@
    "avail": 0.0,
    "inbound": 0.0,
    "wkAvg": 0.0,
-   "l30": 1.0,
+   "l30": 0.0,
    "wkLeft": 0.0
   },
   {
@@ -413,35 +410,19 @@
    "wkAvg": 0.0,
    "l30": 0.0,
    "wkLeft": 0.0
-  },
-  {
-   "asin": "B0HHQ9ZZTB",
-   "sku": "WineTotes - Parent",
-   "name": "CaddyO Elegant Nylon Insulated Wine Tote Chiller, Travel Drink and Cooler Bag, Cork\u2026",
-   "status": "Incomplete",
-   "total": 0.0,
-   "avail": 0.0,
-   "inbound": 0.0,
-   "wkAvg": 0.0,
-   "l30": 0.0,
-   "wkLeft": 0.0
-  },
-  {
-   "asin": "B0HKY3WXW9",
-   "sku": "iCube Wrapsulator - Parent",
-   "name": "CaddyO Wrapsulator Black. Beverage Cooler. Gets Colder With Every Sip. Rapid Beverage\u2026",
-   "status": "Incomplete",
-   "total": 0.0,
-   "avail": 0.0,
-   "inbound": 0.0,
-   "wkAvg": 0.0,
-   "l30": 0.0,
-   "wkLeft": 0.0
   }
  ],
- "po": [],
- "unmapped": [
-  "B0HHQ9ZZTB",
-  "B0HKY3WXW9"
- ]
+ "po": [
+  [
+   "CaddyO Wrapsulator Insulated Can Cooler for Regular 12 &16oz Cans - Black ASIN: B0DSGQV1T5 \u00b7 SKU: YO-IYAH-06DA",
+   "\u2014",
+   "96"
+  ],
+  [
+   "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans ASIN: B0G3TDWNYR \u00b7 SKU: XG-RW1Z-JV0R",
+   "\u2014",
+   "48"
+  ]
+ ],
+ "unmapped": []
 }

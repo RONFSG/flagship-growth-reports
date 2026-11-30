@@ -1,0 +1,363 @@
+{
+ "_source": "Sellerise MCP, account CaddyO, marketplace US, pulled 2026-11-30 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 2 – 8",
+   "revenue": 2076.29,
+   "units": 69,
+   "orders": 63,
+   "impressions": 582320,
+   "clicks": 1548,
+   "refundUnits": 2,
+   "refundRate": 3.17,
+   "spend": 2195.27,
+   "adSales": 1560.45,
+   "acos": 140.68,
+   "tacos": 105.73
+  },
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 1614.53,
+   "units": 53,
+   "orders": 50,
+   "impressions": 196323,
+   "clicks": 599,
+   "refundUnits": 7,
+   "refundRate": 14.0,
+   "spend": 774.25,
+   "adSales": 1131.2,
+   "acos": 68.45,
+   "tacos": 47.96
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 2304.74,
+   "units": 80,
+   "orders": 69,
+   "impressions": 117941,
+   "clicks": 490,
+   "refundUnits": 3,
+   "refundRate": 4.35,
+   "spend": 620.77,
+   "adSales": 1414.85,
+   "acos": 43.88,
+   "tacos": 26.93
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 4117.87,
+   "units": 159,
+   "orders": 140,
+   "impressions": 156820,
+   "clicks": 713,
+   "refundUnits": 3,
+   "refundRate": 2.14,
+   "spend": 1043.87,
+   "adSales": 2194.33,
+   "acos": 47.57,
+   "tacos": 25.35,
+   "net": 395.74,
+   "refunds": 94.78,
+   "adOrders": 71,
+   "cpc": 1.46,
+   "cvr": 9.96
+  }
+ ],
+ "mtd": {
+  "through": "2026-11-29",
+  "days": 29,
+  "revenue": 10331.61,
+  "units": 369,
+  "orders": 328,
+  "spend": 4792.4,
+  "adSales": 6445.58,
+  "acos": 74.35,
+  "tacos": 46.39,
+  "refundRate": 4.57
+ },
+ "mtdLY": {
+  "revenue": 1615.27,
+  "units": 62,
+  "orders": 45,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 2.22
+ },
+ "daily": [
+  [
+   "2026-11-16",
+   260.24,
+   85.46,
+   219.8,
+   4,
+   2
+  ],
+  [
+   "2026-11-17",
+   392.39,
+   86.18,
+   126.8,
+   9,
+   4
+  ],
+  [
+   "2026-11-18",
+   273.62,
+   69.69,
+   202.65,
+   8,
+   7
+  ],
+  [
+   "2026-11-19",
+   396.92,
+   81.43,
+   195.39,
+   13,
+   7
+  ],
+  [
+   "2026-11-20",
+   418.1,
+   78.1,
+   110.09,
+   15,
+   4
+  ],
+  [
+   "2026-11-21",
+   71.27,
+   102.52,
+   151.97,
+   3,
+   3
+  ],
+  [
+   "2026-11-22",
+   492.2,
+   117.39,
+   408.15,
+   17,
+   12
+  ],
+  [
+   "2026-11-23",
+   352.71,
+   116.77,
+   353.48,
+   14,
+   11
+  ],
+  [
+   "2026-11-24",
+   595.11,
+   112.23,
+   344.48,
+   21,
+   12
+  ],
+  [
+   "2026-11-25",
+   422.35,
+   98.33,
+   198.47,
+   13,
+   6
+  ],
+  [
+   "2026-11-26",
+   810.37,
+   125.18,
+   521.04,
+   27,
+   16
+  ],
+  [
+   "2026-11-27",
+   1127.03,
+   185.93,
+   472.02,
+   36,
+   16
+  ],
+  [
+   "2026-11-28",
+   423.66,
+   175.08,
+   162.3,
+   14,
+   5
+  ],
+  [
+   "2026-11-29",
+   386.64,
+   230.35,
+   142.54,
+   15,
+   5
+  ]
+ ],
+ "searchTerms": {
+  "total": 242,
+  "winners": 7,
+  "harvest": 3,
+  "negative": 1,
+  "noPurchase": 1,
+  "rows": [
+   [
+    "icube wrapsulator",
+    "SP",
+    764,
+    7,
+    5,
+    19.41,
+    130.26
+   ],
+   [
+    "caddy o wine carrier",
+    "SB",
+    0,
+    0,
+    1,
+    0,
+    39.95
+   ]
+  ],
+  "category": [
+   [
+    "the fridge freezable drink cooler",
+    "SP",
+    782,
+    16,
+    8,
+    14.92,
+    347.9
+   ],
+   [
+    "cooler bag",
+    "SB",
+    20,
+    2,
+    2,
+    3.57,
+    112.38
+   ],
+   [
+    "rabbit insulated wine tote gift",
+    "SB",
+    2,
+    1,
+    1,
+    1.22,
+    89.92
+   ],
+   [
+    "leather liquor bag",
+    "SB",
+    1,
+    1,
+    1,
+    1.32,
+    89.92
+   ],
+   [
+    "wine carrier bag",
+    "SP",
+    80,
+    5,
+    2,
+    10.55,
+    74.92
+   ]
+  ]
+ },
+ "targets": {
+  "total": 84,
+  "winners": 15,
+  "needsAttention": 20,
+  "highAcos": 5,
+  "noSales": 6,
+  "lowCtr": 9,
+  "rows": [
+   [
+    "can coolers",
+    "Phrase",
+    "Category",
+    89.75,
+    21.71,
+    413.4,
+    52,
+    1
+   ],
+   [
+    "can cooler (SB)",
+    "Phrase",
+    "Category",
+    88.9,
+    65.13,
+    136.5,
+    42,
+    3
+   ],
+   [
+    "wine bag",
+    "Phrase",
+    "Category",
+    46.93,
+    0,
+    null,
+    27,
+    0
+   ],
+   [
+    "freezable can coolers koozies (SB)",
+    "Exact",
+    "Category",
+    33.13,
+    21.71,
+    152.6,
+    19,
+    1
+   ],
+   [
+    "bottle caddy bag whiskey",
+    "Broad",
+    "Category",
+    26.62,
+    0,
+    null,
+    9,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "currentAvgRating": 3.5,
+  "periodReviews": 0,
+  "negative": 0,
+  "note": "listing rating signals 4.1 (Wrapsulator sleeve family), 3.5 (Wrapsulator regular family) and 4.6 (wine/travel tote family); no reviews dated in the last 90 days"
+ },
+ "alerts": {
+  "total": 103,
+  "actionable": 3,
+  "critical": 2,
+  "warning": 1,
+  "byType": {
+   "Bullets": 27,
+   "Title": 17,
+   "Listing images": 15,
+   "Brand": 13,
+   "Listing price": 12,
+   "Inactive": 4,
+   "Title differentiation": 4,
+   "Buy Box gained": 4,
+   "Reimbursable units": 3,
+   "Buy Box lost": 2,
+   "Low stock": 1,
+   "Rating star gain": 1
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_week": "2026-11-23 to 2026-11-29 (Week 48). Written fresh from this week's numbers.",
+ "week_story": ["Sales rose 78.7% to $4,118 on 159 units (80 the week before) and 140 orders.", "Black Friday was the best day at $1,127; Thanksgiving added $810.", "Blue Regular rose 134% to $1,091; the Black travel tote jumped to $468 from $80."],
+ "refunds_title": "Refunds stayed low",
+ "refunds": ["Refunds were $95 (3 units, 2.14% rate) vs $69 (3 units, 4.35%) last week.", "Net payout rose to $396 from $144."],
+ "pacing_reco": "November is at $10,332 through Nov 29, pacing to about $10,688 vs October's $8,061 and $1,711 last November. Hold Cyber Monday spend, then trim weekend bids.",
+ "ads_context": ["Ad spend rose 68.2% to $1,044; ad sales rose 55.1% to $2,194.", "ACoS went from 43.9% to 47.6%; TACoS improved from 26.9% to 25.4%."],
+ "ads_strategy": ["Branded keywords: $208 for $546 (38.1% ACoS), up from $48 of spend.", "Category keywords: $483 for $792 (60.9%). Auto: $282 for $612 (46.1%).", "Brand video (SBV): $198 for $174 (114.1%)."],
+ "bid_moves": ["Lower “can coolers” phrase: $90 for $22, 1 order from 52 clicks.", "Negate or pause “wine bag” phrase: $47, 27 clicks, 0 sales.", "Raise “the fridge freezable drink cooler” exact ($15 for $348) and “icube wrapsulator” exact ($17 for $130)."],
+ "coupons": ["This week: 0 coupon orders (12 last week)."],
+ "promotions": ["This week: 0 promotion orders and $0 in discounts (vs 9 and $71 last week)."],
+ "events": ["Black Friday / Cyber Monday: Nov 27 – Nov 30.", "Fri Nov 27 sold $1,127 on 36 orders.", "Sat–Sun spent $405 on ads for $305 in ad sales."],
+ "reviews_title": "Few review signals",
+ "reviews_body": ["Listing ratings: 4.1 (sleeve family), 3.5 (Regular family), 4.6 (wine & travel totes).", "No reviews dated in the last 90 days."],
+ "reviews_reco": ["Ask for reviews on the holiday orders (140 this week).", "Set up review tracking for every CaddyO ASIN."],
+ "recommendations": [
+  ["Inventory", "Restock the leather wine tote: 4 units left, 0 inbound, about 2 weeks of cover; Sellerise flagged a lost Buy Box on Nov 30.", "Account team", "This week"],
+  ["Ads", "Cut the “can coolers” phrase bid ($90 for $22, 413% ACoS).", "Ads team", "Today"],
+  ["Ads", "Negate or pause “wine bag” phrase: $47 spend, 0 sales.", "Ads team", "Today"],
+  ["Ads", "Raise bids on “the fridge freezable drink cooler” exact (4.3% ACoS) and “icube wrapsulator” exact (13.0%).", "Ads team", "This week"],
+  ["Ads", "Review the Blue SBV phrase campaign: $123 for $87 (141% ACoS).", "Ads team", "This week"],
+  ["Ads", "Add “cooler bag” and “wine carrier with glasses” as exact keywords (2 orders each).", "Ads team", "This week"],
+  ["Promotions", "Plan December coupons: none ran this week.", "Account team", "By Dec 4"]
+ ],
+ "position": ["Sales rose 78.7% to $4,118 and orders doubled to 140.", "Net payout is $396 (from $144); TACoS is 25.4%."],
+ "next_steps": ["Restock the leather wine tote.", "Trim the no-sale phrase terms.", "Push the exact-match winners.", "Plan December coupons."],
+ "data_ask": ["Inventory sheet with a readable date.", "Leather tote inbound plan.", "COGS per item in Sellerise.", "Review tracking for all ASINs."]
+}
