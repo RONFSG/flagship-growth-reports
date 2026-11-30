@@ -1,0 +1,71 @@
+{
+ "_week": "2026-11-23 to 2026-11-29 (Week 48). Written from this week's numbers.",
+ "week_story": [
+  "Revenue rose 8% to $13,457 and orders rose 16% to 848. Monday was the best day ($2,196); Black Friday brought no extra lift ($1,966) and Saturday was the low ($1,429). Variety 12 Pack $6,373 (+23%), Kolsch $858 (+20%), Hazy IPA $2,364 (+13%); West Coast IPA fell 56% to $590 while out of stock."
+ ],
+ "refunds_title": "Refunds steady at 1.1%",
+ "refunds": [
+  "Refund money was $120.71 (9 units) vs $92.77 last week; the refund rate stayed low at 1.06%."
+ ],
+ "pacing_reco": "November is at $35,702 through Nov 29, averaging $1,231 a day; it lands near $36,933, about 53% above October's $24,197. Keep stock on the Variety Pack and Hazy IPA into December.",
+ "ads_context": [
+  "Ad spend rose 29% to $1,552 and ad sales rose 24% to $3,521, so ACoS edged up to 44.1% from 42.5%; TACoS 11.5% vs 9.6%.",
+  "Each ad dollar returned $2.27 vs $2.36. Ads drove about 1 in 4 units."
+ ],
+ "ads_strategy": [
+  "Category keywords: $1,304 for $2,444 (53.3% ACoS), 172 orders. Branded: $147 for $806 (18.2%), 41 orders.",
+  "Remarketing spent $29.77 and Sponsored Display $33.78 with no sales."
+ ],
+ "bid_moves": [
+  "Lower bids on SP “non alcoholic beer” phrase ($89.34 for $78.55) and the Variety SKW “non alcoholic beer” exact ($50.40 for $17.39).",
+  "Fund branded exact on the Variety Pack: $45.97 returned $295.63 (15.5% ACoS)."
+ ],
+ "coupons": [
+  "This week: 0 coupon orders (77 last week).",
+  "November to date (Nov 1–29): 191 coupon orders.",
+  "No coupon ran over Black Friday weekend."
+ ],
+ "promotions": [
+  "This week: 104 promotion orders and $229.53 in promotional discounts (vs $605.13 last week).",
+  "Subscribe & Save orders: 119 this week (91 last week)."
+ ],
+ "events": [
+  "Black Friday – Sunday (Nov 27–29) averaged $1,729 a day, below Monday–Thursday.",
+  "Sellerise shows 0 FBA stock for West Coast IPA and Cherry Blossom.",
+  "Buy Box lost alerts hit Mexican Cerveza, Hazy IPA and Cherry Blossom on Nov 30."
+ ],
+ "reviews_title": "Little review data in Sellerise",
+ "reviews_body": [
+  "Sellerise has a review signal for one product only: Hazy IPA, rated 4.3, with no new or negative reviews in the last 90 days.",
+  "The other products return no review records, so ratings per product can't be shown yet."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for every RationAle ASIN in Sellerise (or pull Amazon's Customer Reviews report).",
+  "After two weeks of higher orders, check new reviews on the Variety 12 Pack and Hazy IPA."
+ ],
+ "recommendations": [
+  ["Inventory", "Restock West Coast IPA and Cherry Blossom: Sellerise shows 0 FBA stock for both.", "Inventory team", "This week"],
+  ["Account", "Check the Buy Box losses on Mexican Cerveza, Hazy IPA and Cherry Blossom (9 alerts in 30 days).", "Account team", "Today"],
+  ["Ads", "Lower bids on SP “non alcoholic beer” phrase (113.7% ACoS) and “non alcoholic beers” exact on Mexican Cerveza (82.7%).", "Ads team", "This week"],
+  ["Ads", "Raise budget on branded winners: Variety exact ($45.97 for $295.63) and Mexican Cerveza phrase ($11.94 for $177.13).", "Ads team", "This week"],
+  ["Ads", "Harvest the 6 exact-keyword candidates, e.g. “mock beer”, “rationale na beer”, “non alcoholic beer corona”.", "Ads team", "This week"],
+  ["Ads", "Cut no-sale spend ($66.47 across 12 campaigns), incl. remarketing ($29.77, $0 sales).", "Ads team", "This week"],
+  ["Marketing", "Bring back a coupon: 0 coupon orders this week vs 77 the week before.", "Account team", "By Dec 4"]
+ ],
+ "position": [
+  "November is at $35,702 through Nov 29, already above October's $24,197.",
+  "Sales grew again (+8%), but ads cost more: ACoS 44.1%, TACoS 11.5%."
+ ],
+ "next_steps": [
+  "Restock West Coast IPA and Cherry Blossom.",
+  "Fix the Buy Box losses.",
+  "Trim high-ACoS bids; fund branded winners.",
+  "Restart a coupon for December."
+ ],
+ "data_ask": [
+  "Inventory sheet with an as-of date.",
+  "West Coast IPA and Cherry Blossom restock dates.",
+  "December deal and coupon plan.",
+  "Search Query Performance (not loaded in Sellerise for this week)."
+ ]
+}
