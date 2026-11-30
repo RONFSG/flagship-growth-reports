@@ -1,0 +1,72 @@
+{
+  "_week": "2026-11-23 to 2026-11-29 (Week 48). Written from this week's numbers; rewrite every key each Monday.",
+  "week_story": [
+    "Black Friday week: sales rose 16.9% to £3,356 on 148 units (122 last week). The Essential Kit grew 55% to £1,122, the Shoe Cleaner Kit 28% to £890 and the 8oz solution to £315 from £113.",
+    "Waterproof Spray sold nothing (£228 last week) and Shoe Trees fell to £17 from £122: both are short at FBA."
+  ],
+  "refunds_title": "Refunds steady",
+  "refunds": [
+    "Refunds were £83 on 5 units (3.4% refund rate) vs £68 last week."
+  ],
+  "pacing_reco": "November is £10,951 through Nov 29 (£378 a day), on pace for about £11.3K, in line with October (£11,293) and 3.6% ahead of the same days last year (£10,574, when no ads ran).",
+  "ads_context": [
+    "Ad spend fell 13% to £777 while ad sales held at £1,500, so ACoS improved to 51.8% (57.7%) and TACoS to 23.1% (31.2%).",
+    "Sunday was the costliest ad day: £187 for £260 in ad sales."
+  ],
+  "ads_strategy": [
+    "Branded keywords: £94 for £350 in sales, 21 orders (26.9% ACoS).",
+    "Category keywords: £502 for £624, 32 orders (80.4% ACoS). 44 campaigns spent £178 with no sales."
+  ],
+  "bid_moves": [
+    "Pause “shoe trees” (phrase): £35 for £15 while Shoe Trees have 0 units available.",
+    "Cut the Dry Suede Kit broad category campaign: £63 for £53 (118% ACoS).",
+    "Negate the misspelt “reshoe8vor” brand term: £13, 12 clicks, no sales."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders.",
+    "No coupon ran over Black Friday; sales still grew 17%."
+  ],
+  "promotions": [
+    "This week: 31 promotion orders, £42 in promotional discounts (£29 last week).",
+    "Black Friday itself brought £471 in sales."
+  ],
+  "events": [
+    "Cyber Monday: Mon Nov 30.",
+    "Next: Christmas delivery cut-off and Boxing Day deals; dates to confirm with the account team.",
+    "Priority: restock Shoe Trees and Waterproof Spray before December."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for the Reshoevn8r UK products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for the UK account in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Sellerise shows 6 critical and 9 warning alerts in the last 30 days, incl. Buy Box, dimensions and suppression: check them."
+  ],
+  "recommendations": [
+    ["Inventory", "Shoe Trees have 0 available and Waterproof Spray 11 (1.1 weeks): confirm the inbound check-in dates.", "Account team", "Today"],
+    ["Ads", "Pause “shoe trees” phrase and other Shoe Tree ads until stock is live.", "Ads team", "Today"],
+    ["Ads", "Cut the Dry Suede Kit broad category campaign (£63 for £53) and “sneaker cleaning kit” exact (£37 for £43).", "Ads team", "This week"],
+    ["Ads", "Review the 44 no-sale campaigns (£178); negate “reshoe8vor” and trim Sunday bids.", "Ads team", "This week"],
+    ["Ads", "Add budget to the Sponsored Brands brand campaign: “reshoev8r” phrase made £113 on £11.", "Ads team", "This week"],
+    ["Promotions", "Plan a December coupon on the Essential and Shoe Cleaner Kits; none ran over Black Friday.", "Account team", "This week"],
+    ["Account health", "Clear the Buy Box, dimensions and suppression alerts; turn on review tracking.", "Account team", "This week"]
+  ],
+  "position": [
+    "November is £10,951 through Nov 29, 3.6% ahead of the same days last year.",
+    "Sales rose 16.9% to £3,356 on 13% less ad spend; TACoS fell to 23.1%."
+  ],
+  "next_steps": [
+    "Restock Shoe Trees and Waterproof Spray.",
+    "Pause ads on out-of-stock items.",
+    "Cut high-ACoS category spend.",
+    "Plan a December coupon."
+  ],
+  "data_ask": [
+    "Shoe Trees and Waterproof Spray inbound ETAs.",
+    "December deal and coupon plan.",
+    "Review tracking turned on in Sellerise.",
+    "Christmas delivery cut-off dates."
+  ]
+}
