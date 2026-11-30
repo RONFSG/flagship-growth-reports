@@ -1,0 +1,193 @@
+{
+  "_source": "Sellerise MCP, account TokenWorks, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "week": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "prevWeek": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "current": {
+    "revenue": 42828.7,
+    "salesTaxes": 2780.72,
+    "units": 55,
+    "ppcSpend": 645.13,
+    "ppcSales": 7143,
+    "ppcClicks": 264,
+    "ppcImpressions": 92200,
+    "ppcOrders": 9,
+    "productSales": 40026
+  },
+  "prev": {
+    "revenue": 20411.03,
+    "salesTaxes": 1505.9,
+    "units": 23,
+    "ppcSpend": 734.93,
+    "ppcSales": 9333.5,
+    "ppcClicks": 462,
+    "ppcImpressions": 137208,
+    "ppcOrders": 10,
+    "productSales": 18861.17
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "revenue": 4146.67,
+      "salesTaxes": 267.67,
+      "productSales": 3879
+    },
+    {
+      "date": "2026-11-23",
+      "revenue": 7893.55,
+      "salesTaxes": 508.56,
+      "productSales": 7374
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 4078.82,
+      "salesTaxes": 300.82,
+      "productSales": 3778
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 7625.68,
+      "salesTaxes": 461.68,
+      "productSales": 7164
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 6147.91,
+      "salesTaxes": 575.91,
+      "productSales": 5572
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 7705.61,
+      "salesTaxes": 331.61,
+      "productSales": 7374
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 5230.46,
+      "salesTaxes": 334.47,
+      "productSales": 4885
+    }
+  ],
+  "products": [
+    {
+      "asin": "B01N21V0IA",
+      "title": "IDVisor Smart V2 ID Scanner - Drivers License and Passport Age Verification & Customer Management + Charger Cradle, Han…",
+      "cur": {
+        "revenue": 25750.29,
+        "salesTaxes": 1848.31,
+        "units": 30,
+        "sessions": 315,
+        "productSales": 23880
+      },
+      "prev": {
+        "revenue": 15347.93,
+        "salesTaxes": 1110.8,
+        "units": 16,
+        "sessions": 287,
+        "productSales": 14193.17
+      }
+    },
+    {
+      "asin": "B078SFGLDL",
+      "title": "IDVisor Smart Plus ID Scanner - Drivers License and Passport Age Verification & Customer Management - Extra Large 5\" LC…",
+      "cur": {
+        "revenue": 10979.23,
+        "salesTaxes": 631.23,
+        "units": 12,
+        "sessions": 69,
+        "productSales": 10348
+      },
+      "prev": {
+        "revenue": 3019.93,
+        "salesTaxes": 233.93,
+        "units": 3,
+        "sessions": 73,
+        "productSales": 2786
+      }
+    },
+    {
+      "asin": "B01N1373F6",
+      "title": "AgeVisor Mini Countertop ID Scanner – Fast & Reliable Age Verification, Compact Design, for Bars, Retail, Nightclubs, a…",
+      "cur": {
+        "revenue": 2908.58,
+        "salesTaxes": 128.58,
+        "units": 4,
+        "sessions": 72,
+        "productSales": 2780
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 75,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HP28RG49",
+      "title": "IDVisor Smart V3 Drivers License and Passport Age Verification ID Scanner",
+      "cur": {
+        "revenue": 2774.29,
+        "salesTaxes": 146.29,
+        "units": 3,
+        "sessions": 17,
+        "productSales": 2628
+      },
+      "prev": {
+        "revenue": 1901.14,
+        "salesTaxes": 149.14,
+        "units": 2,
+        "sessions": 18,
+        "productSales": 1752
+      }
+    },
+    {
+      "asin": "B0B1QVDHYL",
+      "title": "IDVisor Smart V2 ID Scanner Charging Cradle",
+      "cur": {
+        "revenue": 416.31,
+        "salesTaxes": 26.31,
+        "units": 6,
+        "sessions": 8,
+        "productSales": 390
+      },
+      "prev": {
+        "revenue": 142.03,
+        "salesTaxes": 12.03,
+        "units": 2,
+        "sessions": 8,
+        "productSales": 130
+      }
+    },
+    {
+      "asin": "B0B1NY6KS5",
+      "title": "TokenWorks IDVisor Smart Plus ID Scanner Battery",
+      "cur": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 4,
+        "productSales": 0
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Total sales more than doubled to $40,026 (+112.2% WoW) on 55 units, powered by organic revenue jumping +245.1% to $32,883. The IDVisor Smart V2 led at $23,880 (+68.2%) with units up +87.5% to 30 and conversion rising to 9.5%, while the IDVisor Smart Plus surged to $10,348 (+271.4%) on a 17.4% conversion rate. Monday, Nov 23 and Black Friday, Nov 27 tied as peak days at $7,374 each.",
+    "**Metrics to Watch —** PPC revenue eased to $7,143 (-23.5%), primarily driven by a deliberate trim in ad spend to $645 (prior $734) — an efficiency-driven move that organic growth more than covered. Sessions dipped slightly on the AgeVisor Mini (72, -4.0%) and IDVisor Smart V3 (17, -5.6%), yet the Smart V3 still grew to $2,628 (+50.0%) on a 17.6% conversion rate. We are focused on widening traffic to the Smart V3 and AgeVisor Mini to build on that conversion strength.",
+    "**Ad Spend Efficiency —** TACoS improved to 1.6% from 3.90%, so advertising now takes a far smaller share of a much larger sales base. ROAS remained strong at 11.07x (prior 12.70x) with ACOS at 9.0%, a 0.29% ad CTR and a 3.41% ad conversion rate. We are refreshing ad creative to raise CTR and tightening search terms to lift ad conversion and push ROAS back toward 12.70x.",
+    "**Actions This Week —** Extend Sponsored Products coverage to the IDVisor Smart Plus and IDVisor Smart V3, whose 17.4% and 17.6% conversion rates make them the most efficient places to add spend. Keep the IDVisor Smart V2 fully supported to hold its 30-unit pace and 9.5% conversion. Test new ad creative to lift the 0.29% ad CTR while keeping ACOS near 9.0%."
+  ]
+}
