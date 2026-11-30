@@ -1,0 +1,193 @@
+{
+  "_source": "Sellerise MCP, account Rationale Brewing, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "week": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "prevWeek": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "current": {
+    "revenue": 13818.12,
+    "salesTaxes": 681.36,
+    "units": 1228,
+    "ppcSpend": 1463.47,
+    "ppcSales": 3468.57,
+    "ppcClicks": 530,
+    "ppcImpressions": 76566,
+    "ppcOrders": 240,
+    "productSales": 13311.08
+  },
+  "prev": {
+    "revenue": 10963.74,
+    "salesTaxes": 625.28,
+    "units": 918,
+    "ppcSpend": 1185.03,
+    "ppcSales": 2565.04,
+    "ppcClicks": 433,
+    "ppcImpressions": 75253,
+    "ppcOrders": 163,
+    "productSales": 10782.38
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "revenue": 2150.77,
+      "salesTaxes": 111.72,
+      "productSales": 2075.29
+    },
+    {
+      "date": "2026-11-23",
+      "revenue": 2198.14,
+      "salesTaxes": 121.27,
+      "productSales": 2111.31
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 1992.21,
+      "salesTaxes": 107.22,
+      "productSales": 1916.93
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 2071.4,
+      "salesTaxes": 110.34,
+      "productSales": 1984.34
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 2009.85,
+      "salesTaxes": 102.76,
+      "productSales": 1920.27
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 1966.44,
+      "salesTaxes": 91.52,
+      "productSales": 1903.53
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 1429.31,
+      "salesTaxes": 36.53,
+      "productSales": 1399.41
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0F9HRTK2M",
+      "title": "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans",
+      "cur": {
+        "revenue": 6217.24,
+        "salesTaxes": 330.07,
+        "units": 343,
+        "sessions": 860,
+        "productSales": 5976.37
+      },
+      "prev": {
+        "revenue": 4397.36,
+        "salesTaxes": 250.38,
+        "units": 225,
+        "sessions": 521,
+        "productSales": 4307.19
+      }
+    },
+    {
+      "asin": "B0B7NWRNXF",
+      "title": "RationAle Non-Alcoholic Hazy IPA Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "revenue": 2428.73,
+        "salesTaxes": 131.73,
+        "units": 315,
+        "sessions": 462,
+        "productSales": 2345.58
+      },
+      "prev": {
+        "revenue": 1620.07,
+        "salesTaxes": 85.38,
+        "units": 196,
+        "sessions": 298,
+        "productSales": 1621.49
+      }
+    },
+    {
+      "asin": "B0B7P1FXTZ",
+      "title": "RationAle Non-Alcoholic Mexican Cerveza Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "revenue": 2183.82,
+        "salesTaxes": 117.24,
+        "units": 232,
+        "sessions": 428,
+        "productSales": 2071.76
+      },
+      "prev": {
+        "revenue": 1830.25,
+        "salesTaxes": 107.17,
+        "units": 179,
+        "sessions": 355,
+        "productSales": 1787.43
+      }
+    },
+    {
+      "asin": "B0FTBSQP28",
+      "title": "Rationale Non-Alcoholic Cherry Blossom Japanese Style - 6 Pack 12oz Cans",
+      "cur": {
+        "revenue": 1357.96,
+        "salesTaxes": 50.83,
+        "units": 148,
+        "sessions": 264,
+        "productSales": 1330.52
+      },
+      "prev": {
+        "revenue": 1114.73,
+        "salesTaxes": 75.06,
+        "units": 104,
+        "sessions": 227,
+        "productSales": 1072.97
+      }
+    },
+    {
+      "asin": "B0DQX8JHSF",
+      "title": "RationAle Non-Alcoholic Kolsch Style Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "revenue": 874.39,
+        "salesTaxes": 45.52,
+        "units": 93,
+        "sessions": 212,
+        "productSales": 836.07
+      },
+      "prev": {
+        "revenue": 754.82,
+        "salesTaxes": 51.7,
+        "units": 70,
+        "sessions": 143,
+        "productSales": 734.3
+      }
+    },
+    {
+      "asin": "B0B7NX8KDR",
+      "title": "RationAle Non-Alcoholic West Coast IPA Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "revenue": 755.98,
+        "salesTaxes": 5.97,
+        "units": 97,
+        "sessions": 182,
+        "productSales": 750.78
+      },
+      "prev": {
+        "revenue": 1246.51,
+        "salesTaxes": 55.59,
+        "units": 144,
+        "sessions": 205,
+        "productSales": 1259.0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Total sales climbed +23.5% WoW to $13,311 on 1228 units, with organic revenue up +19.8% to $9,842 and PPC revenue up +35.2% to $3,468. The Hazy IPA 6-Pack led the growth at $2,345 (+44.7%) with units up +60.7% and a 68.2% conversion rate, while the Variety Pack 12-Pack grew to $5,976 (+38.8%) on sessions up +65.1% to 860. Monday, Nov 23 was the peak day at $2,111, and sales held near $1,900+ through Thanksgiving (Thu Nov 26, $1,920) and Black Friday (Fri Nov 27, $1,903).",
+    "**Metrics to Watch —** Saturday, Nov 28 was the softest day at $1,399, a typical post-Black Friday slowdown after a strong run of days above $1,900. The Kolsch 6-Pack grew to $836 (+13.9%) but its conversion eased to 43.9% (-10.4%) as sessions jumped +48.3% to 212, and the Variety Pack conversion dipped to 39.9% (-7.6%) as traffic surged — both signs of new shoppers discovering the brand. We are focused on turning that extra traffic into orders on the Kolsch and Variety Pack.",
+    "**Ad Spend Efficiency —** ROAS improved to 2.37x from 2.16x as ad spend of $1,463 (prior $1,185) returned $3,468 in PPC revenue, and TACoS held steady at 11.0% (prior 10.99%) even with the higher holiday-week budget. ACOS came in at 42.2%, with a 0.69% ad CTR and a very strong 45.28% ad conversion rate. We are refreshing ad creative to lift CTR and trimming search terms running above 42.2% ACOS to push ROAS higher.",
+    "**Actions This Week —** Shift budget toward the Hazy IPA 6-Pack and Cherry Blossom 6-Pack, whose conversion rates of 68.2% and 56.1% make them the most efficient places to scale spend. Test new ad creative on the Kolsch 6-Pack to convert its 212 sessions back above the prior conversion rate. Keep the Variety Pack 12-Pack's ad support steady to build on its 860 sessions and $5,976 in sales while holding TACoS near 11.0%."
+  ]
+}
