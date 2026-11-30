@@ -1,0 +1,418 @@
+{
+ "_source": "Sellerise MCP, account Hapad, marketplace US, pulled 2026-11-30 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 2 – 8",
+   "revenue": 19454.33,
+   "units": 1195,
+   "orders": 1019,
+   "impressions": 316107,
+   "clicks": 2186,
+   "refundUnits": 77,
+   "refundRate": 7.56,
+   "spend": 3320.0,
+   "adSales": 7375.8,
+   "acos": 45.01,
+   "tacos": 17.07
+  },
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 18056.27,
+   "units": 1182,
+   "orders": 966,
+   "impressions": 154758,
+   "clicks": 1339,
+   "refundUnits": 86,
+   "refundRate": 8.9,
+   "spend": 2243.98,
+   "adSales": 5554.39,
+   "acos": 40.4,
+   "tacos": 12.43
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 18806.36,
+   "units": 1370,
+   "orders": 1078,
+   "impressions": 167888,
+   "clicks": 1194,
+   "refundUnits": 56,
+   "refundRate": 5.19,
+   "spend": 2069.79,
+   "adSales": 4166.37,
+   "acos": 49.68,
+   "tacos": 11.01
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 18773.62,
+   "units": 1389,
+   "orders": 1110,
+   "impressions": 275922,
+   "clicks": 1993,
+   "refundUnits": 63,
+   "refundRate": 5.68,
+   "spend": 3733.85,
+   "adSales": 5825.96,
+   "acos": 64.09,
+   "tacos": 19.89,
+   "net": 3892.53,
+   "refunds": 920.52,
+   "adOrders": 369,
+   "cpc": 1.87,
+   "cvr": 18.51
+  }
+ ],
+ "mtd": {
+  "through": "2026-11-29",
+  "days": 29,
+  "revenue": 77396.4,
+  "units": 5290,
+  "orders": 4302,
+  "spend": 11763.95,
+  "adSales": 23910.7,
+  "acos": 49.2,
+  "tacos": 15.2,
+  "refundRate": 6.72
+ },
+ "mtdLY": {
+  "revenue": 17582.43,
+  "units": 785,
+  "orders": 638,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 8.15
+ },
+ "daily": [
+  [
+   "2026-11-16",
+   2727.18,
+   246.28,
+   388.58,
+   139,
+   29
+  ],
+  [
+   "2026-11-17",
+   2298.73,
+   268.05,
+   408.49,
+   133,
+   25
+  ],
+  [
+   "2026-11-18",
+   2673.65,
+   253.84,
+   625.6,
+   140,
+   34
+  ],
+  [
+   "2026-11-19",
+   2949.79,
+   246.2,
+   550.93,
+   161,
+   31
+  ],
+  [
+   "2026-11-20",
+   3147.59,
+   380.93,
+   786.5,
+   188,
+   51
+  ],
+  [
+   "2026-11-21",
+   2507.67,
+   333.71,
+   572.79,
+   161,
+   34
+  ],
+  [
+   "2026-11-22",
+   2454.13,
+   342.5,
+   615.14,
+   158,
+   35
+  ],
+  [
+   "2026-11-23",
+   2891.99,
+   355.48,
+   641.27,
+   155,
+   45
+  ],
+  [
+   "2026-11-24",
+   2344.98,
+   353.26,
+   439,
+   147,
+   29
+  ],
+  [
+   "2026-11-25",
+   1945.58,
+   417.18,
+   617.84,
+   122,
+   37
+  ],
+  [
+   "2026-11-26",
+   1726.08,
+   493.1,
+   727.8,
+   104,
+   46
+  ],
+  [
+   "2026-11-27",
+   3678.59,
+   735.65,
+   1307.94,
+   207,
+   80
+  ],
+  [
+   "2026-11-28",
+   2959.81,
+   720.64,
+   1143.81,
+   182,
+   73
+  ],
+  [
+   "2026-11-29",
+   3226.59,
+   658.54,
+   948.3,
+   193,
+   59
+  ]
+ ],
+ "searchTerms": {
+  "total": 539,
+  "winners": 19,
+  "harvest": 14,
+  "negative": 3,
+  "noPurchase": 4,
+  "rows": [
+   [
+    "hapad metatarsal pads",
+    "SP",
+    13180,
+    130,
+    38,
+    248.43,
+    673.22
+   ],
+   [
+    "hapad metatarsal pads women",
+    "SP",
+    2198,
+    21,
+    8,
+    65.38,
+    162.7
+   ],
+   [
+    "hapad",
+    "SP",
+    1437,
+    10,
+    5,
+    20.26,
+    104.65
+   ],
+   [
+    "hapad inc",
+    "SP",
+    12,
+    2,
+    2,
+    4.84,
+    75.39
+   ],
+   [
+    "metatarsal pads hapad",
+    "SP",
+    330,
+    4,
+    3,
+    12.77,
+    61.12
+   ],
+   [
+    "hapad posting heel wedges",
+    "SP",
+    34,
+    2,
+    3,
+    3.3,
+    43.71
+   ],
+   [
+    "hapad neuroma pads",
+    "SP",
+    7,
+    2,
+    2,
+    4.92,
+    32.73
+   ],
+   [
+    "hapad mortons neuroma pads x small",
+    "SP",
+    4,
+    2,
+    1,
+    6.67,
+    32
+   ]
+  ],
+  "category": [
+   [
+    "metatarsal pads mens",
+    "SB",
+    420,
+    19,
+    7,
+    61.12,
+    141.09
+   ],
+   [
+    "metatarsal pads mens",
+    "SP",
+    5299,
+    39,
+    8,
+    56.86,
+    131.91
+   ],
+   [
+    "metatarsal pads",
+    "SB",
+    1007,
+    48,
+    11,
+    127.73,
+    131.53
+   ],
+   [
+    "metatarsal pads women",
+    "SB",
+    111,
+    10,
+    3,
+    29.69,
+    63.52
+   ],
+   [
+    "powerstep metatarsal pads",
+    "SP",
+    769,
+    5,
+    2,
+    12.63,
+    50.08
+   ]
+  ]
+ },
+ "targets": {
+  "total": 303,
+  "winners": 18,
+  "needsAttention": 43,
+  "highAcos": 27,
+  "noSales": 3,
+  "lowCtr": 2,
+  "rows": [
+   [
+    "hapad",
+    "Phrase",
+    "Brand",
+    389.21,
+    1107.32,
+    35.15,
+    119,
+    49
+   ],
+   [
+    "hapad metatarsal pads (SB)",
+    "Broad",
+    "Brand",
+    261.39,
+    195.94,
+    133.4,
+    90,
+    14
+   ],
+   [
+    "metatarsal pads",
+    "Phrase",
+    "Category",
+    240.82,
+    297.22,
+    81.02,
+    146,
+    20
+   ],
+   [
+    "hapad metatarsal pad (SB)",
+    "Broad",
+    "Brand",
+    156.71,
+    33.12,
+    473.16,
+    55,
+    2
+   ],
+   [
+    "hapad metatarsal bars (SB)",
+    "Broad",
+    "Brand",
+    142.86,
+    174.58,
+    81.83,
+    50,
+    7
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 133,
+  "actionable": 51,
+  "critical": 33,
+  "warning": 18,
+  "byType": {
+   "Listing price": 37,
+   "Buy Box gained": 16,
+   "Buy Box lost": 15,
+   "Low inventory fee": 12,
+   "Days of supply": 12,
+   "Reimbursable units": 11,
+   "Hijacker (liquidation)": 5,
+   "Badge gained": 4,
+   "Dimensions": 3,
+   "Badge lost": 3,
+   "Hijacker": 3,
+   "Images": 3,
+   "Out of stock": 2,
+   "Low stock": 2,
+   "Brand": 2,
+   "Large order": 2,
+   "Inactive": 1
+  }
+ }
+}

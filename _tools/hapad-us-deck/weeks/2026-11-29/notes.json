@@ -1,0 +1,109 @@
+{
+ "_week": "2026-11-23 to 2026-11-29 (Week 48). Written from that week's numbers.",
+ "week_story": [
+  "Orders rose 3.0% to 1,110 while revenue held flat.",
+  "Black Friday was the best day ($3,679); Thanksgiving was the slowest ($1,726). Fri–Sun brought $9,865.",
+  "Metatarsal Pads (51% of sales) slipped 3.9% to $9,661: the Medium 6-pack grew 7% to $4,812, the Large 6-pack fell 14% to $2,039.",
+  "Metatarsal Cookies more than doubled to $605; Heel Lifts 2.5\" rose 29% and Metatarsal Bars fell 17%."
+ ],
+ "refunds_title": "Refunds edged up",
+ "refunds": [
+  "Refund money was $921 vs $751 last week."
+ ],
+ "pacing_reco": "November is $77,396 through Nov 29 ($2,669 a day), pacing to about $80.1K vs $88,044 in October. The same 29 days last year were $17,582.",
+ "ads_context": [
+  "Ad spend rose 80% to $3,734 for BF/CM, but ad sales grew only 40% to $5,826, so ACoS rose to 64.1% (from 49.7%) and TACoS to 19.9% (from 11.0%).",
+  "Sponsored Products ran at 51% ACoS; Sponsored Brands video spent $959 for $797 (120%) and Sponsored Brands $497 for $524 (95%)."
+ ],
+ "ads_strategy": [
+  "Branded keywords returned $2,525 on $1,643 (65.1% ACoS) and brought 137 orders.",
+  "Category keywords cost $1,023 for $1,455 (70.3%); auto targeting ran at 57.0% on $961."
+ ],
+ "bid_moves": [
+  "The Large 6-pack SB video spent $311 for $33 in sales (2 orders); its campaign now shows paused, keep it off.",
+  "Lower the Medium 6-pack auto ($365 for $599, 61%) and SB “hapad metatarsal pads” broad ($261 for $196)."
+ ],
+ "coupons": [
+  "This week: 152 coupon orders.",
+  "Last week: 261 coupon orders.",
+  "November to date: 425 coupon orders."
+ ],
+ "promotions": [
+  "This week: 110 promotion orders and $469 in promotional discounts (vs 171 and $811 last week).",
+  "Net payout fell 35% to $3,893 as ad spend rose."
+ ],
+ "events": [
+  "Cyber Monday: Nov 30 (today), the last day of BF/CM.",
+  "December holiday deals and shipping cut-offs: to confirm with the account team.",
+  "Priority: bring ad spend back toward the pre-BF/CM level once Cyber Monday ends."
+ ],
+ "reviews_title": "No review data in Sellerise",
+ "reviews_body": [
+  "Sellerise returned no review records, rating trend or negative reviews for the 110 Hapad US products over the last 90 days.",
+  "That means the review tracker isn't pulling for this account, not that there were no reviews."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for Hapad US in Sellerise (or pull Amazon's Customer Reviews report).",
+  "Sellerise shows 133 open alerts in the last 30 days (33 critical), incl. 15 Buy Box losses and 8 hijacker alerts."
+ ],
+ "recommendations": [
+  [
+   "Advertising",
+   "Reset bids and budgets to pre-BF/CM levels after Cyber Monday: spend was up 80% for a flat revenue week.",
+   "Ads team",
+   "Dec 1"
+  ],
+  [
+   "Advertising",
+   "Keep the Large 6-pack SB video paused ($311 for $33) and cut SB “hapad metatarsal pad” broad ($157 for $33).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Advertising",
+   "Lower bids on the Medium 6-pack auto ($365, 61% ACoS) and SP “metatarsal pads” phrase ($241 for $297).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Advertising",
+   "Give more budget to the Metatarsal Bars exact ($12 for $142) and Scaphoid exact ($18 for $82).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Advertising",
+   "Add converting searches as exact: “hapad inc”, “hapad posting heel wedges”, “scaphoid pad”, “hapad neuroma pads”.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Scaphoid Pads have 5.6 weeks available (327 inbound); plan the next send.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Listings",
+   "Work through the 15 Buy Box losses and 8 hijacker alerts.",
+   "Account team",
+   "This week"
+  ]
+ ],
+ "position": [
+  "November is $77,396 through Nov 29, pacing to about $80.1K vs $88,044 in October.",
+  "BF/CM week held revenue flat at $18,774, but ad spend rose 80% and TACoS hit 19.9%."
+ ],
+ "next_steps": [
+  "Reset ad spend after Cyber Monday.",
+  "Cut the weak SB video targets.",
+  "Scale Bars and Scaphoid exact.",
+  "Plan the Scaphoid restock."
+ ],
+ "data_ask": [
+  "December deal and coupon plan.",
+  "Review tracking turned on in Sellerise.",
+  "Search query (SQP) data for the Medium 6-pack: none in Sellerise for Nov 22–28 yet.",
+  "Inventory sheet date: slide 12 shows the latest sheet update available."
+ ]
+}
