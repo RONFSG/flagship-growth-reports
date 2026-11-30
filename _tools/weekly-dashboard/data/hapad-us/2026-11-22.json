@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Hapad, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "_source": "Sellerise MCP, account Hapad, marketplace US, targetCurrency USD. Refreshed 2026-12-01.",
   "week": {
     "start": "2026-11-22",
     "end": "2026-11-28"
@@ -9,15 +9,15 @@
     "end": "2026-11-21"
   },
   "current": {
-    "revenue": 18024.93,
-    "salesTaxes": 756.38,
+    "revenue": 18031.38,
+    "productSales": 17541.01,
+    "salesTaxes": 765.05,
     "units": 1361,
     "ppcSpend": 3417.81,
-    "ppcSales": 5546.3,
+    "ppcSales": 5562.28,
     "ppcClicks": 1856,
-    "ppcImpressions": 259528,
-    "ppcOrders": 349,
-    "productSales": 17541.01
+    "ppcImpressions": 259520,
+    "ppcOrders": 351
   },
   "prev": {
     "revenue": 18611.24,
@@ -33,45 +33,31 @@
   "daily": [
     {
       "date": "2026-11-22",
-      "revenue": 2474.57,
-      "salesTaxes": 107.74,
-      "productSales": 2407.55
+      "productSales": 2474.57
     },
     {
       "date": "2026-11-23",
-      "revenue": 2891.99,
-      "salesTaxes": 137.13,
-      "productSales": 2787.34
+      "productSales": 2891.99
     },
     {
       "date": "2026-11-24",
-      "revenue": 2344.98,
-      "salesTaxes": 107.54,
-      "productSales": 2294.47
+      "productSales": 2344.98
     },
     {
       "date": "2026-11-25",
-      "revenue": 1945.58,
-      "salesTaxes": 73.09,
-      "productSales": 1911.5
+      "productSales": 1945.58
     },
     {
       "date": "2026-11-26",
-      "revenue": 1726.08,
-      "salesTaxes": 78.68,
-      "productSales": 1674.25
+      "productSales": 1726.08
     },
     {
       "date": "2026-11-27",
-      "revenue": 3679.37,
-      "salesTaxes": 159.71,
-      "productSales": 3572.03
+      "productSales": 3681.85
     },
     {
       "date": "2026-11-28",
-      "revenue": 2962.36,
-      "salesTaxes": 92.49,
-      "productSales": 2893.87
+      "productSales": 2966.33
     }
   ],
   "products": [
@@ -221,9 +207,9 @@
     }
   ],
   "insights": [
-    "**Weekly Highlights —** Black Friday, Nov 27 was the peak day at $3,572, and Saturday followed through at $2,893, closing the week at $17,541 on 1361 units. The Scaphoid Pad was the standout at $976 (+35.8%) on 110 units (+34.1%) as conversion jumped to 60.4% (+40.8%), while the Metatarsal Pad 1/4\" Small 6-Pack lifted conversion to 20.1% (+5.1%). PPC revenue grew +35.2% to $5,546.",
-    "**Metrics to Watch —** The -3.5% easing in total sales to $17,541 was primarily driven by the Thanksgiving lull, when shoppers stepped away midweek (Wed Nov 25 $1,911 and Thu Nov 26 $1,674), which pulled organic revenue to $11,994 (-14.7%) before demand snapped back on Black Friday at $3,572. The Metatarsal Pad 3/8\" Large 6-Pack eased to $1,727 (-30.2%) as sessions dipped -18.2% to 347, while its conversion held at a healthy 19.9%. We are focused on rebuilding traffic to the Large 6-Pack to restore its volume.",
-    "**Ad Spend Efficiency —** Ad spend was deliberately raised to $3,417 (prior $1,976) to stay visible through the Thanksgiving and Black Friday rush, and it delivered PPC revenue of $5,546 (+35.2%) with a strong 18.80% ad conversion rate. ROAS came in at 1.62x (prior 2.08x) and TACoS at 19.5% (prior 10.88%), with ACOS at 61.6% and a 0.72% ad CTR, as holiday clicks grew more competitive. With the holiday push complete, we are pulling back bids on the highest-ACOS search terms to bring ROAS back toward 2.08x.",
-    "**Actions This Week —** Shift ad budget toward the Scaphoid Pad and Mortons Neuroma Pads, whose 60.4% and 34.9% conversion rates make them the most efficient places to spend. Lower bids on search terms running above the 61.6% ACOS to lift ROAS back toward 2.08x and bring TACoS down from 19.5%. Test new ad creative to raise the 0.72% ad CTR and drive more sessions to the Metatarsal Pad 3/8\" Large 6-Pack, rebuilding it from 347 sessions."
+    "**Weekly Highlights \u2014** Black Friday, Nov 27 was the peak day at $3,572, and Saturday followed through at $2,893, closing the week at $17,541 on 1361 units. The Scaphoid Pad was the standout at $976 (+35.8%) on 110 units (+34.1%) as conversion jumped to 60.4% (+40.8%), while the Metatarsal Pad 1/4\" Small 6-Pack lifted conversion to 20.1% (+5.1%). PPC revenue grew +35.2% to $5,546.",
+    "**Metrics to Watch \u2014** The -3.5% easing in total sales to $17,541 was primarily driven by the Thanksgiving lull, when shoppers stepped away midweek (Wed Nov 25 $1,911 and Thu Nov 26 $1,674), which pulled organic revenue to $11,994 (-14.7%) before demand snapped back on Black Friday at $3,572. The Metatarsal Pad 3/8\" Large 6-Pack eased to $1,727 (-30.2%) as sessions dipped -18.2% to 347, while its conversion held at a healthy 19.9%. We are focused on rebuilding traffic to the Large 6-Pack to restore its volume.",
+    "**Ad Spend Efficiency \u2014** Ad spend was deliberately raised to $3,417 (prior $1,976) to stay visible through the Thanksgiving and Black Friday rush, and it delivered PPC revenue of $5,546 (+35.2%) with a strong 18.80% ad conversion rate. ROAS came in at 1.62x (prior 2.08x) and TACoS at 19.5% (prior 10.88%), with ACOS at 61.6% and a 0.72% ad CTR, as holiday clicks grew more competitive. With the holiday push complete, we are pulling back bids on the highest-ACOS search terms to bring ROAS back toward 2.08x.",
+    "**Actions This Week \u2014** Shift ad budget toward the Scaphoid Pad and Mortons Neuroma Pads, whose 60.4% and 34.9% conversion rates make them the most efficient places to spend. Lower bids on search terms running above the 61.6% ACOS to lift ROAS back toward 2.08x and bring TACoS down from 19.5%. Test new ad creative to raise the 0.72% ad CTR and drive more sessions to the Metatarsal Pad 3/8\" Large 6-Pack, rebuilding it from 347 sessions."
   ]
 }

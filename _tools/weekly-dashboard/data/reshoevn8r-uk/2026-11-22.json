@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP (native). Refreshed 2026-12-01.",
   "week": {
     "start": "2026-11-22",
     "end": "2026-11-28"
@@ -10,14 +10,14 @@
   },
   "current": {
     "revenue": 3097.46,
-    "salesTaxes": 482.44,
+    "productSales": 2611.39,
+    "salesTaxes": 486.69,
     "units": 136,
     "ppcSpend": 728.11,
     "ppcSales": 1452.98,
     "ppcClicks": 623,
     "ppcImpressions": 450128,
-    "ppcOrders": 75,
-    "productSales": 2615.64
+    "ppcOrders": 75
   },
   "prev": {
     "revenue": 2882.24,
@@ -33,45 +33,31 @@
   "daily": [
     {
       "date": "2026-11-22",
-      "revenue": 304.59,
-      "salesTaxes": 48.24,
-      "productSales": 256.25
+      "productSales": 304.59
     },
     {
       "date": "2026-11-23",
-      "revenue": 559.95,
-      "salesTaxes": 93.33,
-      "productSales": 464.35
+      "productSales": 559.95
     },
     {
       "date": "2026-11-24",
-      "revenue": 438.45,
-      "salesTaxes": 73.08,
-      "productSales": 367.85
+      "productSales": 438.45
     },
     {
       "date": "2026-11-25",
-      "revenue": 388.76,
-      "salesTaxes": 62.13,
-      "productSales": 326.63
+      "productSales": 388.76
     },
     {
       "date": "2026-11-26",
-      "revenue": 574.57,
-      "salesTaxes": 86.23,
-      "productSales": 486.26
+      "productSales": 574.57
     },
     {
       "date": "2026-11-27",
-      "revenue": 470.77,
-      "salesTaxes": 68.79,
-      "productSales": 404.57
+      "productSales": 470.77
     },
     {
       "date": "2026-11-28",
-      "revenue": 360.37,
-      "salesTaxes": 50.64,
-      "productSales": 309.73
+      "productSales": 360.37
     }
   ],
   "products": [
@@ -221,9 +207,9 @@
     }
   ],
   "insights": [
-    "**Weekly Highlights —** Reshoevn8r UK grew total sales +9.0% WoW to $2,615 (prior $2,399) on 136 units, led by organic sales jumping +56.8% to $1,162. The Essential Kit led at $922 (+68.5%) with CVR up +75.0% to 13.8%, and the 8oz Cleaning Solution surged to $284 (+314.6%) on an 18.5% CVR. Thanksgiving (Thu Nov 26) was the peak day at $486.",
-    "**Metrics to Watch —** PPC revenue eased to $1,452 (-12.4%), primarily driven by a deliberate reduction in ad spend to $728 (prior $941), an efficiency-driven move that organic growth of +56.8% more than covered. The Refresh Kit dipped to $133 (-35.9%) as CVR softened to 7.2% (-28.6%) while sessions held at 125 (-3.1%), and the 16oz Cleaning Solution eased to $351 (-12.3%) even as its CVR held strong at 24.4%. We are focused on converting the Refresh Kit's steady traffic back into orders.",
-    "**Ad Spend Efficiency —** ROAS improved to 2.00x from 1.76x and TACoS dropped sharply to 27.8% from 39.24%, so advertising now takes a much smaller share of total sales. ACOS came in at 50.1% with a 0.14% ad CTR and a 12.04% ad conversion rate. We are continuing to trim low-converting search terms to push ACOS below 50.1%.",
-    "**Actions This Week —** (1) Shift budget toward the 16oz Cleaning Solution (24.4% CVR) and the 8oz Cleaning Solution (18.5% CVR), our strongest converters. (2) Tighten Refresh Kit targeting to lift its 7.2% CVR on 125 sessions. (3) Test new ad creative to raise the 0.14% ad CTR while keeping ROAS at or above 2.00x."
+    "**Weekly Highlights \u2014** Reshoevn8r UK grew total sales +9.0% WoW to $2,615 (prior $2,399) on 136 units, led by organic sales jumping +56.8% to $1,162. The Essential Kit led at $922 (+68.5%) with CVR up +75.0% to 13.8%, and the 8oz Cleaning Solution surged to $284 (+314.6%) on an 18.5% CVR. Thanksgiving (Thu Nov 26) was the peak day at $486.",
+    "**Metrics to Watch \u2014** PPC revenue eased to $1,452 (-12.4%), primarily driven by a deliberate reduction in ad spend to $728 (prior $941), an efficiency-driven move that organic growth of +56.8% more than covered. The Refresh Kit dipped to $133 (-35.9%) as CVR softened to 7.2% (-28.6%) while sessions held at 125 (-3.1%), and the 16oz Cleaning Solution eased to $351 (-12.3%) even as its CVR held strong at 24.4%. We are focused on converting the Refresh Kit's steady traffic back into orders.",
+    "**Ad Spend Efficiency \u2014** ROAS improved to 2.00x from 1.76x and TACoS dropped sharply to 27.8% from 39.24%, so advertising now takes a much smaller share of total sales. ACOS came in at 50.1% with a 0.14% ad CTR and a 12.04% ad conversion rate. We are continuing to trim low-converting search terms to push ACOS below 50.1%.",
+    "**Actions This Week \u2014** (1) Shift budget toward the 16oz Cleaning Solution (24.4% CVR) and the 8oz Cleaning Solution (18.5% CVR), our strongest converters. (2) Tighten Refresh Kit targeting to lift its 7.2% CVR on 125 sessions. (3) Test new ad creative to raise the 0.14% ad CTR while keeping ROAS at or above 2.00x."
   ]
 }
