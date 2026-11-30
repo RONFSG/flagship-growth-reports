@@ -1,0 +1,72 @@
+{
+ "_week": "2026-11-23 to 2026-11-29 (Week 48). Written from this week's numbers; rewrite every key each Monday.",
+ "week_story": [
+  "Revenue was $11,512, down 3% from $11,908, on 192 units (199) and 180 orders (185).",
+  "Black Friday (Fri Nov 27) was the best day at $2,550, and Sunday added $2,471; Mon–Thu ran $1,126–$1,565 a day.",
+  "Tarot slipped 7% to $9,257 (159 units, 80% of sales). Astrology rose 18% to $853; the Tarot 3-pack rose to $551 (5 units); the 2-pack fell 34% to $673."
+ ],
+ "refunds_title": "Refunds halved",
+ "refunds": [
+  "Refunds were $239 on 5 units (2.8% refund rate), down from $455 on 10 units (5.4%). Net payout before COGS held at $7,491 (65.1% margin vs 62.8%)."
+ ],
+ "pacing_reco": "November reached $44,261 through Nov 29 ($1,526 a day, about $45.8K for the month vs October's $63,750); December gifting on the Tarot deck is the next lever.",
+ "ads_context": [
+  "Ads got more efficient: spend fell 18% to $413 while ad sales rose 4% to $1,517.",
+  "ACoS dropped to 27.2% from 34.5% and TACoS to 3.6% from 4.2%. Ads drove 13% of sales; the rest was organic."
+ ],
+ "ads_strategy": [
+  "Branded keywords: $44 for $458 and 6 orders (9.7% ACoS). Brand defense product targets: $85 for $411, 6 orders (20.6%).",
+  "Category keywords: $215 for $484, 8 orders (44.4%). Auto: $68 for $165 (41.5%), with auto spend down 58%."
+ ],
+ "bid_moves": [
+  "Scale the Tarot defense product targets ($74 for $411, 18.1%) and the branded Sponsored Brands ad ($29 for $266, 10.8%).",
+  "Lower bids on the 2-pack category phrase campaign ($55 for $82, 67.0%) and “tarot cards” exact ($24 for $55, 43.2%).",
+  "“Tarot decks” phrase cost $33 for one $55 sale; the search cost $16 with no sale: review it as a negative.",
+  "Pause the 6 no-sale campaigns ($39), led by the 2-pack exact ($12), 2-pack auto ($11) and Display defense ($10)."
+ ],
+ "coupons": [
+  "This week: no coupon redemptions.",
+  "Last week: no coupon redemptions."
+ ],
+ "promotions": [
+  "This week: 41 promotion orders, $117 in promotional discounts (vs 63 orders and $197 last week)."
+ ],
+ "events": [
+  "Cyber Monday: Nov 30 (today); BF/CM week closed at $11,512.",
+  "December holiday gifting: keep the Tarot and Astrology boxsets in front of gift shoppers until the shipping cut-off.",
+  "6 listing price changes were logged (Nov 19 and Nov 30, incl. both 3-packs): confirm post-Cyber Monday prices."
+ ],
+ "reviews_title": "No new reviews in 90 days",
+ "reviews_body": [
+  "Sellerise shows no reviews dated in the last 90 days for the 3 rated products.",
+  "Current ratings: Tarot deck 4.9, Astrology 4.4, Tarot + Astrology 2-pack 5.0. Astrology logged a star gain on Nov 27."
+ ],
+ "reviews_reco": [
+  "Send review requests on the BF/CM orders for the Tarot and Astrology decks.",
+  "Check the critical dimensions alert on the Tarot deck (Nov 28) and close the open negative-feedback alert."
+ ],
+ "recommendations": [
+  ["Ads", "Raise budget on branded keywords (9.7% ACoS) and Tarot defense product targets (18.1%).", "Ads team", "This week"],
+  ["Ads", "Lower bids on the 2-pack category phrase campaign (67.0%) and “tarot cards” exact (43.2%).", "Ads team", "This week"],
+  ["Ads", "Pause the 6 no-sale campaigns ($39) and review “tarot decks” as a negative.", "Ads team", "This week"],
+  ["Ads", "Add “modern artistic tarot decks” and “astrology tarot” as exact keywords: each won a sale for about $1.", "Ads team", "This week"],
+  ["Catalog", "Resolve the critical dimensions alert on the Tarot deck (80% of sales).", "Account team", "This week"],
+  ["Marketing", "Plan December gifting promotions on the Tarot and Astrology boxsets.", "Account team", "By Dec 4"],
+  ["Account health", "Run review requests on BF/CM orders; answer the negative-feedback alert.", "Account team", "Next week"]
+ ],
+ "position": [
+  "November is at $44,261 through Nov 29 and pacing to about $45.8K, below October's $63,750.",
+  "BF/CM week held near last week ($11,512 vs $11,908) on 18% less ad spend."
+ ],
+ "next_steps": [
+  "Shift spend to branded and defense ads.",
+  "Cut no-sale campaigns.",
+  "Fix the Tarot dimensions alert.",
+  "Set December gifting promotions."
+ ],
+ "data_ask": [
+  "December promotion and coupon plan.",
+  "Holiday shipping cut-off dates.",
+  "Search query data for the Tarot deck (none in Sellerise this week)."
+ ]
+}
