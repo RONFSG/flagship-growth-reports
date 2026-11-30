@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP, account JAX Atheltics, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "week": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "prevWeek": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "current": {
+    "revenue": 8287.71,
+    "salesTaxes": 541.07,
+    "units": 190,
+    "ppcSpend": 1755.62,
+    "ppcSales": 4449.09,
+    "ppcClicks": 1666,
+    "ppcImpressions": 220390,
+    "ppcOrders": 104,
+    "productSales": 7930.2
+  },
+  "prev": {
+    "revenue": 2957.11,
+    "salesTaxes": 196.62,
+    "units": 51,
+    "ppcSpend": 877.93,
+    "ppcSales": 1642.95,
+    "ppcClicks": 895,
+    "ppcImpressions": 157823,
+    "ppcOrders": 29,
+    "productSales": 2776.24
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "revenue": 856.43,
+      "salesTaxes": 48.59,
+      "productSales": 823.59
+    },
+    {
+      "date": "2026-11-23",
+      "revenue": 1003.01,
+      "salesTaxes": 55.7,
+      "productSales": 963.06
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 684.86,
+      "salesTaxes": 46.24,
+      "productSales": 638.62
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 515.59,
+      "salesTaxes": 33.16,
+      "productSales": 482.43
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 1276.9,
+      "salesTaxes": 94.64,
+      "productSales": 1234.95
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 2471.93,
+      "salesTaxes": 164.92,
+      "productSales": 2383.88
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 1478.99,
+      "salesTaxes": 97.82,
+      "productSales": 1403.67
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0BZGLQQ8J",
+      "title": "JAX Graphite Grey Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 606.77,
+        "salesTaxes": 42.41,
+        "units": 15,
+        "sessions": 281,
+        "productSales": 592.48
+      },
+      "prev": {
+        "revenue": 56.95,
+        "salesTaxes": 4.46,
+        "units": 1,
+        "sessions": 114,
+        "productSales": 52.49
+      }
+    },
+    {
+      "asin": "B0FGJBN25N",
+      "title": "JAX Batting Gloves Lead Off Lemon",
+      "cur": {
+        "revenue": 359.63,
+        "salesTaxes": 18.4,
+        "units": 9,
+        "sessions": 79,
+        "productSales": 352.49
+      },
+      "prev": {
+        "revenue": 57.16,
+        "salesTaxes": 4.67,
+        "units": 1,
+        "sessions": 46,
+        "productSales": 52.49
+      }
+    },
+    {
+      "asin": "B0BZGS9QHR",
+      "title": "JAX Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 313.11,
+        "salesTaxes": 26.25,
+        "units": 7,
+        "sessions": 215,
+        "productSales": 292.48
+      },
+      "prev": {
+        "revenue": 55.9,
+        "salesTaxes": 3.41,
+        "units": 1,
+        "sessions": 133,
+        "productSales": 52.49
+      }
+    },
+    {
+      "asin": "B0BZGS5HVT",
+      "title": "JAX Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 305.27,
+        "salesTaxes": 20.66,
+        "units": 7,
+        "sessions": 183,
+        "productSales": 292.48
+      },
+      "prev": {
+        "revenue": 251.71,
+        "salesTaxes": 19.25,
+        "units": 4,
+        "sessions": 89,
+        "productSales": 232.46
+      }
+    },
+    {
+      "asin": "B0FGJBYZGQ",
+      "title": "JAX Pink Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 223.83,
+        "salesTaxes": 11.97,
+        "units": 5,
+        "sessions": 37,
+        "productSales": 217.48
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 11,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0BZGXFC79",
+      "title": "JAX Graphite Grey Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 201.88,
+        "salesTaxes": 14.38,
+        "units": 5,
+        "sessions": 148,
+        "productSales": 187.5
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 36,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0FGJF11S6",
+      "title": "JAX Batting Gloves Lead Off Lemon",
+      "cur": {
+        "revenue": 201.53,
+        "salesTaxes": 10.3,
+        "units": 5,
+        "sessions": 38,
+        "productSales": 202.49
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 34,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HKY81DB5",
+      "title": "JAX Big League Berry Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 193.08,
+        "salesTaxes": 13.11,
+        "units": 3,
+        "sessions": 23,
+        "productSales": 179.97
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Total sales surged to $7,930 (+185.6% WoW) on 190 units, with organic revenue up to $3,481 (+207.2% WoW). Black Friday, Nov 27 was the peak day at $2,383, with Thanksgiving adding $1,234 and Saturday $1,403. The Graphite Grey Strap Cuff Batting Gloves led at $592 (+1028.7%) on 15 units, and Lead Off Lemon grew to $352 (+571.5%) with a strong 11.4% conversion rate.",
+    "**Metrics to Watch —** Ad spend was stepped up to $1,755 (prior $877) to capture holiday demand, and it paid off with PPC revenue of $4,449 (+170.8%) while organic grew even faster at +207.2%. The Platinum White Strap Cuff (B0BZGS5HVT) still grew to $292 (+25.8%), though its conversion eased to 3.8% (-14.9%) as sessions doubled to 183 (+105.6%), so the new traffic is there to convert. Wednesday, Nov 25 was the softest day at $482 ahead of the holiday surge. We are focused on turning that Platinum White traffic into more orders this week.",
+    "**Ad Spend Efficiency —** ROAS improved to 2.53x from 1.87x and TACoS fell to 22.1% from 31.62%, so the higher spend delivered more sales per ad dollar and a smaller share of total sales went to advertising. ACOS came in at 39.5% with a 0.76% ad CTR and a 6.24% ad conversion rate. We are keeping budget on the terms that drove this lift and trimming non-converting ones to push ROAS above 2.53x.",
+    "**Actions This Week —** Shift more budget to Lead Off Lemon (11.4% conversion) and Pink Strap Cuff (13.5% conversion), the most efficient gloves to scale. Lower bids on search terms that drew clicks without orders to bring ACOS down from 39.5%. Test new ad creative on the Platinum White Strap Cuff to lift its 3.8% conversion on 183 sessions and the overall 0.76% ad CTR."
+  ]
+}
