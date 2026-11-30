@@ -1,0 +1,27 @@
+{
+"_week": "2026-11-23 to 2026-11-29 (Week 48). Written from this week's numbers.",
+"week_story": ["Revenue rose 169% to $9,351 (vs $3,477) on 223 units, up from 62.", "Black Friday was the best day at $2,472; Sunday added $1,920. Wednesday was the low at $516.", "Graphite Grey Strap Cuff (AM) led at $647 (16 units) vs $57 last week."],
+"refunds_title": "No refunds this week",
+"refunds": ["$0 refunded this week vs $276 on 5 units (8.2%) last week.", "November to date the refund rate is 5.6%, down from 15.3% a week ago."],
+"pacing_reco": "November is $17,383 through the 29th and pacing to about $17,983, still behind last year's $23,111 for the same days.",
+"ads_context": ["Ad spend rose 95% to $1,941 (vs $995); ad sales rose to $4,672 (vs $1,968).", "ACoS improved from 50.6% to 41.6%; TACoS from 28.6% to 20.8%.", "Sales without an ad click tripled to about $4,679 (vs $1,509)."],
+"ads_strategy": ["Branded keywords: $524 spent for $2,366 in sales (22.1% ACoS), 57 orders.", "Category keywords: $833 spent for $1,174 in sales (71.0% ACoS), 33 orders.", "Competitor targeting: $178 for $251 in sales (70.7% ACoS)."],
+"bid_moves": ["Keep “jax batting gloves” exact funded: $410 across SP and SB brought $1,634 (36 orders).", "Lower the “batting gloves” exact bid: $101 for 1 order and $30 in sales.", "Lower “baseball gloves” phrase: $90 for $75 in sales.", "12 campaign groups spent $142 with no sales; cut or negate them."],
+"coupons": ["This week: no coupon redemptions.", "Last week: no coupon redemptions."],
+"promotions": ["This week: 33 promotion orders, $186.56 in discounts (3 orders, $31.50 last week).", "November to date: 38 promotion orders, $240.56 in discounts."],
+"events": ["Black Friday Nov 27 through Cyber Monday Nov 30.", "Cyber Monday results land in next week's deck.", "December gifting: confirm FBA stock with the account team."],
+"reviews_title": "No review data in Sellerise",
+"reviews_body": ["Sellerise returned no review records, rating trend or negative reviews for JAX Athletics over the last 90 days.", "That means the review tracker isn't pulling for this account, not that there were no reviews."],
+"reviews_reco": ["Turn on review tracking in Sellerise or pull Amazon's Customer Reviews report.", "Read the newest 1–3 star reviews on the top Strap Cuff sizes after the BF/CM volume."],
+"recommendations": [
+["Ads", "Keep branded exact funded into December: 22.1% ACoS on $2,366 sales.", "Ads team", "This week"],
+["Ads", "Lower bids on “batting gloves” exact and “baseball gloves” phrase.", "Ads team", "This week"],
+["Ads", "Cut the 12 no-sale campaign groups ($142 this week).", "Ads team", "This week"],
+["Ads", "Add exact keywords for “batting gloves” (SB) and “jax arm sleeve”, both converting.", "Ads team", "This week"],
+["Promotions", "Review promotion results: 33 orders, $187 in discounts.", "Account team", "This week"],
+["Listings", "Work the 502 actionable alerts, starting with 16 suppressed and 38 inactive.", "Catalog team", "This week"],
+["Inventory", "Share an FBA inventory sheet so slide 12 can show stock cover.", "Client", "This week"]],
+"position": ["November is $17,383 to date and pacing to about $17,983, vs $9,607 in October.", "Last year's November to the 29th was $23,111 with no ad spend."],
+"next_steps": ["Keep branded exact funded.", "Trim category and no-sale spend.", "Harvest converting terms.", "Clear suppressed listings."],
+"data_ask": ["FBA inventory sheet for slide 12.", "December promo plan.", "Review tracking in Sellerise.", "SQP data for B0BZGS9QHR (none this week)."]
+}
