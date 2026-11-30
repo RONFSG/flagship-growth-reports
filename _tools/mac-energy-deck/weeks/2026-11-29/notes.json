@@ -1,0 +1,106 @@
+{
+ "_week": "2026-11-23 to 2026-11-29 (Week 48), MAC Energy US. Written from this week's numbers.",
+ "week_story": [
+  "Sales rose 12% to $263,425 from $234,682, a new high for the 8-week trend. Black Friday (Nov 27) was the best day at $52,233.",
+  "Four flavors grew: Proper Punch +30% to $57,550, Orange Creamsicle +23%, Green Apple +22% to $61,932, Macberry Lychee +21%. Variety Pack fell 15% to $60,923."
+ ],
+ "refunds_title": "Refunds are low",
+ "refunds": [
+  "Refunds were $2,382 (1.2% refund rate) on 14,056 orders, up from $1,704 last week. Still low; no action needed."
+ ],
+ "pacing_reco": "November is $665,150 through Nov 29 and pacing to about $688,086, well above October's $483,507. Ad spend is $520,518 month to date.",
+ "ads_context": [
+  "Ad spend rose 16% to $211,101 while ad sales fell 3% to $124,707.",
+  "ACoS rose from 142.2% to 169.3% and TACoS from 77.6% to 80.1%. Each $1 of ads returned $0.59 (was $0.70)."
+ ],
+ "ads_strategy": [
+  "Category keywords: $76,458 for $35,469 (216% ACoS), down from $87,189. Competitor targeting: $64,204 for $31,706 (203%), up 24%.",
+  "Display audiences jumped to $39,497 (was $15,606) for $16,263. Branded keywords returned $20,809 on $12,345 (59% ACoS)."
+ ],
+ "bid_moves": [
+  "Cut bids on Macberry Lychee category exact: $20,145 for $7,070 (285% ACoS).",
+  "Trim Green Apple category exact: $21,910 for $10,704 (205% ACoS)."
+ ],
+ "coupons": [
+  "This week: 3,386 coupon orders (3,910 last week).",
+  "Subscribe & Save: 6,524 orders (7,477 last week)."
+ ],
+ "promotions": [
+  "This week: 5,502 promotion orders and $42,172 in promotional discounts (vs 5,769 and $75,632 last week).",
+  "Payout was -$167,483 (from -$152,287) as ad spend grew faster than sales."
+ ],
+ "events": [
+  "Black Friday / Cyber Monday: Nov 27 – Nov 30. Black Friday sold $52,233 on $56,782 of ad spend.",
+  "Cyber Monday (Nov 30) falls in next week's deck.",
+  "Variety Pack: 259 available and 9,282 inbound on the stock sheet; it sold 2,954 units this week."
+ ],
+ "reviews_title": "Rating at 4.4 stars",
+ "reviews_body": [
+  "Sellerise shows a 4.4-star rating, shared across the flavors through the Variety Pack listing.",
+  "No new reviews are dated in the last 90 days. Sellerise logged 2 star-rating drop alerts in the last 30 days."
+ ],
+ "reviews_reco": [
+  "Check review request settings: 14,056 orders this week and no new reviews logged in 90 days.",
+  "Look at the rating drop alerts, including the one on Orange Creamsicle (Nov 24)."
+ ],
+ "recommendations": [
+  [
+   "Ads",
+   "Cut bids on Macberry Lychee category exact: $20,145 for $7,070 (285% ACoS).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Lower bids on the “energy drink” search term: $58,371 spent for $25,393 (230% ACoS).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Review display audience spend: $39,497 for $16,263, up from $15,606.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Move budget to brand searches: “mac energy drink” ran $7,123 for $11,378 (63% ACoS).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Pause the 24 no-sale campaign lines ($1,098 this week).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Get the 9,282 inbound Variety Pack units checked in: 259 available.",
+   "Inventory team",
+   "This week"
+  ],
+  [
+   "Marketing",
+   "Set the December deal plan once Cyber Monday results are in.",
+   "Account team",
+   "Next week"
+  ]
+ ],
+ "position": [
+  "Highest week in the 8-week trend: $263,425, up 12% on the prior week.",
+  "Ad sales fell while spend rose; payout is -$167,483 before product costs."
+ ],
+ "next_steps": [
+  "Cut category exact bids.",
+  "Rein in display audiences.",
+  "Shift budget to brand searches.",
+  "Restock Variety Pack."
+ ],
+ "data_ask": [
+  "Product costs (COGS) and the December deal plan.",
+  "Search query report: no data in Sellerise for this week.",
+  "Campaign table covers $202,370 of $211,101 ad spend.",
+  "Sellerise restated Nov 16–22 sales to $234,682 (last deck: $254,391)."
+ ]
+}
