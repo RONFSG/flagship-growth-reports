@@ -1,0 +1,341 @@
+{
+ "_source": "Sellerise MCP, account Hapad, marketplace CA, pulled 2026-11-30 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 2 – 8",
+   "revenue": 0.0,
+   "units": 0,
+   "orders": 0,
+   "impressions": 24498,
+   "clicks": 92,
+   "refundUnits": 1,
+   "refundRate": 0.0,
+   "spend": 119.73,
+   "adSales": 0.0,
+   "acos": 0.0,
+   "tacos": 0.0
+  },
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 93.58,
+   "units": 5,
+   "orders": 5,
+   "impressions": 28237,
+   "clicks": 103,
+   "refundUnits": 1,
+   "refundRate": 20.0,
+   "spend": 148.09,
+   "adSales": 64.94,
+   "acos": 228.04,
+   "tacos": 158.25
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 112.02,
+   "units": 6,
+   "orders": 6,
+   "impressions": 14231,
+   "clicks": 63,
+   "refundUnits": 0,
+   "refundRate": 0.0,
+   "spend": 93.83,
+   "adSales": 79.96,
+   "acos": 117.35,
+   "tacos": 83.76
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 44.01,
+   "units": 3,
+   "orders": 2,
+   "impressions": 7185,
+   "clicks": 54,
+   "refundUnits": 2,
+   "refundRate": 100.0,
+   "spend": 65.81,
+   "adSales": 38.94,
+   "acos": 169.0,
+   "tacos": 149.53,
+   "net": -73.5,
+   "refunds": 28.57,
+   "adOrders": 2,
+   "cpc": 1.22,
+   "cvr": 3.7
+  }
+ ],
+ "mtd": {
+  "through": "2026-11-29",
+  "days": 29,
+  "revenue": 266.88,
+  "units": 15,
+  "orders": 14,
+  "spend": 454.71,
+  "adSales": 198.86,
+  "acos": 228.66,
+  "tacos": 170.38,
+  "refundRate": 35.71
+ },
+ "mtdLY": {
+  "revenue": 0,
+  "units": 0,
+  "orders": 0,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 0
+ },
+ "daily": [
+  [
+   "2026-11-16",
+   0,
+   30.4,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-17",
+   61.7,
+   19.4,
+   34.51,
+   3,
+   2
+  ],
+  [
+   "2026-11-18",
+   36.69,
+   14.36,
+   32.47,
+   2,
+   2
+  ],
+  [
+   "2026-11-19",
+   0,
+   11.21,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-20",
+   0,
+   10.08,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-21",
+   13.63,
+   5.04,
+   12.98,
+   1,
+   1
+  ],
+  [
+   "2026-11-22",
+   0,
+   3.34,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-23",
+   0,
+   7.94,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-24",
+   0,
+   6.67,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-25",
+   29.34,
+   5.94,
+   25.96,
+   1,
+   1
+  ],
+  [
+   "2026-11-26",
+   14.67,
+   11.68,
+   12.98,
+   1,
+   1
+  ],
+  [
+   "2026-11-27",
+   0,
+   6.19,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-28",
+   0,
+   9.01,
+   0,
+   0,
+   0
+  ],
+  [
+   "2026-11-29",
+   0,
+   18.38,
+   0,
+   0,
+   0
+  ]
+ ],
+ "searchTerms": {
+  "total": 15,
+  "winners": 0,
+  "harvest": 0,
+  "negative": 0,
+  "noPurchase": 0,
+  "rows": [],
+  "category": [
+   [
+    "heel wedge",
+    "SP",
+    13,
+    2,
+    1,
+    3.42,
+    25.96
+   ],
+   [
+    "underpronation correction insoles",
+    "SP",
+    1,
+    1,
+    1,
+    1.27,
+    12.98
+   ],
+   [
+    "metatarsal pads for men",
+    "SP",
+    58,
+    1,
+    0,
+    2.16,
+    0
+   ],
+   [
+    "foot pads",
+    "SP",
+    31,
+    1,
+    0,
+    1.88,
+    0
+   ],
+   [
+    "lateral heel wedge",
+    "SP",
+    8,
+    1,
+    0,
+    0.35,
+    0
+   ]
+  ]
+ },
+ "targets": {
+  "total": 23,
+  "winners": 1,
+  "needsAttention": 2,
+  "highAcos": 1,
+  "noSales": 0,
+  "lowCtr": 1,
+  "rows": [
+   [
+    "corrective shoe inserts",
+    "Broad",
+    "Category",
+    9.82,
+    12.98,
+    75.65,
+    5,
+    1
+   ],
+   [
+    "dancers pads for feet",
+    "Broad",
+    "Category",
+    4,
+    0,
+    null,
+    2,
+    0
+   ],
+   [
+    "lateral heel wedge",
+    "Broad",
+    "Category",
+    2.96,
+    25.96,
+    11.4,
+    3,
+    1
+   ],
+   [
+    "heel wedges for men",
+    "Broad",
+    "Category",
+    2.17,
+    0,
+    null,
+    1,
+    0
+   ],
+   [
+    "posting heel wedges",
+    "Broad",
+    "Category",
+    2.16,
+    0,
+    null,
+    1,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 34,
+  "actionable": 5,
+  "critical": 4,
+  "warning": 1,
+  "byType": {
+   "Listing images": 14,
+   "Title": 4,
+   "Title differentiation": 4,
+   "Inactive": 3,
+   "Buy Box lost": 1,
+   "Buy Box gained": 1,
+   "Hijacker": 1,
+   "Hijacker liquidation": 1,
+   "Reimbursable units": 1,
+   "Brand": 1,
+   "Dimensions": 1,
+   "Out of stock": 1,
+   "Stranded": 1
+  }
+ }
+}
