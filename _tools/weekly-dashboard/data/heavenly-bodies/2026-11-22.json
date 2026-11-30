@@ -1,0 +1,175 @@
+{
+  "_source": "Sellerise MCP, account Heavenly Bodies Studio, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "week": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "prevWeek": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "current": {
+    "revenue": 10495.54,
+    "salesTaxes": 607.76,
+    "units": 176,
+    "ppcSpend": 422.72,
+    "ppcSales": 1434.6,
+    "ppcClicks": 591,
+    "ppcImpressions": 151253,
+    "ppcOrders": 24,
+    "productSales": 9864.1
+  },
+  "prev": {
+    "revenue": 11513.32,
+    "salesTaxes": 743.37,
+    "units": 192,
+    "ppcSpend": 577.07,
+    "ppcSales": 1800,
+    "ppcClicks": 840,
+    "ppcImpressions": 230415,
+    "ppcOrders": 29,
+    "productSales": 10768.1
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "revenue": 1454.41,
+      "salesTaxes": 89.41,
+      "productSales": 1365
+    },
+    {
+      "date": "2026-11-23",
+      "revenue": 1193.57,
+      "salesTaxes": 79.57,
+      "productSales": 1114
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 1427.09,
+      "salesTaxes": 92.16,
+      "productSales": 1327
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 1126.26,
+      "salesTaxes": 76.26,
+      "productSales": 1050
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 1564.81,
+      "salesTaxes": 89.84,
+      "productSales": 1470.3
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 2549.66,
+      "salesTaxes": 130.18,
+      "productSales": 2408.4
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 1179.74,
+      "salesTaxes": 50.34,
+      "productSales": 1129.4
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0HB125M7H",
+      "title": "Heavenly Bodies Tarot: Deck and Hardback Guidebook (Deluxe Boxset) [Hardcover] Lily Ashwell and Blu",
+      "cur": {
+        "revenue": 8741.66,
+        "salesTaxes": 526.45,
+        "units": 149,
+        "sessions": 1555,
+        "productSales": 8195
+      },
+      "prev": {
+        "revenue": 9446.31,
+        "salesTaxes": 617.09,
+        "units": 162,
+        "sessions": 2024,
+        "productSales": 8816.5
+      }
+    },
+    {
+      "asin": "B0HB19P39M",
+      "title": "Heavenly Bodies Astrology: Deck and Hardback Guidebook (Deluxe Boxset) [Hardcover] Lily Ashwell",
+      "cur": {
+        "revenue": 808.24,
+        "salesTaxes": 39.77,
+        "units": 17,
+        "sessions": 330,
+        "productSales": 765
+      },
+      "prev": {
+        "revenue": 720.65,
+        "salesTaxes": 52.31,
+        "units": 15,
+        "sessions": 402,
+        "productSales": 675
+      }
+    },
+    {
+      "asin": "B0HB6KJXPX",
+      "title": "Heavenly Bodies Tarot & Astrology: Deck and Hardback Guidebook (Deluxe Boxset) - 2 pack [Hardcover] Lily Ashwell and Blu",
+      "cur": {
+        "revenue": 427.06,
+        "salesTaxes": 17.06,
+        "units": 5,
+        "sessions": 180,
+        "productSales": 410
+      },
+      "prev": {
+        "revenue": 1116.28,
+        "salesTaxes": 54.49,
+        "units": 13,
+        "sessions": 180,
+        "productSales": 1066
+      }
+    },
+    {
+      "asin": "B0HB783R1K",
+      "title": "Heavenly Bodies Tarot: Deck and Hardback Guidebook (Deluxe Boxset) - 3 pack [Hardcover] Lily Ashwell and Blu",
+      "cur": {
+        "revenue": 340.38,
+        "salesTaxes": 24.48,
+        "units": 3,
+        "sessions": 27,
+        "productSales": 315.9
+      },
+      "prev": {
+        "revenue": 230.08,
+        "salesTaxes": 19.48,
+        "units": 2,
+        "sessions": 29,
+        "productSales": 210.6
+      }
+    },
+    {
+      "asin": "B0HB73ZMDP",
+      "title": "Heavenly Bodies Astrology: Deck and Hardback Guidebook (Deluxe Boxset) - 3 pack [Hardcover] Lily Ashwell",
+      "cur": {
+        "revenue": 178.2,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 12,
+        "productSales": 178.2
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 25,
+        "productSales": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Black Friday, Nov 27 was the peak day at $2,408, the strongest single day of the week, and Thanksgiving followed close behind at $1,470. The Astrology Boxset grew to $765 (+13.3%) on 17 units as its conversion climbed to 5.2% (+38.1%), and the Tarot 3-pack rose to $315 (+50.0%). The Tarot Deluxe Boxset converted at 9.6% (+19.7%), turning its traffic into sales more efficiently than last week.",
+    "**Metrics to Watch —** The easing in total sales to $9,864 (-8.4% WoW) was primarily driven by a deliberate pullback in ad spend to $422 (prior $577), which brought PPC revenue to $1,434 (-20.3%), while organic held strong at $8,429 (-6.0% WoW). The Tarot Deluxe Boxset came in at $8,195 (-7.0%) as sessions eased to 1555 (-23.2%), yet its conversion improved to 9.6% (+19.7%), and the Tarot & Astrology 2-pack dipped to $410 (-61.5%) on steady sessions of 180. We are focused on rebuilding traffic to the Tarot Deluxe Boxset and the 2-pack to restore volume.",
+    "**Ad Spend Efficiency —** ROAS improved to 3.39x from 3.12x and TACoS fell to 4.3% from 5.36%, so every ad dollar worked harder and advertising took a smaller share of total sales. ACOS came in at 29.5% with a 0.39% ad CTR and a 4.06% ad conversion rate. Spend was set lower to protect efficiency, and we are now redeploying it toward the highest-converting terms to grow volume while holding ROAS above 3.39x.",
+    "**Actions This Week —** Raise budget on the Tarot Deluxe Boxset's top-converting search terms to win back sessions from 1555 while keeping ACOS at or below 29.5%. Build on the Astrology Boxset's 5.2% conversion with added keyword coverage to grow beyond $765. Test new ad creative for the Tarot & Astrology 2-pack to lift the 0.39% ad CTR and convert its 180 sessions into more orders."
+  ]
+}
