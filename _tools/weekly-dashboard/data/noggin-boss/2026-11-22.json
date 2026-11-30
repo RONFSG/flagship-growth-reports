@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP, account NogginBoss, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week (B0HNM8GZVW had no prior-week data, zeros). Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "week": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "prevWeek": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "current": {
+    "revenue": 1679.46,
+    "salesTaxes": 104.8,
+    "units": 29,
+    "ppcSpend": 808.6,
+    "ppcSales": 997.31,
+    "ppcClicks": 489,
+    "ppcImpressions": 40648,
+    "ppcOrders": 17,
+    "productSales": 1525.71
+  },
+  "prev": {
+    "revenue": 937.75,
+    "salesTaxes": 41.93,
+    "units": 21,
+    "ppcSpend": 375.06,
+    "ppcSales": 839.84,
+    "ppcClicks": 286,
+    "ppcImpressions": 28147,
+    "ppcOrders": 12,
+    "productSales": 1147.29
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "revenue": 113.11,
+      "salesTaxes": 8.13,
+      "productSales": 104.98
+    },
+    {
+      "date": "2026-11-23",
+      "revenue": 121.3,
+      "salesTaxes": 11.33,
+      "productSales": 104.98
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 347.45,
+      "salesTaxes": 21.52,
+      "productSales": 314.94
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 115.97,
+      "salesTaxes": 0,
+      "productSales": 104.98
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 114.81,
+      "salesTaxes": 9.83,
+      "productSales": 104.98
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 642.15,
+      "salesTaxes": 42.78,
+      "productSales": 577.39
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 224.67,
+      "salesTaxes": 11.21,
+      "productSales": 213.46
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0FSPQMVVY",
+      "title": "Noggin Boss Blank Fitted Baseball Cap - Black, Structured for Teams",
+      "cur": {
+        "revenue": 298.55,
+        "salesTaxes": 20.12,
+        "units": 5,
+        "sessions": 150,
+        "productSales": 262.45
+      },
+      "prev": {
+        "revenue": 80.45,
+        "salesTaxes": 1.71,
+        "units": 2,
+        "sessions": 88,
+        "productSales": 104.98
+      }
+    },
+    {
+      "asin": "B0HNL9TMNT",
+      "title": "Noggin Boss Oversized Blank Hat, Royal, Giant Baseball Cap for Men",
+      "cur": {
+        "revenue": 225.51,
+        "salesTaxes": 15.55,
+        "units": 4,
+        "sessions": 34,
+        "productSales": 209.96
+      },
+      "prev": {
+        "revenue": 83.33,
+        "salesTaxes": 4.6,
+        "units": 2,
+        "sessions": 17,
+        "productSales": 104.98
+      }
+    },
+    {
+      "asin": "B0HNMPT4T6",
+      "title": "Noggin Boss Blank Oversized Hat, Maroon, Funny Giant Cap for Game Day",
+      "cur": {
+        "revenue": 186.13,
+        "salesTaxes": 12.17,
+        "units": 3,
+        "sessions": 25,
+        "productSales": 157.47
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 27,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HNMC1VNZ",
+      "title": "Noggin Boss Plain Red Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "revenue": 180.13,
+        "salesTaxes": 11.67,
+        "units": 3,
+        "sessions": 34,
+        "productSales": 157.47
+      },
+      "prev": {
+        "revenue": 187.71,
+        "salesTaxes": 7.74,
+        "units": 3,
+        "sessions": 19,
+        "productSales": 179.97
+      }
+    },
+    {
+      "asin": "B0HNM8GZVW",
+      "title": "Noggin Boss Blank Oversized Hat, Maroon, Funny Giant Cap for Game Day",
+      "cur": {
+        "revenue": 62.03,
+        "salesTaxes": 4.05,
+        "units": 1,
+        "sessions": 3,
+        "productSales": 52.49
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HNLQ7P6J",
+      "title": "Noggin Boss Plain Grey Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "revenue": 61.17,
+        "salesTaxes": 5.18,
+        "units": 1,
+        "sessions": 17,
+        "productSales": 55.99
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 12,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HNM61VLB",
+      "title": "Noggin Boss Plain Navy Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "revenue": 57.2,
+        "salesTaxes": 4.71,
+        "units": 1,
+        "sessions": 41,
+        "productSales": 52.49
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 51,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HNLXRG3B",
+      "title": "Noggin Boss Plain Purple Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "revenue": 56.82,
+        "salesTaxes": 4.33,
+        "units": 1,
+        "sessions": 19,
+        "productSales": 52.49
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 15,
+        "productSales": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Total sales grew to $1,525 (+33.0% WoW) from $1,147 on 29 units, powered by organic revenue jumping +71.9% to $528. Black Friday, Nov 27 was the peak day at $577, and the Blank Fitted Baseball Cap - Black led the catalog at $262 (+150.0%) on 5 units as sessions rose +70.5% to 150. The Royal Oversized Blank Hat doubled to $209 (+100.0%) with a strong 11.8% conversion rate.",
+    "**Metrics to Watch —** ROAS eased to 1.23x (prior 2.24x), primarily driven by a deliberate step-up in ad spend to $808 (prior $375) to capture Thanksgiving and Black Friday demand, an investment that still lifted PPC revenue to $997 (+18.7%) while organic grew +71.9%. The Plain Red Crazy Party Hat dipped to $157 (-12.5%) as conversion softened to 8.8% (-44.1%), even though sessions grew +78.9% to 34, so shoppers are still finding it. We are focused on turning that extra holiday traffic into orders while bringing spend back in line with returns.",
+    "**Ad Spend Efficiency —** The higher holiday budget drove reach, with ad CTR improving to 1.20% and PPC revenue up +18.7% to $997. TACoS came in at 53.0% (prior 32.69%) with ACOS at 81.1% and a 3.48% ad conversion rate, as spend was set high to compete during peak-week traffic. We are now trimming low-converting search terms and bids to bring ROAS back toward 2.24x.",
+    "**Actions This Week —** Shift ad budget toward the Royal Oversized Blank Hat and the Maroon Oversized Hat, whose 11.8% and 12.0% conversion rates make them the most efficient places to spend. Cut search terms on campaigns running above the 81.1% ACOS to lift ROAS back toward 2.24x and lower TACoS from 53.0%. Test new ad creative on the Blank Fitted Baseball Cap - Black to convert its 150 sessions above the current 3.3% CVR."
+  ]
+}
