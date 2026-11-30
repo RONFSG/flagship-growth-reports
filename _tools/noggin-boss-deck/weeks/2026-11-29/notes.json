@@ -1,0 +1,72 @@
+{
+  "_week": "2026-11-23 to 2026-11-29 (Week 48), Noggin Boss. Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Revenue rose to $1,895 from $1,051 (+80%): 31 orders vs 21. Black Friday (Fri) was the best day at $642 and 10 orders.",
+    "The Black fitted cap jumped to $415 (7 units) from $80, and Oversized hats grew to $860 from $400."
+  ],
+  "refunds_title": "No refunds this week",
+  "refunds": [
+    "No refunds this week or last week."
+  ],
+  "pacing_reco": "November is at $3,632 through the 29th, almost 6x October's $627; pace points to about $3,762.",
+  "ads_context": [
+    "Ad spend rose 70% to $784; ad sales rose to $1,207 (ROAS 1.5 vs 1.8).",
+    "ACoS rose to 64.9% from 55.0%, but TACoS eased to 41.3% from 44.0% as organic sales grew."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $159 spend, $420 sales, 8 orders (38% ACoS). Competitor ads: $95, $315, 5 orders (30%).",
+    "Category keywords: $509 spend, $472 sales, 8 orders (108% ACoS); auto ads: $21, no sales."
+  ],
+  "bid_moves": [
+    "Lower the bid on “giant hat” broad: $127 spend for 2 orders (121% ACoS).",
+    "Cut “big head hat” and “oversize hat” broad and “oversized hats” exact: $65, no sales.",
+    "Add “oversized baseball hat”, “gigantic baseball hat” and “oversize caps” as exact keywords."
+  ],
+  "coupons": [
+    "This week: no coupon redemptions.",
+    "Last week: no coupon redemptions."
+  ],
+  "promotions": [
+    "No promotion orders this week (8 last week, $262 in discounts).",
+    "Black Friday sales came without a promotion running."
+  ],
+  "events": [
+    "Cyber Monday is Nov 30.",
+    "Holiday gifting and game-day searches run through December.",
+    "Plan a December promotion for the Black fitted cap and Oversized hats."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records or rating trend for Noggin Boss over the last 90 days.",
+    "The listings are new, so there may be no reviews yet."
+  ],
+  "reviews_reco": [
+    "Request reviews on every BF/CM order so first ratings land in December.",
+    "Check ratings on the Black fitted cap, this week's top seller (7 units, $415)."
+  ],
+  "recommendations": [
+    ["Ads", "Lower the bid on “giant hat” broad ($127 spend, 2 orders, 121% ACoS).", "Ads team", "This week"],
+    ["Ads", "Pause “big head hat”, “oversize hat” broad and “oversized hats” exact ($65, no sales) and the auto campaign ($21, no sales).", "Ads team", "This week"],
+    ["Ads", "Shift budget to branded and competitor targeting (38% and 30% ACoS).", "Ads team", "This week"],
+    ["Ads", "Add “oversized baseball hat”, “gigantic baseball hat” and “oversize caps” as exact keywords.", "Ads team", "This week"],
+    ["Listings", "Review the 124 actionable Sellerise alerts, incl. 64 critical.", "Account team", "This week"],
+    ["Marketing", "Set up a December promotion for the Black fitted cap and Oversized hats.", "Account team", "By Dec 4"],
+    ["Inventory", "Confirm FBA stock: Sellerise shows 0 stock on every selling hat.", "Account team", "This week"]
+  ],
+  "position": [
+    "November to date: $3,632 in 29 days vs October's full $627.",
+    "This week reached $1,895 (+80%), led by Black Friday and the Black fitted cap."
+  ],
+  "next_steps": [
+    "Trim high-ACoS category targets.",
+    "Harvest converting searches.",
+    "Plan December promotion.",
+    "Confirm stock by hat."
+  ],
+  "data_ask": [
+    "Inventory sheet / FBA stock by hat.",
+    "Product costs (COGS) in Sellerise.",
+    "December deal and coupon plan.",
+    "Review tracking turned on."
+  ]
+}

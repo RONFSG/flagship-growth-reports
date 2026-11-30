@@ -262,7 +262,7 @@
   ],
   [
    "11/10",
-   27.14,
+   26.29,
    0.0,
    null,
    null,
@@ -362,7 +362,7 @@
   [
    "11/21",
    109.28,
-   682.37,
+   734.86,
    null,
    null,
    10,
@@ -376,13 +376,97 @@
    null,
    0,
    113.11
+  ],
+  [
+   "11/23",
+   116.32,
+   157.47,
+   null,
+   null,
+   2,
+   121.3
+  ],
+  [
+   "11/24",
+   88.25,
+   157.47,
+   null,
+   null,
+   3,
+   347.45
+  ],
+  [
+   "11/25",
+   81.9,
+   52.49,
+   null,
+   null,
+   1,
+   115.97
+  ],
+  [
+   "11/26",
+   102.46,
+   104.98,
+   null,
+   null,
+   2,
+   114.81
+  ],
+  [
+   "11/27",
+   179.74,
+   419.92,
+   null,
+   null,
+   7,
+   642.15
+  ],
+  [
+   "11/28",
+   125.55,
+   104.98,
+   null,
+   null,
+   2,
+   224.67
+  ],
+  [
+   "11/29",
+   89.36,
+   209.96,
+   null,
+   null,
+   3,
+   329.08
   ]
  ],
  "CAMP_META": {
-  "week": "Nov 15–21, 2026",
-  "prior": "Nov 8–14",
-  "weekStart": "2026-11-15",
+  "week": "Nov 22–28, 2026",
+  "prior": "Nov 15–21",
+  "weekStart": "2026-11-22",
   "cur": {
+   "revenue": 1679.46,
+   "orders": 28,
+   "units": 29,
+   "net": 659.38,
+   "margin": 39.26,
+   "refunds": 0.0,
+   "refundRate": 0.0,
+   "promos": 0.0,
+   "coupons": 0,
+   "promo": 0,
+   "sns": 0,
+   "spend": 808.6,
+   "adSales": 997.31,
+   "acos": 81.08,
+   "tacos": 48.15,
+   "clicks": 489,
+   "impr": 40648,
+   "adOrders": 17,
+   "cpc": 1.65
+  },
+  "prev": {
    "revenue": 937.75,
    "orders": 19,
    "units": 21,
@@ -402,27 +486,6 @@
    "impr": 28168,
    "adOrders": 12,
    "cpc": 1.31
-  },
-  "prev": {
-   "revenue": 438.96,
-   "orders": 5,
-   "units": 5,
-   "net": 175.87,
-   "margin": 40.07,
-   "refunds": 0.0,
-   "refundRate": 0.0,
-   "promos": 0.0,
-   "coupons": 0,
-   "promo": 0,
-   "sns": 0,
-   "spend": 210.45,
-   "adSales": 379.95,
-   "acos": 55.39,
-   "tacos": 47.94,
-   "clicks": 213,
-   "impr": 58039,
-   "adOrders": 5,
-   "cpc": 0.99
   }
  },
  "notes": "Sellerise NogginBoss US, USD",
