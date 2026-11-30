@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP, account CaddyO, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "week": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "prevWeek": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "current": {
+    "revenue": 4223.43,
+    "salesTaxes": 236.98,
+    "units": 164,
+    "ppcSpend": 930.91,
+    "ppcSales": 2459.94,
+    "ppcClicks": 656,
+    "ppcImpressions": 146039,
+    "ppcOrders": 78,
+    "productSales": 3983.46
+  },
+  "prev": {
+    "revenue": 2093.61,
+    "salesTaxes": 144.35,
+    "units": 68,
+    "ppcSpend": 592.84,
+    "ppcSales": 1177.45,
+    "ppcClicks": 474,
+    "ppcImpressions": 123488,
+    "ppcOrders": 32,
+    "productSales": 2000.45
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "revenue": 492.2,
+      "salesTaxes": 32.02,
+      "productSales": 457.19
+    },
+    {
+      "date": "2026-11-23",
+      "revenue": 352.71,
+      "salesTaxes": 24.77,
+      "productSales": 327.94
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 595.11,
+      "salesTaxes": 33.53,
+      "productSales": 561.58
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 422.35,
+      "salesTaxes": 27.41,
+      "productSales": 394.94
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 810.37,
+      "salesTaxes": 49.98,
+      "productSales": 760.39
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 1127.03,
+      "salesTaxes": 52.68,
+      "productSales": 1074.35
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 423.66,
+      "salesTaxes": 16.59,
+      "productSales": 407.07
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0G3T7LL5V",
+      "title": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Blue",
+      "cur": {
+        "revenue": 1067.95,
+        "salesTaxes": 62.05,
+        "units": 46,
+        "sessions": 310,
+        "productSales": 1005.9
+      },
+      "prev": {
+        "revenue": 451.06,
+        "salesTaxes": 31.57,
+        "units": 17,
+        "sessions": 227,
+        "productSales": 419.75
+      }
+    },
+    {
+      "asin": "B0DSGQV1T5",
+      "title": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12 &16oz Cans - Black",
+      "cur": {
+        "revenue": 698.72,
+        "salesTaxes": 44.43,
+        "units": 30,
+        "sessions": 185,
+        "productSales": 651.3
+      },
+      "prev": {
+        "revenue": 420.34,
+        "salesTaxes": 29.55,
+        "units": 16,
+        "sessions": 115,
+        "productSales": 398.04
+      }
+    },
+    {
+      "asin": "B0FY3ZJHM8",
+      "title": "CaddyO Black Dual Travel Tote Bag",
+      "cur": {
+        "revenue": 432.61,
+        "salesTaxes": 20.55,
+        "units": 11,
+        "sessions": 144,
+        "productSales": 412.06
+      },
+      "prev": {
+        "revenue": 40.08,
+        "salesTaxes": 2.62,
+        "units": 1,
+        "sessions": 52,
+        "productSales": 37.46
+      }
+    },
+    {
+      "asin": "B0G3T5N7YB",
+      "title": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans",
+      "cur": {
+        "revenue": 349.32,
+        "salesTaxes": 23.67,
+        "units": 15,
+        "sessions": 115,
+        "productSales": 325.65
+      },
+      "prev": {
+        "revenue": 176.96,
+        "salesTaxes": 13.41,
+        "units": 7,
+        "sessions": 103,
+        "productSales": 166.45
+      }
+    },
+    {
+      "asin": "B0GS3N2NM3",
+      "title": "CaddyO Wrapsulator Insulated Can Cooler Sleeve for 12 & 16 oz Cans, Regular",
+      "cur": {
+        "revenue": 272.01,
+        "salesTaxes": 8.25,
+        "units": 6,
+        "sessions": 36,
+        "productSales": 263.76
+      },
+      "prev": {
+        "revenue": 223.27,
+        "salesTaxes": 14.46,
+        "units": 4,
+        "sessions": 20,
+        "productSales": 208.81
+      }
+    },
+    {
+      "asin": "B0DSGRTT4G",
+      "title": "CaddyO Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Camo",
+      "cur": {
+        "revenue": 252.63,
+        "salesTaxes": 13.82,
+        "units": 11,
+        "sessions": 45,
+        "productSales": 238.81
+      },
+      "prev": {
+        "revenue": 109.65,
+        "salesTaxes": 8.33,
+        "units": 4,
+        "sessions": 30,
+        "productSales": 101.32
+      }
+    },
+    {
+      "asin": "B0FWGYCLWB",
+      "title": "CaddyO Elegant Leather Insulated Wine Tote Chiller, This Wine Chiller Tote will actual take a warm bottle and chill it …",
+      "cur": {
+        "revenue": 192.1,
+        "salesTaxes": 12.26,
+        "units": 4,
+        "sessions": 31,
+        "productSales": 179.84
+      },
+      "prev": {
+        "revenue": 277.45,
+        "salesTaxes": 19.67,
+        "units": 5,
+        "sessions": 54,
+        "productSales": 284.76
+      }
+    },
+    {
+      "asin": "B0DQM48GQ7",
+      "title": "CaddyO Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
+      "cur": {
+        "revenue": 185.9,
+        "salesTaxes": 12.22,
+        "units": 8,
+        "sessions": 44,
+        "productSales": 173.68
+      },
+      "prev": {
+        "revenue": 81.12,
+        "salesTaxes": 4.41,
+        "units": 3,
+        "sessions": 34,
+        "productSales": 79.61
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Total sales nearly doubled to $3,983 (+99.1% WoW) on 164 units, with organic revenue up +85.1% to $1,523. Black Friday, Fri Nov 27, was the peak day at $1,074, following a strong Thanksgiving at $760. The Wrapsulator Can Cooler - Blue led the lineup at $1,005 (+139.6%) as units rose +170.6% to 46 and conversion climbed to 14.8% (+98.1%), and the Black Dual Travel Tote Bag jumped to $412 (+1000.0%).",
+    "**Metrics to Watch —** The only soft spot was the Wrapsulator Can Cooler Sleeve, Regular, where conversion eased to 16.7% (-16.7%) because sessions grew faster (+80.0% to 36) than orders. Even so, its sales still rose +26.3% to $263 and units grew +50.0% to 6, so the extra traffic is real demand. Sales also settled to $407 on Sat Nov 28 after the Black Friday peak, which is the normal holiday pattern. We are focused on turning the Sleeve's new traffic into more orders and carrying Black Friday momentum into Cyber Monday.",
+    "**Ad Spend Efficiency —** ROAS improved to 2.64x from 1.99x and TACoS fell to 23.4% from 29.64%, so ads returned more per dollar while taking a smaller share of total sales. Ad spend rose to $930 (prior $592) to meet holiday demand, and PPC revenue grew faster at $2,459 (+108.9%), with ACOS at 37.8%, a 0.45% ad CTR and an 11.89% ad conversion rate. We are refreshing ad creative to lift the 0.45% CTR and keep ROAS at or above 2.64x.",
+    "**Actions This Week —** Keep budget behind the Wrapsulator Can Cooler - Blue and the Black version, whose conversion rates of 14.8% and 16.2% make them the most efficient places to spend through Cyber Week. Trim search terms running above the 37.8% ACOS to hold ROAS at 2.64x or better. Add targeted ad coverage for the Black Dual Travel Tote Bag to build on its 144 sessions and lift its 7.6% conversion rate."
+  ]
+}
