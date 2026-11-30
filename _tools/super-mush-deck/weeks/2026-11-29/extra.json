@@ -1,0 +1,418 @@
+{
+ "_source": "Sellerise MCP, account SuperMush, marketplace US, pulled 2026-11-30 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 2 – 8",
+   "revenue": 8895.72,
+   "units": 451,
+   "orders": 418,
+   "impressions": 253910,
+   "clicks": 1387,
+   "refundUnits": 6,
+   "refundRate": 1.44,
+   "spend": 2084.78,
+   "adSales": 2546.26,
+   "acos": 81.88,
+   "tacos": 23.44
+  },
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 8925.51,
+   "units": 432,
+   "orders": 398,
+   "impressions": 239244,
+   "clicks": 1175,
+   "refundUnits": 5,
+   "refundRate": 1.26,
+   "spend": 2305.44,
+   "adSales": 2117.56,
+   "acos": 108.87,
+   "tacos": 25.83
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 10291.98,
+   "units": 503,
+   "orders": 452,
+   "impressions": 181185,
+   "clicks": 1328,
+   "refundUnits": 10,
+   "refundRate": 2.21,
+   "spend": 2886.64,
+   "adSales": 1874.15,
+   "acos": 154.02,
+   "tacos": 28.05
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 9856.79,
+   "units": 492,
+   "orders": 431,
+   "impressions": 130020,
+   "clicks": 854,
+   "refundUnits": 10,
+   "refundRate": 2.32,
+   "spend": 2612.98,
+   "adSales": 2073.31,
+   "acos": 126.03,
+   "tacos": 26.51,
+   "net": 3292.49,
+   "refunds": 223.09,
+   "adOrders": 98,
+   "cpc": 3.06,
+   "cvr": 11.48
+  }
+ ],
+ "mtd": {
+  "through": "2026-11-29",
+  "days": 29,
+  "revenue": 39462.31,
+  "units": 1946,
+  "orders": 1757,
+  "spend": 10228.35,
+  "adSales": 9028.6,
+  "acos": 113.29,
+  "tacos": 25.92,
+  "refundRate": 1.94
+ },
+ "mtdLY": {
+  "through": "2025-11-29",
+  "days": 29,
+  "revenue": 37486.64,
+  "units": 1320,
+  "orders": 1189,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 0.93
+ },
+ "daily": [
+  [
+   "2026-11-16",
+   1571.07,
+   414.12,
+   193.88,
+   53,
+   10
+  ],
+  [
+   "2026-11-17",
+   1358.72,
+   174.34,
+   117.19,
+   58,
+   8
+  ],
+  [
+   "2026-11-18",
+   1811.73,
+   227.44,
+   251.88,
+   76,
+   10
+  ],
+  [
+   "2026-11-19",
+   1764.61,
+   285.48,
+   229.87,
+   76,
+   12
+  ],
+  [
+   "2026-11-20",
+   1432.21,
+   892.07,
+   425.73,
+   72,
+   26
+  ],
+  [
+   "2026-11-21",
+   1285.84,
+   470.7,
+   249.85,
+   61,
+   12
+  ],
+  [
+   "2026-11-22",
+   1741.05,
+   399.49,
+   201.87,
+   79,
+   13
+  ],
+  [
+   "2026-11-23",
+   1414.63,
+   257.68,
+   319.44,
+   59,
+   14
+  ],
+  [
+   "2026-11-24",
+   1084.03,
+   168.89,
+   179.92,
+   46,
+   8
+  ],
+  [
+   "2026-11-25",
+   1266.91,
+   107.72,
+   114.74,
+   50,
+   5
+  ],
+  [
+   "2026-11-26",
+   1163.36,
+   362.55,
+   470.96,
+   50,
+   20
+  ],
+  [
+   "2026-11-27",
+   2090.46,
+   648.95,
+   412.98,
+   91,
+   19
+  ],
+  [
+   "2026-11-28",
+   1221.08,
+   536.55,
+   263.04,
+   60,
+   15
+  ],
+  [
+   "2026-11-29",
+   1616.32,
+   530.64,
+   312.23,
+   75,
+   17
+  ]
+ ],
+ "searchTerms": {
+  "total": 120,
+  "winners": 5,
+  "harvest": 0,
+  "negative": 2,
+  "noPurchase": 2,
+  "rows": [
+   [
+    "supermush",
+    "SP",
+    138,
+    11,
+    3,
+    43.44,
+    147.53
+   ],
+   [
+    "supermush gummies",
+    "SP",
+    119,
+    12,
+    4,
+    62.89,
+    99.14
+   ],
+   [
+    "super mush daily sleep gummies",
+    "SP",
+    13,
+    3,
+    3,
+    18.27,
+    95.96
+   ],
+   [
+    "super mush",
+    "SP",
+    73,
+    8,
+    4,
+    33.81,
+    65.56
+   ],
+   [
+    "super mush gummies",
+    "SP",
+    135,
+    8,
+    3,
+    52.71,
+    49.97
+   ],
+   [
+    "super mush creatine gummies",
+    "SP",
+    10,
+    5,
+    2,
+    33.24,
+    47.98
+   ],
+   [
+    "super mush daily passion gummies",
+    "SP",
+    12,
+    5,
+    2,
+    21.66,
+    25.98
+   ],
+   [
+    "super mush energy gummies",
+    "SP",
+    75,
+    4,
+    1,
+    22.04,
+    23.99
+   ]
+  ],
+  "category": [
+   [
+    "sleep gummies",
+    "SB",
+    147,
+    6,
+    4,
+    32.5,
+    95.96
+   ],
+   [
+    "horny goat weed gummies",
+    "SP",
+    272,
+    4,
+    2,
+    6.68,
+    71.97
+   ],
+   [
+    "creatine gummies",
+    "SP",
+    2146,
+    33,
+    2,
+    296.13,
+    47.98
+   ],
+   [
+    "spicy gummies for couples",
+    "SP",
+    4466,
+    24,
+    2,
+    80.09,
+    47.98
+   ],
+   [
+    "mushroom gummy",
+    "SP",
+    539,
+    4,
+    2,
+    10.87,
+    47.98
+   ]
+  ]
+ },
+ "targets": {
+  "total": 361,
+  "winners": 14,
+  "needsAttention": 32,
+  "highAcos": 20,
+  "noSales": 2,
+  "lowCtr": 13,
+  "rows": [
+   [
+    "creatine gummies",
+    "Exact",
+    "Category",
+    307.02,
+    47.98,
+    639.89,
+    33,
+    2
+   ],
+   [
+    "energy gummies",
+    "Exact",
+    "Category",
+    114.24,
+    0,
+    null,
+    11,
+    0
+   ],
+   [
+    "spicy gummies for couples",
+    "Exact",
+    "Category",
+    97.59,
+    47.98,
+    203.4,
+    27,
+    2
+   ],
+   [
+    "mushroom gummies",
+    "Exact",
+    "Category",
+    70.55,
+    23.99,
+    294.08,
+    15,
+    1
+   ],
+   [
+    "sleep aid",
+    "Exact",
+    "Category",
+    60.1,
+    0,
+    null,
+    11,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 152,
+  "actionable": 41,
+  "critical": 36,
+  "warning": 5,
+  "byType": {
+   "Listing price": 54,
+   "Buy Box gained": 25,
+   "Buy Box lost": 24,
+   "Hijacker": 11,
+   "Reimbursable units": 10,
+   "Listing images": 7,
+   "Hijacker liquidation": 5,
+   "Rating drop": 4,
+   "Rating star gain": 3,
+   "Rating star drop": 2,
+   "Bullets": 2,
+   "Inactive": 2,
+   "Low inventory fee": 1,
+   "Days of supply": 1,
+   "Title": 1
+  }
+ }
+}

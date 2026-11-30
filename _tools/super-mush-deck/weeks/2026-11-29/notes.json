@@ -1,0 +1,100 @@
+{
+  "_week": "2026-11-23 to 2026-11-29 (Week 48). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Black Friday (Fri Nov 27) was the best day at $2,090; the rest of the week ran $1,084 to $1,616 a day.",
+    "The 10-count line drove most of the dip: $726 vs $1,003 (-28%). Creatine 60-count grew 48% to $641."
+  ],
+  "refunds_title": "Refunds steady",
+  "refunds": [
+    "Refund money was $223 vs $157 last week; no single product stands out yet."
+  ],
+  "pacing_reco": "November is 5.3% ahead of the same days last year; the 10-count line and ad efficiency are the levers for December.",
+  "ads_context": [
+    "Ad spend fell 9.5% to $2,613 while ad sales rose 10.6% to $2,073.",
+    "ACoS improved from 154.0% to 126.0%; TACoS from 28.1% to 26.5%."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $380 spend, $693 sales (54.9% ACoS), 29 orders.",
+    "Category keywords: $1,610 spend for $710 sales (226.7% ACoS).",
+    "Auto spend was cut 46% to $364."
+  ],
+  "bid_moves": [
+    "Lower the bid on “creatine gummies” exact: $307 spent for 2 orders.",
+    "Pause “energy gummies” and “sleep aid” exact: no sales this week.",
+    "54 campaigns spent $517 with no sales; review and trim."
+  ],
+  "coupons": [
+    "This week: 17 coupon orders (vs 10 last week).",
+    "Subscribe & Save: 116 orders (vs 122)."
+  ],
+  "promotions": [
+    "This week: 63 promotion orders, $251 in discounts (vs 104 and $420 last week).",
+    "Less discounting over Black Friday kept net payout up 4.0% to $3,292."
+  ],
+  "events": [
+    "Cyber Monday is Nov 30; BF/CM results land in next week's deck.",
+    "December holiday deals and shipping cut-offs: to confirm with the account team."
+  ],
+  "reviews_title": "Review data not available",
+  "reviews_body": [
+    "Sellerise refused the review request: review insights are switched off for AI tools on this account.",
+    "So no star rating or review counts are shown this week. That is a settings block, not zero reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review insights for SuperMush in Sellerise (Settings → AI Integrations) so the deck can show ratings.",
+    "Sellerise also logged 4 rating-drop alerts in the last 30 days; read the newest low-star reviews."
+  ],
+  "recommendations": [
+    [
+      "Ads",
+      "Cut the bid on “creatine gummies” exact ($307 for 2 orders) and move budget to branded exact terms.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Pause the no-sale targets (“energy gummies”, “sleep aid”) and the 54 zero-sale campaigns ($517).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Rein in category keywords (226.7% ACoS) to keep TACoS under the 26.5% this week.",
+      "Ads team",
+      "Next 2 weeks"
+    ],
+    [
+      "Inventory",
+      "Restock the 10-count gummies: about 4.9 weeks available at current pace.",
+      "Account team",
+      "This week"
+    ],
+    [
+      "Catalog",
+      "Look into the 10-count Passion drop ($461 vs $739) and the 11 hijacker alerts.",
+      "Account team",
+      "This week"
+    ],
+    [
+      "Account health",
+      "Turn on Sellerise review and search-query access for this account.",
+      "Account team",
+      "Next week"
+    ]
+  ],
+  "position": [
+    "November to date: $39,462, up 5.3% on the same days last year ($37,487), pacing to about $40.8K.",
+    "This week held near $10K, with Black Friday the strongest day."
+  ],
+  "next_steps": [
+    "Trim category and no-sale ad spend.",
+    "Restock the 10-count gummies.",
+    "Check the 10-count Passion slide.",
+    "Plan December deals."
+  ],
+  "data_ask": [
+    "Sellerise review and search-query (SQP) access turned on.",
+    "Inventory sheet update with an as-of date.",
+    "December deal and coupon plan."
+  ]
+}
