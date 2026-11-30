@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP, account Addasound, marketplace US, targetCurrency USD. Totals: get_account_metrics groupBy none per week. Daily: get_account_metrics per single day. Products: ASINs/titles/units/sessions from get_products salesProfitSummaryByAsin; productSales (plus revenue/salesTaxes) via per-ASIN get_account_metrics for week and prior week. Total Sales = productSales (= Amazon Ordered Product Sales). Pulled 2026-11-30.",
+  "week": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "prevWeek": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "current": {
+    "revenue": 256.35,
+    "salesTaxes": 13.91,
+    "units": 4,
+    "ppcSpend": 333.23,
+    "ppcSales": 282.52,
+    "ppcClicks": 336,
+    "ppcImpressions": 139401,
+    "ppcOrders": 3,
+    "productSales": 264.62
+  },
+  "prev": {
+    "revenue": 464.18,
+    "salesTaxes": 28.99,
+    "units": 10,
+    "ppcSpend": 381.87,
+    "ppcSales": 408,
+    "ppcClicks": 687,
+    "ppcImpressions": 151188,
+    "ppcOrders": 6,
+    "productSales": 683.11
+  },
+  "daily": [
+    {
+      "date": "2026-11-22",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-11-23",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 49.54,
+      "salesTaxes": 2.8,
+      "productSales": 55.64
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 159.92,
+      "salesTaxes": 8.04,
+      "productSales": 157.43
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 46.89,
+      "salesTaxes": 3.07,
+      "productSales": 51.55
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B07WSH15FW",
+      "title": "ADDASOUND Crystal 2832 QD Call Center Headset, Dual-Ear, Noise Cancelling",
+      "cur": {
+        "revenue": 94.94,
+        "salesTaxes": 8.04,
+        "units": 1,
+        "sessions": 11,
+        "productSales": 92.45
+      },
+      "prev": {
+        "revenue": 99.85,
+        "salesTaxes": 7.4,
+        "units": 1,
+        "sessions": 8,
+        "productSales": 92.45
+      }
+    },
+    {
+      "asin": "B0HCRD1RXJ",
+      "title": "ADDASOUND Epic 501 USB and 3.5mm Headset, Noise Cancelling Mic, Mono",
+      "cur": {
+        "revenue": 64.98,
+        "salesTaxes": 0.0,
+        "units": 1,
+        "sessions": 31,
+        "productSales": 64.98
+      },
+      "prev": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 1,
+        "sessions": 54,
+        "productSales": 64.98
+      }
+    },
+    {
+      "asin": "B0HCRH3V8J",
+      "title": "ADDASOUND Crystal SR2731 USB Headset with Noise Cancelling Mic, Mono",
+      "cur": {
+        "revenue": 49.54,
+        "salesTaxes": 2.8,
+        "units": 1,
+        "sessions": 4,
+        "productSales": 55.64
+      },
+      "prev": {
+        "revenue": 50.01,
+        "salesTaxes": 3.27,
+        "units": 1,
+        "sessions": 14,
+        "productSales": 55.64
+      }
+    },
+    {
+      "asin": "B0BSV7V95M",
+      "title": "ADDASOUND Epic 302 USB Headset with Noise Cancelling Mic and DSP, Stereo",
+      "cur": {
+        "revenue": 46.89,
+        "salesTaxes": 3.07,
+        "units": 1,
+        "sessions": 34,
+        "productSales": 51.55
+      },
+      "prev": {
+        "revenue": 144.89,
+        "salesTaxes": 5.7,
+        "units": 3,
+        "sessions": 34,
+        "productSales": 154.65
+      }
+    },
+    {
+      "asin": "B0HCFB99PS",
+      "title": "ADDASOUND Crystal 2871 Premium QD Call Center Headset, Single-Ear",
+      "cur": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0.0
+      },
+      "prev": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 0,
+        "sessions": 1,
+        "productSales": 0.0
+      }
+    },
+    {
+      "asin": "B0HCRLF41N",
+      "title": "ADDASOUND Crystal SR2831 USB Headset with Noise Cancelling Mic, Mono",
+      "cur": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 0,
+        "sessions": 5,
+        "productSales": 0.0
+      },
+      "prev": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 2,
+        "sessions": 17,
+        "productSales": 158.58
+      }
+    },
+    {
+      "asin": "B07WRF6ZMM",
+      "title": "ADDASOUND Crystal 2731 QD Call Center Headset, Single-Ear, Noise Cancelling",
+      "cur": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 0,
+        "sessions": 4,
+        "productSales": 0.0
+      },
+      "prev": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 0,
+        "sessions": 5,
+        "productSales": 0.0
+      }
+    },
+    {
+      "asin": "B07WNKL6PB",
+      "title": "ADDASOUND Crystal 2732 QD Call Center Headset, Dual-Ear, Noise Cancelling",
+      "cur": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 0,
+        "sessions": 35,
+        "productSales": 0.0
+      },
+      "prev": {
+        "revenue": 0.0,
+        "salesTaxes": 0.0,
+        "units": 0,
+        "sessions": 37,
+        "productSales": 0.0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Wednesday, Nov 25 was the peak day at $157, kicking off the Thanksgiving week. The Crystal 2832 QD Call Center Headset, Dual-Ear held steady at $92 (+0.0%) while sessions grew +37.5% to 11, and the Crystal SR2731 USB Headset, Mono converted at a standout 25.0% (+250.0%) to deliver $55. The Epic 501 USB and 3.5mm Headset also lifted conversion to 3.2% (+74.2%), bringing in $64.",
+    "**Metrics to Watch —** Total sales eased to $264 (prior week $683, -61.3% WoW) on 4 units, mainly because ad spend was pulled back to $333 (prior $381) and PPC revenue followed at $282 (-30.8%). All of the week's sales came Tue Nov 24 to Thu Nov 26, led by $157 on Wednesday. The Epic 302 USB Headset, Stereo held its traffic at 34 sessions (+0.0%) but converted at 2.9% (-66.7%), which gives it the most room to recover. We are focusing on turning the Epic 302's steady traffic back into orders to rebuild volume.",
+    "**Ad Spend Efficiency —** Ad spend came down to $333 from $381 as we tightened budgets over the holiday week. ROAS came in at 0.85x (prior 1.07x) with ACOS at 117.9%, TACoS at 125.9%, a 0.24% ad CTR and a 0.89% ad conversion rate, so this week is about correcting efficiency rather than adding spend. We are moving budget toward the headsets that convert, cutting non-converting search terms and refreshing ad creative to lift the 0.24% CTR.",
+    "**Actions This Week —** Shift ad budget toward the Crystal SR2731 USB Headset, Mono (25.0% conversion) and the Crystal 2832 QD Headset (9.1% conversion), the two most efficient converters this week. Pause or cut search terms on campaigns running above the 117.9% ACOS to bring ROAS back toward 1.07x. Test new ad creative on the Epic 302 USB Headset, Stereo to convert its 34 sessions above the current 2.9%."
+  ]
+}
