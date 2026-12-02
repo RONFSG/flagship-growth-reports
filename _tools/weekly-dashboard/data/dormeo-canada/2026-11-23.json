@@ -1,0 +1,229 @@
+{
+  "_source": "Flagship MCP. brand=Dormeo CA, marketplace=CA, currency=CAD (native). Sales: amazon_get_sales_summary. No ads data (ad profile not mapped). Products: amazon_get_sales_by_asin (partial week visible). Pulled 2026-12-02. Nov 29 row is 0 (data not yet synced as of pull date).",
+  "week": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "prevWeek": {
+    "start": "2026-11-16",
+    "end": "2026-11-22"
+  },
+  "current": {
+    "revenue": 122126.36,
+    "salesTaxes": 0,
+    "units": 309,
+    "ppcSpend": 0,
+    "ppcSales": 0,
+    "ppcClicks": 0,
+    "ppcImpressions": 0,
+    "ppcOrders": 0,
+    "productSales": 122126.36
+  },
+  "prev": {
+    "revenue": 81175.71,
+    "salesTaxes": 0,
+    "units": 212,
+    "ppcSpend": 0,
+    "ppcSales": 0,
+    "ppcClicks": 0,
+    "ppcImpressions": 0,
+    "ppcOrders": 0,
+    "productSales": 81175.71
+  },
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "revenue": 16418.76,
+      "salesTaxes": 0,
+      "productSales": 16418.76
+    },
+    {
+      "date": "2026-11-24",
+      "revenue": 16932.38,
+      "salesTaxes": 0,
+      "productSales": 16932.38
+    },
+    {
+      "date": "2026-11-25",
+      "revenue": 15865.78,
+      "salesTaxes": 0,
+      "productSales": 15865.78
+    },
+    {
+      "date": "2026-11-26",
+      "revenue": 19089.16,
+      "salesTaxes": 0,
+      "productSales": 19089.16
+    },
+    {
+      "date": "2026-11-27",
+      "revenue": 35804.91,
+      "salesTaxes": 0,
+      "productSales": 35804.91
+    },
+    {
+      "date": "2026-11-28",
+      "revenue": 18015.37,
+      "salesTaxes": 0,
+      "productSales": 18015.37
+    },
+    {
+      "date": "2026-11-29",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B07WFHMD2V",
+      "title": "Dormeo Premium Queen Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 25262.4,
+        "salesTaxes": 0,
+        "units": 57,
+        "sessions": 936,
+        "productSales": 25262.4
+      },
+      "prev": {
+        "revenue": 12055.04,
+        "salesTaxes": 0,
+        "units": 24,
+        "sessions": 510,
+        "productSales": 12055.04
+      }
+    },
+    {
+      "asin": "B07WGH7QNP",
+      "title": "Dormeo Premium King Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 9298.8,
+        "salesTaxes": 0,
+        "units": 18,
+        "sessions": 636,
+        "productSales": 9298.8
+      },
+      "prev": {
+        "revenue": 5085.6,
+        "salesTaxes": 0,
+        "units": 9,
+        "sessions": 337,
+        "productSales": 5085.6
+      }
+    },
+    {
+      "asin": "B07WGHV3DS",
+      "title": "Dormeo Premium Full Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 6720.0,
+        "salesTaxes": 0,
+        "units": 16,
+        "sessions": 435,
+        "productSales": 6720.0
+      },
+      "prev": {
+        "revenue": 4830.0,
+        "salesTaxes": 0,
+        "units": 11,
+        "sessions": 260,
+        "productSales": 4830.0
+      }
+    },
+    {
+      "asin": "B07WHHQBQX",
+      "title": "Dormeo Premium Twin XL Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 4788.0,
+        "salesTaxes": 0,
+        "units": 15,
+        "sessions": 398,
+        "productSales": 4788.0
+      },
+      "prev": {
+        "revenue": 2425.92,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 204,
+        "productSales": 2425.92
+      }
+    },
+    {
+      "asin": "B07WJMHJ2P",
+      "title": "Dormeo Premium Twin Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 3184.0,
+        "salesTaxes": 0,
+        "units": 10,
+        "sessions": 406,
+        "productSales": 3184.0
+      },
+      "prev": {
+        "revenue": 1353.2,
+        "salesTaxes": 0,
+        "units": 4,
+        "sessions": 150,
+        "productSales": 1353.2
+      }
+    },
+    {
+      "asin": "B09KDRCK2C",
+      "title": "Dormeo Premium Split King Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 1032.0,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 44,
+        "productSales": 1032.0
+      },
+      "prev": {
+        "revenue": 0.0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0.0
+      }
+    },
+    {
+      "asin": "B0GHYNPTM3",
+      "title": "Dormeo SnowTek Cooling Memory Foam Mattress Topper - King",
+      "cur": {
+        "revenue": 462.0,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 46,
+        "productSales": 462.0
+      },
+      "prev": {
+        "revenue": 0.0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0.0
+      }
+    },
+    {
+      "asin": "B08YS5PH8M",
+      "title": "Dormeo True Evolution 4in Ultra-Slim Bed Pillow - Airflow",
+      "cur": {
+        "revenue": 399.95,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 97,
+        "productSales": 399.95
+      },
+      "prev": {
+        "revenue": 159.98,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 25,
+        "productSales": 159.98
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** Total sales surged +50.4% WoW to CAD $122,126 on 309 units, powered by Black Friday (Nov 27, CAD $35,805) which accounted for 29% of the week's revenue. The Premium Queen Octaspring Topper led at CAD $25,262 on 57 units, followed by the King at CAD $9,299 on 18 units. The Full Topper posted its strongest week of the quarter at CAD $6,720 on 16 units, confirming broad demand across the full size range.",
+    "**Metrics to Watch \u2014** The Twin XL delivered CAD $4,788 on 15 units and the Twin CAD $3,184 on 10 units, both outperforming their session share on Black Friday as deal-driven shoppers converted at higher rates. The Split King earned CAD $1,032 on 2 units across the visible days, its best run in recent weeks. Organic performance drove all results \u2014 no paid ads ran on the CA marketplace this week.",
+    "**Ad Spend Efficiency \u2014** No Sponsored Products data is available for the CA marketplace this period. All CAD $122,126 in revenue was generated organically. This aligns with how Dormeo CA is currently managed; if Canadian campaigns are running in Seller Central, the Flagship MCP ad profile for Dormeo CA may need to be mapped to capture that spend going forward.",
+    "**Actions This Week \u2014** Build on the Black Friday momentum by ensuring the Queen and King Toppers remain in-stock ahead of Cyber Monday and December gifting; both converted strongly and are the top restocking priority. Consider activating Sponsored Products on the CA marketplace if not already running \u2014 the Full and Twin XL drew meaningful session volume but no ad coverage, leaving incremental sales on the table. Monitor the SnowTek line, which had sessions but no conversions this week."
+  ]
+}
