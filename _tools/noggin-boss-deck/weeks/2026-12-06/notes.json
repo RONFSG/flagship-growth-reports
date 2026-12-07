@@ -1,0 +1,107 @@
+{
+  "_week": "2026-11-30 to 2026-12-06 (Week 49). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Sales fell to $1,261 from $1,895 (-33%), 17 orders vs 31. Cyber Monday (Nov 30) brought $509; every day after was $75–$242.",
+    "Oversized Novelty Hats fell most ($386 vs $860, -55%). The Navy and Red L/XL party hats grew to $216 and $195."
+  ],
+  "refunds_title": "One refund this week",
+  "refunds": [
+    "1 refund ($70.79), a 5.88% refund rate on 17 orders. Last week had none."
+  ],
+  "pacing_reco": "December is $752 through Dec 6, pacing to about $3.9K vs $4,141 in November. Ad spend has to come down to sales before the gifting push.",
+  "ads_context": [
+    "Spend $609 (-23%) brought only $590 in ad sales (-60%): ACoS 103.3% vs 53.8%.",
+    "TACoS rose to 48.3% (41.5%). Spend climbed on Sat and Sun ($113, $148) while sales were $75 and $81."
+  ],
+  "ads_strategy": [
+    "Category keywords: $351 for $485 (72.5% ACoS), the only strategy near break-even.",
+    "Competitor targets: $137 for $52. Branded: $120 for $52; Sponsored Brands spent $87 with no sales."
+  ],
+  "bid_moves": [
+    "Raise “giant baseball cap” (phrase): $19 for $127 (6.7x).",
+    "Cut “noggin boss giant hat” exact (SP + SB): $52, no sales.",
+    "Cut “oversized hat” / “oversized hats” exact: $55, no sales."
+  ],
+  "coupons": [
+    "This week: no coupon orders.",
+    "Last week: no coupon orders."
+  ],
+  "promotions": [
+    "This week: no promotion orders (none last week either).",
+    "No discounts ran in the week after Cyber Monday."
+  ],
+  "events": [
+    "Christmas gifting: Dec 7–20 is the last stretch for orders that arrive by Dec 25.",
+    "Gag-gift and sports-fan searches peak before Christmas; keep the winning hat keywords funded.",
+    "Deal or coupon set-up: confirm with the account team this week."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise found no review records, rating trend or negative reviews for the Noggin Boss products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for Noggin Boss in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Reviews matter here: ad clicks convert at 2.7% on the keyword targets, so the listing page is where sales are lost."
+  ],
+  "recommendations": [
+    [
+      "Ads",
+      "Pause the 4 campaigns with spend and no sales ($122), incl. the Sponsored Brands branded ones.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Cut competitor product targets: $137 for $52 in sales.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Negate or pause “noggin boss giant hat” and “oversized hat(s)” exact ($107, no sales).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Move budget to “giant baseball cap” (6.7x) and “giant hat” broad ($84 for $155).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Cap weekend spend: Sat–Sun cost $261 for $156 in sales.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Listings",
+      "Review the 122 actionable alerts (62 critical), incl. 75 inactive and 2 suppressed listings.",
+      "Account team",
+      "This week"
+    ],
+    [
+      "Marketing",
+      "Test a Christmas coupon on the Navy and Red party hats, the two lines that grew.",
+      "Account team",
+      "By Dec 10"
+    ]
+  ],
+  "position": [
+    "December is $752 through Dec 6 and pacing to about $3.9K, vs $4,141 in November (first year on Amazon).",
+    "Ads cost more than they sold this week (ACoS 103%); fixing that is the priority."
+  ],
+  "next_steps": [
+    "Cut no-sale ads and competitor targets.",
+    "Fund the giant-cap keywords that sell.",
+    "Clear critical listing alerts.",
+    "Test a Christmas coupon."
+  ],
+  "data_ask": [
+    "Inventory sheet page (none published yet).",
+    "Product costs (COGS) in Sellerise.",
+    "Review tracking turned on in Sellerise.",
+    "Christmas deal and coupon plan."
+  ]
+}

@@ -34,7 +34,8 @@
   "B0HNLTLWHS": "Oversized Hat – Powder Blue L/XL",
   "B0HNM6MGZG": "Oversized Hat – Pink L/XL",
   "B0GX9LBJTT": "Cotton Cap – White L/XL",
-  "B0HNL7FHCM": "Party Hat – Navy S/M"
+  "B0HNL7FHCM": "Party Hat – Navy S/M",
+  "B0HNM81KDP": "Party Hat – Orange S/M"
  },
  "_about": "Brand settings for the shared weekly deck (see _tools/BRAND_DECK_RUNBOOK.md). invPage/recPage empty = no sheet page published yet. brandTerms = words that make a search 'branded'. sqpAsin is filled by deck.py init. names = short product names by ASIN."
 }

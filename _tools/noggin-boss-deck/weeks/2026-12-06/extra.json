@@ -1,0 +1,393 @@
+{
+ "_source": "Sellerise MCP, account NogginBoss, marketplace US, pulled 2026-12-07 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 170.91,
+   "units": 2,
+   "orders": 2,
+   "impressions": 60015,
+   "clicks": 217,
+   "refundUnits": 0,
+   "refundRate": 0.0,
+   "spend": 208.76,
+   "adSales": 224.97,
+   "acos": 92.79,
+   "tacos": 122.15
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 1050.86,
+   "units": 23,
+   "orders": 21,
+   "impressions": 32533,
+   "clicks": 319,
+   "refundUnits": 0,
+   "refundRate": 0.0,
+   "spend": 461.85,
+   "adSales": 839.84,
+   "acos": 54.99,
+   "tacos": 43.95
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 1895.43,
+   "units": 33,
+   "orders": 31,
+   "impressions": 35755,
+   "clicks": 488,
+   "refundUnits": 0,
+   "refundRate": 0.0,
+   "spend": 786.55,
+   "adSales": 1462.23,
+   "acos": 53.79,
+   "tacos": 41.5
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 1261.25,
+   "units": 19,
+   "orders": 17,
+   "impressions": 22669,
+   "clicks": 409,
+   "refundUnits": 1,
+   "refundRate": 5.88,
+   "spend": 609.19,
+   "adSales": 589.91,
+   "acos": 103.27,
+   "tacos": 48.3,
+   "net": 413.69,
+   "refunds": 70.79,
+   "adOrders": 10,
+   "cpc": 1.49,
+   "cvr": 2.44
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-06",
+  "days": 6,
+  "revenue": 752.49,
+  "units": 9,
+  "orders": 7,
+  "spend": 509.41,
+  "adSales": 379.95,
+  "acos": 134.07,
+  "tacos": 67.7,
+  "refundRate": 14.29
+ },
+ "mtdLY": {
+  "revenue": 0,
+  "units": 0,
+  "orders": 0,
+  "spend": 0
+ },
+ "daily": [
+  [
+   "2026-11-23",
+   121.3,
+   116.32,
+   157.47,
+   2,
+   2
+  ],
+  [
+   "2026-11-24",
+   347.45,
+   88.25,
+   157.47,
+   6,
+   3
+  ],
+  [
+   "2026-11-25",
+   115.97,
+   81.9,
+   52.49,
+   2,
+   1
+  ],
+  [
+   "2026-11-26",
+   114.81,
+   102.46,
+   104.98,
+   2,
+   2
+  ],
+  [
+   "2026-11-27",
+   642.15,
+   179.74,
+   419.92,
+   10,
+   7
+  ],
+  [
+   "2026-11-28",
+   224.67,
+   125.55,
+   104.98,
+   4,
+   2
+  ],
+  [
+   "2026-11-29",
+   329.08,
+   89.36,
+   209.96,
+   5,
+   3
+  ],
+  [
+   "2026-11-30",
+   508.76,
+   99.78,
+   209.96,
+   10,
+   5
+  ],
+  [
+   "2026-12-01",
+   242.04,
+   59.79,
+   74.99,
+   2,
+   1
+  ],
+  [
+   "2026-12-02",
+   163.02,
+   59.27,
+   0,
+   1,
+   0
+  ],
+  [
+   "2026-12-03",
+   97.98,
+   58.73,
+   79.99,
+   1,
+   1
+  ],
+  [
+   "2026-12-04",
+   93.28,
+   70.4,
+   74.99,
+   1,
+   1
+  ],
+  [
+   "2026-12-05",
+   74.99,
+   112.99,
+   74.99,
+   1,
+   1
+  ],
+  [
+   "2026-12-06",
+   81.18,
+   148.23,
+   74.99,
+   1,
+   1
+  ]
+ ],
+ "searchTerms": {
+  "total": 169,
+  "winners": 1,
+  "harvest": 0,
+  "negative": 5,
+  "noPurchase": 6,
+  "rows": [
+   [
+    "noggin boss",
+    "SP",
+    376,
+    17,
+    1,
+    15.38,
+    52.49
+   ],
+   [
+    "noggin boss giant hat",
+    "SP",
+    468,
+    17,
+    0,
+    17.67,
+    0
+   ],
+   [
+    "noggin boss giant hat",
+    "SB",
+    344,
+    17,
+    0,
+    42.48,
+    0
+   ],
+   [
+    "noggin boss",
+    "SB",
+    295,
+    14,
+    0,
+    24.79,
+    0
+   ],
+   [
+    "noggin boss giant hat nfl",
+    "SP",
+    45,
+    3,
+    0,
+    3.14,
+    0
+   ],
+   [
+    "noggin boss hat",
+    "SP",
+    15,
+    2,
+    1,
+    2.12,
+    0
+   ]
+  ],
+  "category": [
+   [
+    "giant baseball cap",
+    "SP",
+    36,
+    11,
+    2,
+    14.54,
+    127.48
+   ],
+   [
+    "giant jumbo-size baseball hat",
+    "SP",
+    1,
+    1,
+    1,
+    1.17,
+    79.99
+   ],
+   [
+    "big head hat",
+    "SP",
+    78,
+    4,
+    1,
+    7.97,
+    74.99
+   ],
+   [
+    "jumbo hat",
+    "SP",
+    2,
+    1,
+    1,
+    1.44,
+    74.99
+   ],
+   [
+    "jumbo baseball cap",
+    "SB",
+    1,
+    1,
+    1,
+    1.2,
+    74.99
+   ]
+  ]
+ },
+ "targets": {
+  "total": 94,
+  "winners": 5,
+  "needsAttention": 23,
+  "highAcos": 1,
+  "noSales": 9,
+  "lowCtr": 2,
+  "rows": [
+   [
+    "giant hat",
+    "Broad",
+    "Category",
+    84.23,
+    154.98,
+    54.35,
+    53,
+    2
+   ],
+   [
+    "noggin boss giant hat (SB)",
+    "Exact",
+    "Brand",
+    39.45,
+    0,
+    null,
+    15,
+    0
+   ],
+   [
+    "oversized hat",
+    "Exact",
+    "Category",
+    32.37,
+    0,
+    null,
+    21,
+    0
+   ],
+   [
+    "oversized hats",
+    "Exact",
+    "Category",
+    22.97,
+    0,
+    null,
+    17,
+    0
+   ],
+   [
+    "noggin boss (SB)",
+    "Exact",
+    "Brand",
+    20.12,
+    0,
+    null,
+    10,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 1459,
+  "actionable": 122,
+  "critical": 62,
+  "warning": 60,
+  "byType": {
+   "Listing price": 675,
+   "Buy Box gained": 225,
+   "Category": 78,
+   "Inactive": 75,
+   "Title": 71,
+   "Brand": 69,
+   "Bullets": 69,
+   "Description": 68,
+   "Buy Box lost": 60,
+   "Parent ASIN changed": 40,
+   "Child ASINs changed": 20,
+   "Images": 5,
+   "Suppression": 2,
+   "Unsuppression": 2
+  }
+ }
+}
