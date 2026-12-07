@@ -1,0 +1,75 @@
+{
+"_week": "2026-11-30 to 2026-12-06 (Week 49). Written from this week's numbers.",
+"week_story": [
+"Revenue rose 41% to $106,788, the best week in the 8-week trend; Sunday Dec 6 was the top day at $23,354.",
+"The Flavor-Wrapped Kit rose 87% to $64,313 (1,607 units); Super Butter Flavor-Wrapped rose 68% to $10,755.",
+"Pop Cups 6-Packs fell 74% to $1,800: Super Butter Pop Cups dropped to $1,754 from $6,903 with no stock available."
+],
+"refunds_title": "Refunds flat, rate slightly lower",
+"refunds": [
+"Refund money was $1,031 vs $1,011; the refund rate eased to 2.3% from 2.4%.",
+"Butter Pop bags had 39 refunded units ($358) and the Popper 18 ($334)."
+],
+"pacing_reco": "December is $91,935 through Dec 6 vs $178,094 for the same days last year (48% behind); at the current $15,322 a day it paces to about $475.0K vs $1.10M last December.",
+"ads_context": [
+"Ad spend rose 9% to $11,737 while ad sales rose 14% to $47,143, so ACoS fell to 24.9% from 26.2%.",
+"TACoS fell to 11.0% from 14.3% because organic sales grew faster; ROAS was 4.0."
+],
+"ads_strategy": [
+"Brand defense: $4,142 (+45%) at 19.2% ACoS, 565 orders. Branded keywords: $4,102 (−12%) at 25.1% ACoS.",
+"Category keywords: $2,052 (−11%) at 38.9% ACoS, 169 orders. Auto: $744 (+90%) at 27.4%.",
+"Competitor targeting: $204 for $662 in sales."
+],
+"bid_moves": [
+"Scale Kit bowl defense ($2,082 for $10,609, 19.6% ACoS) and Butter Pop “opopop” broad ($248 for $2,103).",
+"Lower SB “opopop” exact in the Kit campaign: $261 for $514 (50.9% ACoS).",
+"Pause SB “opopop” exact in the Butter campaign ($121, 24 clicks, no sales) and 37 no-sale campaigns ($271)."
+],
+"coupons": [
+"This week: 1 coupon order (22 last week).",
+"Subscribe & Save orders: 39 (88 last week)."
+],
+"promotions": [
+"This week: 100 promotion orders and $189 in discounts (vs 154 and $377).",
+"Promotions are a small lever right now; most growth came without discounts."
+],
+"events": [
+"December gifting: last FBA ship-by dates for Christmas delivery.",
+"Priority: Pop Cups and Gift Set back in stock.",
+"Plan holiday deals for the Flavor-Wrapped line."
+],
+"reviews_title": "Ratings steady, no new reviews",
+"reviews_body": [
+"Sellerise tracks 6 review ASINs: no new reviews dated in the last 90 days.",
+"Current ratings: Salty Caramel Flavor-Wrapped 4.5, Popper 4.3, Pop Cups 4.2, Butter Pop 4.2, Gift Set 3.9, Traditional 9-Pack 3.5."
+],
+"reviews_reco": [
+"Check review requests for the Flavor-Wrapped line, now 81% of sales.",
+"Sellerise lists 212 critical alerts in 30 days: 201 Buy Box lost and 11 out of stock."
+],
+"recommendations": [
+["Inventory", "Restock Pop Cups 6-Packs and the Gift Set: 0 available, Super Butter Pop Cups fell 75%.", "Account team", "This week"],
+["Inventory", "Confirm the Kit's 1,265 inbound units are checked in; the sheet shows 0 available.", "Account team", "This week"],
+["Ads", "Keep scaling Kit bowl defense (19.6% ACoS) and Butter Pop broad (11.8%).", "Ads team", "This week"],
+["Ads", "Lower SB “opopop” exact in the Kit campaign (50.9% ACoS) and category keywords (38.9%).", "Ads team", "This week"],
+["Ads", "Pause the 37 no-sale campaigns ($271) and the no-sale SB “opopop” exact target ($121).", "Ads team", "This week"],
+["Ads", "Add the 16 converting searches as exact keywords; review the 6 negative candidates.", "Ads team", "This week"],
+["Account health", "Review the 201 Buy Box lost alerts and the Butter Pop refunds (39 units).", "Account team", "Next week"]
+],
+"position": [
+"December is 48% behind last year to date and pacing to about $475.0K.",
+"This week rose 41% to $106.8K on the Kit, with ACoS down to 24.9% and TACoS to 11.0%."
+],
+"next_steps": [
+"Restock Pop Cups and Gift Set.",
+"Scale efficient defense and broad.",
+"Cut no-sale spend.",
+"Lock December gifting deals."
+],
+"data_ask": [
+"Inventory sheet date.",
+"Inbound ETAs for Pop Cups and Gift Set.",
+"December deal and coupon plan.",
+"Review request settings."
+]
+}

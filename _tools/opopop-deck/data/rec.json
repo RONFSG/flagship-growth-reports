@@ -1,5 +1,5 @@
 {
- "asOf": "Nov 24, 2026",
+ "asOf": "Nov 30, 2026",
  "ytd": 20478.85,
  "units": 2120,
  "shipments": 478,
@@ -8,7 +8,7 @@
  "missing": 3148,
  "receiveRate": 99.7,
  "recoveryRate": 99.8,
- "resolved": 102,
+ "resolved": 72,
  "mtd": 684.96,
  "mtdUnits": 74,
  "monthly": [
@@ -63,10 +63,6 @@
    11175.77
   ],
   [
-   "Shipment Reconciliation",
-   6181.48
-  ],
-  [
    "Lost_Inbound",
    4619.67
   ],
@@ -75,8 +71,16 @@
    2309.48
   ],
   [
+   "Lost Inventory",
+   1711.18
+  ],
+  [
    "CustomerServiceIssue",
    1310.39
+  ],
+  [
+   "Shipment Reconciliation",
+   1047.76
   ],
   [
    "Lost_Warehouse",
@@ -84,11 +88,7 @@
   ],
   [
    "Damaged Inventory",
-   277.96
-  ],
-  [
-   "Lost Inventory",
-   80.45
+   58.93
   ],
   [
    "Damaged_Inbound",
@@ -148,79 +148,70 @@
    "note": "Amazon investigated shipment FBA194JF0459 and initiated a reimbursement for 32 missing units under Reimbursement ID 20736049021.",
    "status": "Reimbursed",
    "units": 35,
-   "value": 45.4
+   "value": 22.7
   },
   {
    "id": "19329201991",
    "date": "Jan 23, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed 5 missing units in shipment FBA194NMWQ3V and initiated a reimbursement of 22.70 USD.",
    "status": "Reimbursed",
    "units": 5,
-   "value": 386.3
+   "value": 363.6
   },
   {
    "id": "19329298641",
    "date": "Jan 23, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed 24 missing units in shipment FBA193Q96C6S and initiated a reimbursement of 363.60 USD.",
    "status": "Reimbursed",
    "units": 24,
-   "value": 431.14
+   "value": 67.54
   },
   {
    "id": "19336776091",
    "date": "Jan 24, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA194GL3804 and initiated a reimbursement of 67.54 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 122.04
+   "value": 54.5
   },
   {
    "id": "19356930051",
    "date": "Jan 27, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA194GXFSZL and initiated a reimbursement of 54.50 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 90.82
+   "value": 36.32
   },
   {
    "id": "19373957031",
    "date": "Jan 30, 2026",
    "type": "Lost Inventory",
    "note": "Amazon confirmed 8 missing units in shipment FBA19509XVMS and initiated a reimbursement of 36.32 USD.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 8,
-   "value": 36.32
-  },
-  {
-   "id": "19408730851",
-   "date": "Feb 4, 2026",
-   "type": "Shipment Reconciliation",
-   "note": "Amazon sent a notification advising the seller to review inventory and send additional stock for low-inventory ASINs B0C7YCVC17, B09W47WCF1, and B0C5ZCT9DK.",
-   "status": "Reimbursed",
-   "units": 1,
-   "value": 76.3
+   "value": 0.0
   },
   {
    "id": "19431783191",
    "date": "Feb 5, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA194JD1GMH and initiated a reimbursement of 38.15 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 59.95
+   "value": 21.8
   },
   {
    "id": "19436363341",
    "date": "Feb 6, 2026",
    "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA194J9DVLJ and initiated a reimbursement of 21.80 USD.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 21.8
+   "value": 0.0
   },
   {
    "id": "19452127421",
@@ -238,61 +229,52 @@
    "note": "Amazon reviewed shipment FBA19570K87W and determined that 2 overage units for FNSKU B0B6YZ6L56 were virtual, subsequently removing them from inventory.",
    "status": "Reimbursed",
    "units": 2,
-   "value": 45.4
+   "value": 22.7
   },
   {
    "id": "19476019531",
    "date": "Feb 12, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed 5 missing units in shipment FBA195HWSL8G and initiated a reimbursement of 22.70 USD.",
    "status": "Reimbursed",
    "units": 5,
-   "value": 36.32
+   "value": 13.62
   },
   {
    "id": "19476556061",
    "date": "Feb 12, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed 3 missing units in shipment FBA194B91V92 and initiated a reimbursement of 13.62 USD.",
    "status": "Reimbursed",
    "units": 3,
-   "value": 18.16
+   "value": 4.54
   },
   {
    "id": "19503950621",
    "date": "Feb 17, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19508GQ6V and initiated a reimbursement of 4.54 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 26.34
+   "value": 21.8
   },
   {
    "id": "19521325861",
    "date": "Feb 19, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA195RRH1DQ and initiated a reimbursement of 21.80 USD.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 21.8
+   "value": 0.0
   },
   {
    "id": "19559445581",
    "date": "Feb 26, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA196JKCRG4 and initiated a reimbursement of 4.54 USD under Reimbursement ID 21166173281.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 4.54
-  },
-  {
-   "id": "19574771711",
-   "date": "Feb 27, 2026",
-   "type": "Shipment Reconciliation",
-   "note": "Amazon notified the seller of low inventory levels and recommended stock replenishment for high-selling FBA ASINs.",
-   "status": "Reimbursed",
-   "units": 1,
-   "value": 92.65
+   "value": 0.0
   },
   {
    "id": "19572425631",
@@ -304,22 +286,13 @@
    "value": 0.0
   },
   {
-   "id": "19613091301",
-   "date": "Mar 6, 2026",
-   "type": "Shipment Reconciliation",
-   "note": "Amazon notified the seller regarding search-suppressed listings due to missing or non-compliant product attributes.",
-   "status": "Reimbursed",
-   "units": 1,
-   "value": 23.02
-  },
-  {
    "id": "19624423341",
    "date": "Mar 9, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed 1 missing unit in shipment FBA196BLXGRD and initiated a reimbursement of 11.51 USD under Reimbursement ID 21259719611.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 16.05
+   "value": 4.54
   },
   {
    "id": "19624724401",
@@ -328,7 +301,7 @@
    "note": "Amazon confirmed 1 missing unit in shipment FBA19782BSBN and initiated a reimbursement of 4.54 USD under Reimbursement ID 21316160531.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 104.42
+   "value": 99.88
   },
   {
    "id": "19624748241",
@@ -337,16 +310,16 @@
    "note": "Amazon confirmed 22 missing units in shipment FBA1970MZCG0 and initiated a reimbursement of 99.88 USD under Reimbursement ID 21321937811.",
    "status": "Reimbursed",
    "units": 22,
-   "value": 104.42
+   "value": 4.54
   },
   {
    "id": "19625098951",
    "date": "Mar 9, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA197H9Z8CP and initiated a reimbursement of 4.54 USD under Reimbursement ID 21297118231.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 4.54
+   "value": 0.0
   },
   {
    "id": "19654845901",
@@ -355,7 +328,7 @@
    "note": "Amazon confirmed that shipment FBA19782N69M has no discrepancy following automatic reconciliation.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 9.08
+   "value": 4.54
   },
   {
    "id": "19697447571",
@@ -364,7 +337,7 @@
    "note": "Amazon confirmed 1 missing unit in shipment FBA19781LMGG and initiated a reimbursement of 4.54 USD under Reimbursement ID 21334537571.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 12.21
+   "value": 7.67
   },
   {
    "id": "19697456801",
@@ -373,25 +346,25 @@
    "note": "Amazon confirmed missing units in shipment FBA197RC0Q4S and initiated a reimbursement of 7.67 USD under Reimbursement ID 21405460021.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 12.21
+   "value": 4.54
   },
   {
    "id": "19697562091",
    "date": "Mar 19, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed 1 missing unit in shipment FBA197830WR3 and initiated a reimbursement of 4.54 USD under Reimbursement ID 21404947261.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 4.54
+   "value": 0.0
   },
   {
    "id": "19729315471",
    "date": "Mar 21, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon confirmed missing units in shipment FBA1979WTNZR and initiated a reimbursement of 11.51 USD under Reimbursement ID 21428143051.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 11.51
+   "value": 0.0
   },
   {
    "id": "19729425961",
@@ -405,11 +378,11 @@
   {
    "id": "19748120841",
    "date": "Mar 23, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed that misplaced units for transactions 20075067223304 and 20075067223307 were reimbursed under Reimbursement ID 21148977141.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 61.36
+   "value": 30.68
   },
   {
    "id": "19748258141",
@@ -418,16 +391,16 @@
    "note": "Amazon confirmed 4 missing units in shipment FBA19631KRHV and initiated a reimbursement of 30.68 USD under Reimbursement ID 21515453441.",
    "status": "Reimbursed",
    "units": 4,
-   "value": 44.3
+   "value": 13.62
   },
   {
    "id": "19780005071",
    "date": "Mar 26, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed 3 missing units in shipment FBA197Q3MYCB and initiated a reimbursement of 13.62 USD under Reimbursement ID 21447235791.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 3,
-   "value": 13.62
+   "value": 0.0
   },
   {
    "id": "19779719791",
@@ -443,9 +416,9 @@
    "date": "Mar 26, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon completed the investigation for FNSKU X004LVZQRR and confirmed reimbursement ID 21148977141 was issued for 2 misplaced units totaling 10.90 USD across transaction IDs 20075067223307 and 20075067223304.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 2,
-   "value": 10.9
+   "value": 0.0
   },
   {
    "id": "19781406291",
@@ -470,9 +443,9 @@
    "date": "Mar 26, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon confirmed reimbursement of 4.54 USD under Reimbursement ID 20737823791 for 1 unit in transaction 20073996447839.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 4.54
+   "value": 0.0
   },
   {
    "id": "19778515211",
@@ -486,29 +459,20 @@
   {
    "id": "19784700261",
    "date": "Mar 26, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed reimbursement of 5.45 USD under Reimbursement ID 20303478641 for 1 unit in transaction 20072733252263.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 28.15
+   "value": 22.7
   },
   {
    "id": "19800190041",
    "date": "Mar 28, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed 5 missing units in shipment FBA197W1L4G0 and initiated a reimbursement of 22.70 USD under Reimbursement ID 21478536741.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 5,
-   "value": 22.7
-  },
-  {
-   "id": "19812219491",
-   "date": "Mar 30, 2026",
-   "type": "Shipment Reconciliation",
-   "note": "Amazon sent an automated notification regarding low inventory levels and restock recommendations for select ASINs.",
-   "status": "Reimbursed",
-   "units": 1,
-   "value": 92.08
+   "value": 0.0
   },
   {
    "id": "19814759811",
@@ -517,7 +481,7 @@
    "note": "Amazon confirmed missing units in shipment FBA197W0KCB9 and initiated a reimbursement of 46.04 USD under Reimbursement ID 21523595011.",
    "status": "Reimbursed",
    "units": 4,
-   "value": 127.76
+   "value": 81.72
   },
   {
    "id": "19814759881",
@@ -526,7 +490,7 @@
    "note": "Amazon confirmed missing units in shipment FBA1983HM79B and initiated a reimbursement of 81.72 USD under Reimbursement ID 21553788861.",
    "status": "Reimbursed",
    "units": 18,
-   "value": 192.24
+   "value": 110.52
   },
   {
    "id": "19812390331",
@@ -535,7 +499,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19899KLKF and initiated a reimbursement of 110.52 USD under Reimbursement ID 21523331221.",
    "status": "Reimbursed",
    "units": 18,
-   "value": 118.19
+   "value": 7.67
   },
   {
    "id": "19831497911",
@@ -544,43 +508,34 @@
    "note": "Amazon confirmed missing units in shipment FBA197RFGL33 and initiated a reimbursement of 7.67 USD under Reimbursement ID 21551963551.",
    "status": "Reimbursed",
    "units": 4,
-   "value": 30.37
+   "value": 22.7
   },
   {
    "id": "19843071081",
    "date": "Apr 3, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA197XMKCQ7 and initiated a reimbursement of 22.70 USD under Reimbursement ID 21541673651.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 5,
-   "value": 22.7
+   "value": 0.0
   },
   {
    "id": "19863419621",
    "date": "Apr 8, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed units were missing in the fulfillment center and initiated a reimbursement of 36.84 USD.",
    "status": "Reimbursed",
    "units": 6,
-   "value": 73.68
+   "value": 36.84
   },
   {
    "id": "19985123391",
    "date": "Apr 15, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA19899RTF4 and initiated a reimbursement of 36.84 USD under Reimbursement ID 21610866491.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 6,
-   "value": 36.84
-  },
-  {
-   "id": "20096305561",
-   "date": "Apr 27, 2026",
-   "type": "Shipment Reconciliation",
-   "note": "Amazon sent an automated notification recommending stock replenishment for high-selling FBA ASINs at risk of running out of stock.",
-   "status": "Reimbursed",
-   "units": 1,
-   "value": 90.8
+   "value": 0.0
   },
   {
    "id": "20102312321",
@@ -589,7 +544,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19946MH35 and initiated a reimbursement of 45.40 USD under Reimbursement ID 21873312721.",
    "status": "Reimbursed",
    "units": 10,
-   "value": 63.56
+   "value": 18.16
   },
   {
    "id": "20179272991",
@@ -598,7 +553,7 @@
    "note": "Amazon confirmed missing units in shipment FBA199LHMH5N and initiated a reimbursement of 18.16 USD under Reimbursement ID 21877169791.",
    "status": "Reimbursed",
    "units": 4,
-   "value": 61.76
+   "value": 43.6
   },
   {
    "id": "20163654131",
@@ -607,34 +562,34 @@
    "note": "Amazon confirmed missing units in shipment FBA1998NN7CJ and initiated a reimbursement of 43.60 USD under Reimbursement ID 21916494771.",
    "status": "Reimbursed",
    "units": 8,
-   "value": 124.17
+   "value": 80.57
   },
   {
    "id": "20112139031",
    "date": "Apr 30, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA198TMV661 and initiated a reimbursement of 80.57 USD under Reimbursement ID 21910136601.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 3,
-   "value": 80.57
+   "value": 0.0
   },
   {
    "id": "20221948771",
    "date": "May 3, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed 5 units were missing for shipment FBA199NTHVPT and initiated a reimbursement of 22.70 USD under reimbursement ID 21936389211. No further action is required.",
    "status": "Reimbursed",
    "units": 5,
-   "value": 45.4
+   "value": 22.7
   },
   {
    "id": "20223487961",
    "date": "May 3, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA199NTHVPT and initiated a reimbursement of 22.70 USD under Reimbursement ID 21936389211.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 5,
-   "value": 22.7
+   "value": 0.0
   },
   {
    "id": "20262452981",
@@ -648,11 +603,11 @@
   {
    "id": "20264994911",
    "date": "May 10, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed that missing units in shipment FBA199Q8KGPB were lost at the fulfillment center and initiated a reimbursement of 110.52 USD under Reimbursement ID 21990830071. No further seller action is requested.",
    "status": "Reimbursed",
    "units": 18,
-   "value": 221.04
+   "value": 110.52
   },
   {
    "id": "20265090831",
@@ -661,7 +616,7 @@
    "note": "Amazon confirmed missing inventory in shipment FBA199Q8KGPB and initiated a reimbursement of 110.52 USD under Reimbursement ID 21990830071.",
    "status": "Reimbursed",
    "units": 18,
-   "value": 171.88
+   "value": 61.36
   },
   {
    "id": "20265004861",
@@ -670,7 +625,7 @@
    "note": "Amazon confirmed 8 missing units in shipment FBA199JK7LBG and initiated a reimbursement of 61.36 USD under Reimbursement ID 21990618121.",
    "status": "Reimbursed",
    "units": 8,
-   "value": 110.48
+   "value": 49.12
   },
   {
    "id": "20265127101",
@@ -679,7 +634,7 @@
    "note": "Amazon confirmed 8 missing units in shipment FBA199Q87L98 and initiated a reimbursement of 49.12 USD under Reimbursement ID 21991131911.",
    "status": "Reimbursed",
    "units": 8,
-   "value": 53.66
+   "value": 4.54
   },
   {
    "id": "20264989621",
@@ -688,16 +643,16 @@
    "note": "Amazon confirmed missing inventory in shipment FBA199NS1B7Z and initiated a reimbursement of 4.54 USD under Reimbursement ID 22019561081.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 26.34
+   "value": 21.8
   },
   {
    "id": "20265018971",
    "date": "May 10, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing inventory in shipment FBA19950N4D1 and initiated a reimbursement of 21.80 USD under Reimbursement ID 21991106831.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 4,
-   "value": 21.8
+   "value": 0.0
   },
   {
    "id": "20284764021",
@@ -706,7 +661,7 @@
    "note": "Amazon confirmed 1 missing unit in shipment FBA199LBK2FD and initiated a reimbursement of 4.54 USD under Reimbursement ID 21991476571.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 16.05
+   "value": 11.51
   },
   {
    "id": "20284708991",
@@ -718,22 +673,13 @@
    "value": 5.45
   },
   {
-   "id": "20338309241",
-   "date": "May 19, 2026",
-   "type": "Shipment Reconciliation",
-   "note": "Amazon processed reimbursement 22020845991 for transaction ID 20075250704216.",
-   "status": "Reimbursed",
-   "units": 1,
-   "value": 92.08
-  },
-  {
    "id": "20339311221",
    "date": "May 19, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed 4 missing units in shipment FBA19BB1F89B and initiated a reimbursement of 46.04 USD under Reimbursement ID 22094221491.",
    "status": "Reimbursed",
    "units": 4,
-   "value": 50.58
+   "value": 4.54
   },
   {
    "id": "20362199421",
@@ -742,7 +688,7 @@
    "note": "Amazon confirmed missing inventory in shipment FBA19C1H597R and initiated a reimbursement of 4.54 USD under Reimbursement ID 22130386601.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 96.62
+   "value": 92.08
   },
   {
    "id": "20379868091",
@@ -751,16 +697,16 @@
    "note": "Amazon confirmed 8 missing units in shipment FBA19BB0KF38 and initiated a reimbursement of 92.08 USD under Reimbursement ID 22127988771.",
    "status": "Reimbursed",
    "units": 8,
-   "value": 219.2
+   "value": 127.12
   },
   {
    "id": "20421379251",
    "date": "May 29, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon confirmed 28 missing units in shipment FBA19BPZDQP5 and initiated a reimbursement of 127.12 USD under Reimbursement ID 22163189511.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 28,
-   "value": 127.12
+   "value": 0.0
   },
   {
    "id": "20421385241",
@@ -776,9 +722,9 @@
    "date": "Jun 3, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA19C1BG5GJ and initiated a reimbursement of 4.54 USD.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 4.54
+   "value": 0.0
   },
   {
    "id": "20445663731",
@@ -787,16 +733,16 @@
    "note": "Amazon confirmed missing units in shipment FBA19C5XPDQQ and initiated a reimbursement of 21.80 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 27.25
+   "value": 5.45
   },
   {
    "id": "20445680671",
    "date": "Jun 3, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed 6 missing units for ASIN B0F1DX7GW8 in shipment FBA19C5XQ26K and initiated a reimbursement of 5.45 USD.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 6,
-   "value": 5.45
+   "value": 0.0
   },
   {
    "id": "20445691231",
@@ -805,7 +751,7 @@
    "note": "Amazon confirmed that shipment FBA19BPZJ185 has no discrepancy following auto-reconciliation.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 18.16
+   "value": 9.08
   },
   {
    "id": "20445840661",
@@ -814,16 +760,16 @@
    "note": "Amazon confirmed missing units in shipment FBA198MHJK8X and initiated a reimbursement of 9.08 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 13.62
+   "value": 4.54
   },
   {
    "id": "20465971641",
    "date": "Jun 5, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CBPC981 and initiated a reimbursement of 4.54 USD.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 4.54
+   "value": 0.0
   },
   {
    "id": "20466322491",
@@ -882,137 +828,137 @@
   {
    "id": "20748677421",
    "date": "Jun 12, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon completed the investigation and confirmed that 2 units related to transaction IDs 1780585742740113 and 1780585742725853 were found and added back to inventory.",
    "status": "Reimbursed",
    "units": 2,
-   "value": 85.96
+   "value": 42.98
   },
   {
    "id": "20749129141",
    "date": "Jun 12, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CZP7XH9 and initiated a reimbursement of 42.98 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 73.66
+   "value": 30.68
   },
   {
    "id": "20747541431",
    "date": "Jun 12, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CJP2NK4 and initiated a reimbursement of 30.68 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 35.88
+   "value": 5.2
   },
   {
    "id": "20801464191",
    "date": "Jun 12, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19C1PB8Y1 and initiated a reimbursement of 5.20 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 43.0
+   "value": 37.8
   },
   {
    "id": "20801683961",
    "date": "Jun 12, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon investigated shipment FBA19BZ2ND2T and initiated reimbursement ID 22433178581 for 6 units of FNSKU X004GJM7UD.",
    "status": "Reimbursed",
    "units": 6,
-   "value": 24.56
+   "value": 12.28
   },
   {
    "id": "20854665461",
    "date": "Jun 16, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CZMZ3CW and initiated a reimbursement of 12.28 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 482.68
+   "value": 470.4
   },
   {
    "id": "20854418071",
    "date": "Jun 16, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CZPRH29 and initiated a reimbursement of 470.40 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 493.41
+   "value": 23.01
   },
   {
    "id": "20855031451",
    "date": "Jun 16, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CJLMDYJ and initiated a reimbursement of 23.01 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 28.21
+   "value": 5.2
   },
   {
    "id": "20855056291",
    "date": "Jun 16, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CT52Z53 and initiated a reimbursement of 5.20 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 15.6
+   "value": 10.4
   },
   {
    "id": "20894486121",
    "date": "Jun 19, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CT58N2N and initiated a reimbursement of 10.40 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 35.6
+   "value": 25.2
   },
   {
    "id": "20894444831",
    "date": "Jun 19, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon completed review of shipment FBA19BYW58BD and initiated reimbursement ID 22527496801 for items on the shipment.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 50.4
+   "value": 25.2
   },
   {
    "id": "20894494971",
    "date": "Jun 19, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19BYVSWB5 and initiated a reimbursement of 25.20 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 126.0
+   "value": 100.8
   },
   {
    "id": "20894543001",
    "date": "Jun 19, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CZPCW0C and initiated a reimbursement of 100.80 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 168.0
+   "value": 67.2
   },
   {
    "id": "20894601691",
    "date": "Jun 19, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19CZN67F4 and initiated a reimbursement of 67.20 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 71.74
+   "value": 4.54
   },
   {
    "id": "20926937491",
    "date": "Jun 23, 2026",
-   "type": "Shipment Reconciliation",
+   "type": "Lost Inventory",
    "note": "Amazon confirmed missing units in shipment FBA1978C1DJJ and initiated a reimbursement of 4.54 USD.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 25.34
+   "value": 20.8
   },
   {
    "id": "20926881091",
@@ -1021,7 +967,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19D3YD51M and initiated a reimbursement of 20.80 USD under Reimbursement ID 22517438801.",
    "status": "Reimbursed",
    "units": 4,
-   "value": 26.0
+   "value": 5.2
   },
   {
    "id": "20927014761",
@@ -1030,7 +976,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19CR86BR0 and initiated a reimbursement of 5.20 USD under Reimbursement ID 22518099211.",
    "status": "Reimbursed",
    "units": 2,
-   "value": 10.4
+   "value": 5.2
   },
   {
    "id": "20956010011",
@@ -1039,16 +985,16 @@
    "note": "Amazon confirmed missing units in shipment FBA19DD31WYK and initiated a reimbursement of 5.20 USD under Reimbursement ID 22517879841.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 22.7
+   "value": 17.5
   },
   {
    "id": "20956028691",
    "date": "Jun 27, 2026",
    "type": "Shipment Reconciliation",
    "note": "Amazon confirmed missing units in shipment FBA19CZ7CFZY and initiated a reimbursement of 17.50 USD under Reimbursement ID 22609885711.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 17.5
+   "value": 0.0
   },
   {
    "id": "21039250891",
@@ -1057,7 +1003,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19F7CTLQT and initiated a reimbursement of 5.20 USD under Reimbursement ID 22569051481.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 11.5
+   "value": 6.3
   },
   {
    "id": "21039231581",
@@ -1066,7 +1012,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19DL68BFS and initiated a reimbursement of 6.30 USD under Reimbursement ID 22704498741.",
    "status": "Reimbursed",
    "units": 1,
-   "value": 28.08
+   "value": 21.78
   },
   {
    "id": "21039381531",
@@ -1075,7 +1021,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19CBPDFLJ and initiated a reimbursement of 21.78 USD under Reimbursement ID 22702819031.",
    "status": "Reimbursed",
    "units": 6,
-   "value": 61.56
+   "value": 39.78
   },
   {
    "id": "21006674161",
@@ -1084,7 +1030,7 @@
    "note": "Amazon confirmed missing units in shipment FBA19CJNBP3Z and initiated a reimbursement of 39.78 USD under Reimbursement ID 22703135561.",
    "status": "Reimbursed",
    "units": 6,
-   "value": 48.18
+   "value": 8.4
   },
   {
    "id": "21006446671",
@@ -1177,22 +1123,13 @@
    "value": 0.0
   },
   {
-   "id": "21054827781",
-   "date": "Jul 9, 2026",
-   "type": "Shipment Reconciliation",
-   "note": "Amazon reviewed the request for order 113-4160970-6682631 and removed the feedback after confirming it violated policy.",
-   "status": "Reimbursed",
-   "units": 1,
-   "value": 10.4
-  },
-  {
    "id": "21048778641",
    "date": "Jul 9, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon confirmed missing units in shipment FBA19F7910RL and initiated a reimbursement of 5.20 USD.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 1,
-   "value": 5.2
+   "value": 0.0
   },
   {
    "id": "21048921641",
@@ -1379,9 +1316,9 @@
    "date": "Jul 16, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon confirmed reimbursements issued for 2 misplaced units of FNSKU X004LVZQRR totaling $10.90 USD under Reimbursement IDs 22260605801 and 22082083791.",
-   "status": "Reimbursed",
+   "status": "Reconciled",
    "units": 2,
-   "value": 10.9
+   "value": 0.0
   },
   {
    "id": "21182134881",
@@ -1568,15 +1505,6 @@
    "date": "Oct 28, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon completed the investigation into 6 warehouse-damaged units across 3 ASINs and submitted reimbursements for all reference IDs.",
-   "status": "Reconciled",
-   "units": 6,
-   "value": 0.0
-  },
-  {
-   "id": "23010822471",
-   "date": "Nov 4, 2026",
-   "type": "Damaged Inventory",
-   "note": "Amazon completed the investigation into 6 warehouse damaged inventory adjustments and processed reimbursements for each reference ID.",
    "status": "Reconciled",
    "units": 6,
    "value": 0.0

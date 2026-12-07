@@ -3,11 +3,11 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 1008.0,
-   "avail": 431.0,
-   "inbound": 348.0,
-   "wkAvg": 412.0,
-   "l30": 1599.0,
+   "total": 2363.0,
+   "avail": 0.0,
+   "inbound": 1934.0,
+   "wkAvg": 441.0,
+   "l30": 1710.0,
    "n": 3,
    "asins": [
     "B0DSJS6NY9",
@@ -16,58 +16,58 @@
    ]
   },
   "g2": {
-   "total": 890.0,
-   "avail": 566.0,
+   "total": 611.0,
+   "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 882.0,
-   "l30": 3427.0,
+   "wkAvg": 747.0,
+   "l30": 2896.0,
    "n": 6,
    "asins": [
     "B09W453CR8",
     "B09W4JP4J6",
     "B0C6N97L2D",
     "B0C6NHMQ5M",
-    "B0C6NMFLN2",
-    "B0C6NGZX6D"
+    "B0C6NGZX6D",
+    "B0C6NMFLN2"
    ]
   },
   "g3": {
-   "total": 8463.0,
-   "avail": 1835.0,
-   "inbound": 2531.0,
-   "wkAvg": 269.0,
-   "l30": 1032.0,
+   "total": 8669.0,
+   "avail": 3597.0,
+   "inbound": 1273.0,
+   "wkAvg": 449.0,
+   "l30": 1732.0,
    "n": 10,
    "asins": [
     "B0HCQ4ZY5Y",
-    "B0HCR4DDSH",
     "B0HCQCSXYD",
     "B0HCQCT8NZ",
+    "B0HCR4DDSH",
     "B0HCQKPSC8",
-    "B0HCQCSXYD",
     "B0HCQ4ZY5Y",
+    "B0HCQCSXYD",
     "B0HCQCT8NZ",
     "B0HCQKPSC8",
     "B0HCR4DDSH"
    ]
   },
   "g4": {
-   "total": 54.0,
+   "total": 27.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 148.0,
-   "l30": 575.0,
+   "wkAvg": 140.0,
+   "l30": 542.0,
    "n": 1,
    "asins": [
     "B0B6YZ6L56"
    ]
   },
   "g5": {
-   "total": 1588.0,
-   "avail": 1526.0,
+   "total": 1280.0,
+   "avail": 1103.0,
    "inbound": 0.0,
-   "wkAvg": 215.0,
-   "l30": 833.0,
+   "wkAvg": 248.0,
+   "l30": 964.0,
    "n": 3,
    "asins": [
     "B0H2NNNZ8B",
@@ -76,11 +76,11 @@
    ]
   },
   "g6": {
-   "total": 124.0,
-   "avail": 102.0,
+   "total": 60.0,
+   "avail": 36.0,
    "inbound": 0.0,
-   "wkAvg": 40.0,
-   "l30": 156.0,
+   "wkAvg": 51.0,
+   "l30": 197.0,
    "n": 1,
    "asins": [
     "B0C7Y5DKRX"
@@ -102,11 +102,11 @@
    "sku": "AT-6NGM-1NMK",
    "name": "Opopop Gourmet Popcorn Pop Cups Variety 4-Pack Kit + Silicone Popper",
    "status": "Active",
-   "total": 8.0,
+   "total": 5.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 119.0,
-   "l30": 462.0,
+   "wkAvg": 73.0,
+   "l30": 284.0,
    "wkLeft": 0.0
   },
   {
@@ -114,11 +114,11 @@
    "sku": "FG - 00122-",
    "name": "Opopop Microwave Popcorn Pop Cups - Lightly Salted 6-Pack, Non-GMO",
    "status": "Active",
-   "total": 8.0,
+   "total": 7.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 65.0,
-   "l30": 252.0,
+   "wkAvg": 46.0,
+   "l30": 178.0,
    "wkLeft": 0.0
   },
   {
@@ -126,11 +126,11 @@
    "sku": "FG - 00125-",
    "name": "Opopop Microwave Popcorn Pop Cups - Salty Caramel 6-Pack, Non-GMO",
    "status": "Active",
-   "total": 13.0,
+   "total": 7.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 165.0,
-   "l30": 639.0,
+   "wkAvg": 105.0,
+   "l30": 406.0,
    "wkLeft": 0.0
   },
   {
@@ -138,11 +138,11 @@
    "sku": "FG - 00175-",
    "name": "Opopop Gourmet Popcorn Gift Set - Variety 12-Pack + Silicone Popper",
    "status": "Active",
-   "total": 54.0,
+   "total": 27.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 148.0,
-   "l30": 575.0,
+   "wkAvg": 140.0,
+   "l30": 542.0,
    "wkLeft": 0.0
   },
   {
@@ -150,11 +150,11 @@
    "sku": "FG - 00243",
    "name": "Opopop Microwave Popcorn Pop Cups - Maui Heat 6-Pack, Non-GMO",
    "status": "Active",
-   "total": 27.0,
+   "total": 7.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 98.0,
-   "l30": 378.0,
+   "wkAvg": 88.0,
+   "l30": 340.0,
    "wkLeft": 0.0
   },
   {
@@ -162,23 +162,11 @@
    "sku": "FG - 00244",
    "name": "Opopop Microwave Popcorn Pop Cups - Pickle Monster 6-Pack, Non-GMO",
    "status": "Active",
-   "total": 5.0,
+   "total": 3.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 50.0,
-   "l30": 194.0,
-   "wkLeft": 0.0
-  },
-  {
-   "asin": "B0H2NNNZ8B",
-   "sku": "FG - 00392",
-   "name": "Opopop Microwave Popcorn - Cinnalicious 2.8oz, 12-Count, Non-GMO",
-   "status": "Active",
-   "total": 2.0,
-   "avail": 0.0,
-   "inbound": 0.0,
-   "wkAvg": 5.0,
-   "l30": 18.0,
+   "wkAvg": 33.0,
+   "l30": 125.0,
    "wkLeft": 0.0
   },
   {
@@ -186,12 +174,36 @@
    "sku": "SX-AJGE-T0ZH",
    "name": "Opopop Gourmet Popcorn Pop Cups Variety 12-Pack Kit + Silicone Popper",
    "status": "Active",
-   "total": 9.0,
+   "total": 10.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 61.0,
-   "l30": 234.0,
+   "wkAvg": 25.0,
+   "l30": 94.0,
    "wkLeft": 0.0
+  },
+  {
+   "asin": "B0C7Y5DKRX",
+   "sku": "FG - 00221",
+   "name": "Opopop Traditional Microwave Popcorn - Salty Caramel 9-Pack, Non-GMO",
+   "status": "Active",
+   "total": 60.0,
+   "avail": 36.0,
+   "inbound": 0.0,
+   "wkAvg": 51.0,
+   "l30": 197.0,
+   "wkLeft": 1.0
+  },
+  {
+   "asin": "B0C6NGZX6D",
+   "sku": "FG - 00245",
+   "name": "Opopop Microwave Popcorn Pop Cups - Super Butter 6-Pack, Non-GMO",
+   "status": "Active",
+   "total": 586.0,
+   "avail": 0.0,
+   "inbound": 0.0,
+   "wkAvg": 474.0,
+   "l30": 1843.0,
+   "wkLeft": 1.0
   },
   {
    "asin": "B0C6NMFLN2",
@@ -201,8 +213,20 @@
    "total": 1.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 2.0,
-   "l30": 8.0,
+   "wkAvg": 1.0,
+   "l30": 4.0,
+   "wkLeft": 1.0
+  },
+  {
+   "asin": "B0H2NNNZ8B",
+   "sku": "FG - 00392",
+   "name": "Opopop Microwave Popcorn - Cinnalicious 2.8oz, 12-Count, Non-GMO",
+   "status": "Active",
+   "total": 4.0,
+   "avail": 0.0,
+   "inbound": 0.0,
+   "wkAvg": 6.0,
+   "l30": 23.0,
    "wkLeft": 1.0
   },
   {
@@ -213,129 +237,93 @@
    "total": 4.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 3.0,
-   "l30": 9.0,
-   "wkLeft": 1.0
-  },
-  {
-   "asin": "B0C6NGZX6D",
-   "sku": "FG - 00245",
-   "name": "Opopop Microwave Popcorn Pop Cups - Super Butter 6-Pack, Non-GMO",
-   "status": "Active",
-   "total": 836.0,
-   "avail": 566.0,
-   "inbound": 0.0,
-   "wkAvg": 502.0,
-   "l30": 1956.0,
+   "wkAvg": 2.0,
+   "l30": 7.0,
    "wkLeft": 2.0
-  },
-  {
-   "asin": "B0C7Y5DKRX",
-   "sku": "FG - 00221",
-   "name": "Opopop Traditional Microwave Popcorn - Salty Caramel 9-Pack, Non-GMO",
-   "status": "Active",
-   "total": 124.0,
-   "avail": 102.0,
-   "inbound": 0.0,
-   "wkAvg": 40.0,
-   "l30": 156.0,
-   "wkLeft": 3.0
-  },
-  {
-   "asin": "B0B75YMMZJ",
-   "sku": "FG - 00176-",
-   "name": "Opopop Silicone Popcorn Popper - Collapsible Microwave Popcorn Maker",
-   "status": "Active",
-   "total": 991.0,
-   "avail": 431.0,
-   "inbound": 348.0,
-   "wkAvg": 232.0,
-   "l30": 903.0,
-   "wkLeft": 4.0
   },
   {
    "asin": "B0H2NMFRF4",
    "sku": "FG - 00391",
    "name": "Opopop Butter Pop Microwave Popcorn, 2.8oz, 2-Pack Cases, 6 Bags Each",
    "status": "Active",
-   "total": 1582.0,
-   "avail": 1526.0,
+   "total": 1272.0,
+   "avail": 1103.0,
    "inbound": 0.0,
-   "wkAvg": 207.0,
-   "l30": 806.0,
-   "wkLeft": 8.0
+   "wkAvg": 240.0,
+   "l30": 934.0,
+   "wkLeft": 5.0
+  },
+  {
+   "asin": "B0B75YMMZJ",
+   "sku": "FG - 00176-",
+   "name": "Opopop Silicone Popcorn Popper - Collapsible Microwave Popcorn Maker",
+   "status": "Active",
+   "total": 2348.0,
+   "avail": 0.0,
+   "inbound": 1934.0,
+   "wkAvg": 343.0,
+   "l30": 1332.0,
+   "wkLeft": 7.0
   },
   {
    "asin": "B0HCQ4ZY5Y",
    "sku": "FG - 00398-FBA",
    "name": "Opopop Salty Caramel Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
    "status": "Active",
-   "total": 851.0,
-   "avail": 309.0,
-   "inbound": 2.0,
-   "wkAvg": 41.0,
-   "l30": 156.0,
-   "wkLeft": 21.0
-  },
-  {
-   "asin": "B0HCR4DDSH",
-   "sku": "FG - 00395-FBA",
-   "name": "Opopop Flavor-Wrapped Microwave Popcorn Kit, Popper Bowl + 4 Flavor Sachets",
-   "status": "Active",
-   "total": 3006.0,
-   "avail": 0.0,
-   "inbound": 2312.0,
-   "wkAvg": 89.0,
-   "l30": 345.0,
-   "wkLeft": 34.0
+   "total": 708.0,
+   "avail": 392.0,
+   "inbound": 5.0,
+   "wkAvg": 75.0,
+   "l30": 291.0,
+   "wkLeft": 9.0
   },
   {
    "asin": "B0HCQCSXYD",
    "sku": "FG - 00397-FBA",
    "name": "Opopop Super Butter Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
    "status": "Active",
-   "total": 1963.0,
-   "avail": 179.0,
-   "inbound": 217.0,
-   "wkAvg": 58.0,
-   "l30": 226.0,
-   "wkLeft": 34.0
+   "total": 1775.0,
+   "avail": 979.0,
+   "inbound": 1.0,
+   "wkAvg": 110.0,
+   "l30": 425.0,
+   "wkLeft": 16.0
   },
   {
    "asin": "B0HCQCT8NZ",
    "sku": "FG - 00396-FBA",
    "name": "Opopop Butter Luxe Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
    "status": "Active",
-   "total": 934.0,
-   "avail": 302.0,
-   "inbound": 0.0,
-   "wkAvg": 23.0,
-   "l30": 89.0,
-   "wkLeft": 41.0
+   "total": 849.0,
+   "avail": 704.0,
+   "inbound": 2.0,
+   "wkAvg": 44.0,
+   "l30": 168.0,
+   "wkLeft": 19.0
+  },
+  {
+   "asin": "B0HCR4DDSH",
+   "sku": "FG - 00395-FBA",
+   "name": "Opopop Flavor-Wrapped Microwave Popcorn Kit, Popper Bowl + 4 Flavor Sachets",
+   "status": "Active",
+   "total": 3672.0,
+   "avail": 0.0,
+   "inbound": 1265.0,
+   "wkAvg": 173.0,
+   "l30": 674.0,
+   "wkLeft": 21.0
   },
   {
    "asin": "B0HCQKPSC8",
    "sku": "FG - 00399-FBA",
    "name": "Opopop Vanilla Kettle Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
    "status": "Active",
-   "total": 975.0,
-   "avail": 311.0,
+   "total": 931.0,
+   "avail": 788.0,
    "inbound": 0.0,
-   "wkAvg": 15.0,
-   "l30": 58.0,
-   "wkLeft": 65.0
-  },
-  {
-   "asin": "B0HCQCSXYD",
-   "sku": "FG - 00397",
-   "name": "Opopop Super Butter Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
-   "status": "Active",
-   "total": 64.0,
-   "avail": 64.0,
-   "inbound": 0.0,
-   "wkAvg": 11.0,
-   "l30": 42.0,
-   "wkLeft": 6.0
+   "wkAvg": 27.0,
+   "l30": 103.0,
+   "wkLeft": 34.0
   },
   {
    "asin": "B0HCQ4ZY5Y",
@@ -345,9 +333,21 @@
    "total": 42.0,
    "avail": 42.0,
    "inbound": 0.0,
-   "wkAvg": 7.0,
-   "l30": 26.0,
-   "wkLeft": 6.0
+   "wkAvg": 5.0,
+   "l30": 17.0,
+   "wkLeft": 8.0
+  },
+  {
+   "asin": "B0HCQCSXYD",
+   "sku": "FG - 00397",
+   "name": "Opopop Super Butter Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+   "status": "Active",
+   "total": 64.0,
+   "avail": 64.0,
+   "inbound": 0.0,
+   "wkAvg": 5.0,
+   "l30": 19.0,
+   "wkLeft": 13.0
   },
   {
    "asin": "B0HCQCT8NZ",
@@ -357,9 +357,9 @@
    "total": 185.0,
    "avail": 185.0,
    "inbound": 0.0,
-   "wkAvg": 10.0,
-   "l30": 36.0,
-   "wkLeft": 19.0
+   "wkAvg": 5.0,
+   "l30": 18.0,
+   "wkLeft": 37.0
   },
   {
    "asin": "B0HCQKPSC8",
@@ -369,9 +369,9 @@
    "total": 207.0,
    "avail": 207.0,
    "inbound": 0.0,
-   "wkAvg": 8.0,
-   "l30": 29.0,
-   "wkLeft": 26.0
+   "wkAvg": 3.0,
+   "l30": 11.0,
+   "wkLeft": 69.0
   },
   {
    "asin": "B0HCR4DDSH",
@@ -381,9 +381,9 @@
    "total": 236.0,
    "avail": 236.0,
    "inbound": 0.0,
-   "wkAvg": 7.0,
-   "l30": 25.0,
-   "wkLeft": 34.0
+   "wkAvg": 2.0,
+   "l30": 6.0,
+   "wkLeft": 118.0
   }
  ],
  "po": [],
