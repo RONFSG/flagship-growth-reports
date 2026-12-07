@@ -1,0 +1,71 @@
+{
+  "_week": "2026-11-30 to 2026-12-06 (Week 49). Written from this week's numbers; rewrite every key each Monday.",
+  "week_story": [
+    "Sales fell 17.7% to £2,761 on 101 units (148 last week), coming off Black Friday week. Cyber Monday brought £780; Tuesday to Saturday ran £262 to £315 a day and Sunday picked up to £539.",
+    "The Essential Kit slipped 21% to £887 and the Shoe Cleaner Kit 4% to £855; the Mesh Laundry Bag nearly doubled to £80. Shoe Trees and Waterproof Spray had 0 units available."
+  ],
+  "refunds_title": "Refunds down",
+  "refunds": [
+    "Refunds were £68 on 3 units (3.0% refund rate) vs £83 last week."
+  ],
+  "pacing_reco": "December is £1,982 through Dec 6 (£330 a day), 42% ahead of the same days last year (£1,395, when no ads ran). At this pace December lands near £10.2K, below November's £11,711 and above last December's £9,637.",
+  "ads_context": [
+    "Ad spend fell 4.9% to £739 and ad sales 7.7% to £1,384, so ACoS rose to 53.4% (51.8%) and TACoS to 26.8% (23.1%).",
+    "Cyber Monday was the costliest ad day: £194 for £309 in ad sales."
+  ],
+  "ads_strategy": [
+    "Branded keywords: £74 for £513 in sales, 19 orders (14.4% ACoS).",
+    "Category keywords: £400 for £636, 29 orders (62.9% ACoS). 39 campaigns spent £298 with no sales."
+  ],
+  "bid_moves": [
+    "Cut the Essential Kit Sponsored Brands misspelling campaign: £97 with no sales (“re show vn8r” £31, “reshoe8vor” £19, “reshoev8anotor” £13, “resoevn8r” £12).",
+    "Cut the Dry Suede Kit broad category campaign: £67 for £27 (254% ACoS).",
+    "Lower bids on “shoe cleaner kit” exact: £69 across two campaigns for £27 in sales.",
+    "Pause “shoe trees” phrase (£20, no sales) while Shoe Trees have 0 available."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders.",
+    "No coupon ran over Cyber Monday or the first December week."
+  ],
+  "promotions": [
+    "This week: 14 promotion orders, £24 in promotional discounts (£42 last week).",
+    "Cyber Monday brought £780 in sales, the best day of the week."
+  ],
+  "events": [
+    "Next: Christmas delivery cut-off and Boxing Day deals; dates to confirm with the account team.",
+    "Priority: get Shoe Trees and Waterproof Spray checked in before the Christmas cut-off."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for the Reshoevn8r UK products this week.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for the UK account in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Sellerise shows 2 critical alerts this week: a Buy Box alert on the Waterproof Spray and a dimensions alert. Check both."
+  ],
+  "recommendations": [
+    ["Inventory", "Shoe Trees and Waterproof Spray have 0 available (144 Waterproof Spray inbound): confirm check-in dates before the Christmas cut-off.", "Account team", "Today"],
+    ["Ads", "Cut the Sponsored Brands misspelling campaign (£97, no sales) and pause Shoe Tree ads until stock is live.", "Ads team", "Today"],
+    ["Ads", "Cut the Dry Suede Kit broad category campaign (£67 for £27) and lower “shoe cleaner kit” exact bids (£69 for £27).", "Ads team", "This week"],
+    ["Ads", "Review the 39 no-sale campaigns (£298) and move budget to branded keywords (14.4% ACoS).", "Ads team", "This week"],
+    ["Ads", "Add budget to the Essential Kit branded exact campaign: £32 for £241, 8 orders.", "Ads team", "This week"],
+    ["Promotions", "Plan a pre-Christmas coupon on the Essential and Shoe Cleaner Kits; none ran this week.", "Account team", "This week"],
+    ["Account health", "Clear the Buy Box and dimensions alerts; turn on review tracking.", "Account team", "This week"]
+  ],
+  "position": [
+    "December is £1,982 through Dec 6, 42% ahead of the same days last year.",
+    "Sales fell 17.7% to £2,761 after Black Friday week; TACoS rose to 26.8%."
+  ],
+  "next_steps": [
+    "Check in Shoe Trees and Waterproof Spray.",
+    "Cut the no-sale brand misspelling campaign.",
+    "Trim high-ACoS category spend.",
+    "Plan a pre-Christmas coupon."
+  ],
+  "data_ask": [
+    "Shoe Trees and Waterproof Spray check-in dates.",
+    "Christmas delivery cut-off dates and deal plan.",
+    "Review tracking turned on in Sellerise."
+  ]
+}

@@ -3,26 +3,26 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 1019.0,
-   "avail": 795.0,
+   "total": 911.0,
+   "avail": 691.0,
    "inbound": 0.0,
-   "wkAvg": 48.0,
-   "l30": 178.0,
+   "wkAvg": 60.0,
+   "l30": 228.0,
    "n": 5,
    "asins": [
-    "B0BWL4NB9H",
     "B0CTGGJ98X",
+    "B0BWL4NB9H",
     "B08CSXXX5M",
     "B08RS7P59K",
     "B08B5HQXJ5"
    ]
   },
   "g2": {
-   "total": 803.0,
-   "avail": 585.0,
+   "total": 752.0,
+   "avail": 529.0,
    "inbound": 0.0,
-   "wkAvg": 20.0,
-   "l30": 76.0,
+   "wkAvg": 27.0,
+   "l30": 102.0,
    "n": 2,
    "asins": [
     "B0FCKD54WY",
@@ -30,33 +30,33 @@
    ]
   },
   "g3": {
-   "total": 158.0,
-   "avail": 11.0,
+   "total": 144.0,
+   "avail": 0.0,
    "inbound": 144.0,
-   "wkAvg": 10.0,
-   "l30": 36.0,
+   "wkAvg": 9.0,
+   "l30": 35.0,
    "n": 1,
    "asins": [
     "B08TFDN7F3"
    ]
   },
   "g4": {
-   "total": 150.0,
-   "avail": 101.0,
+   "total": 137.0,
+   "avail": 82.0,
    "inbound": 0.0,
-   "wkAvg": 6.0,
-   "l30": 22.0,
+   "wkAvg": 7.0,
+   "l30": 26.0,
    "n": 1,
    "asins": [
     "B08H5XPWQD"
    ]
   },
   "g5": {
-   "total": 76.0,
+   "total": 72.0,
    "avail": 0.0,
    "inbound": 72.0,
-   "wkAvg": 10.0,
-   "l30": 35.0,
+   "wkAvg": 6.0,
+   "l30": 20.0,
    "n": 2,
    "asins": [
     "B08CJX3SDX",
@@ -64,11 +64,11 @@
    ]
   },
   "g6": {
-   "total": 80.0,
-   "avail": 80.0,
+   "total": 76.0,
+   "avail": 76.0,
    "inbound": 0.0,
-   "wkAvg": 6.0,
-   "l30": 20.0,
+   "wkAvg": 3.0,
+   "l30": 8.0,
    "n": 2,
    "asins": [
     "B09CX6ZJY1",
@@ -76,11 +76,11 @@
    ]
   },
   "g7": {
-   "total": 33.0,
-   "avail": 33.0,
+   "total": 25.0,
+   "avail": 25.0,
    "inbound": 0.0,
-   "wkAvg": 3.0,
-   "l30": 9.0,
+   "wkAvg": 4.0,
+   "l30": 13.0,
    "n": 1,
    "asins": [
     "B0FS38VB88"
@@ -91,7 +91,7 @@
    "avail": 81.0,
    "inbound": 0.0,
    "wkAvg": 3.0,
-   "l30": 7.0,
+   "l30": 4.0,
    "n": 5,
    "asins": [
     "B078SJYDPF",
@@ -103,6 +103,18 @@
   }
  },
  "skus": [
+  {
+   "asin": "B0CTGGJ98X",
+   "sku": "RE8-8BRUSH-UK",
+   "name": "RESHOEVN8R Refresh Kit - Routine Shoe Cleaner Set, All Materials",
+   "status": "Active",
+   "total": 72.0,
+   "avail": 67.0,
+   "inbound": 0.0,
+   "wkAvg": 12.0,
+   "l30": 44.0,
+   "wkLeft": 6.0
+  },
   {
    "asin": "B0BWL4NB9H",
    "sku": "RE8-STARTER-UK",
@@ -136,7 +148,7 @@
    "avail": 0.0,
    "inbound": 0.0,
    "wkAvg": 1.0,
-   "l30": 4.0,
+   "l30": 2.0,
    "wkLeft": 0.0
   },
   {
@@ -152,160 +164,148 @@
    "wkLeft": 0.0
   },
   {
-   "asin": "B08CJX3SDX",
-   "sku": "RE8-TREE-UK",
-   "name": "RESHOEVN8R Adjustable Shoe Trees for Men - Sneaker Shaper, 7-12",
-   "status": "Active",
-   "total": 38.0,
-   "avail": 0.0,
-   "inbound": 36.0,
-   "wkAvg": 9.0,
-   "l30": 34.0,
-   "wkLeft": 4.0
-  },
-  {
-   "asin": "B0CTGGJ98X",
-   "sku": "RE8-8BRUSH-UK",
-   "name": "RESHOEVN8R Refresh Kit - Routine Shoe Cleaner Set, All Materials",
-   "status": "Active",
-   "total": 82.0,
-   "avail": 56.0,
-   "inbound": 0.0,
-   "wkAvg": 11.0,
-   "l30": 42.0,
-   "wkLeft": 7.0
-  },
-  {
-   "asin": "B09CX6ZJY1",
-   "sku": "RE8-LDRY-BAG-UK",
-   "name": "RESHOEVN8R Mesh Laundry Bag - Dual Lace Lock for Sneaker Washing",
-   "status": "Active",
-   "total": 40.0,
-   "avail": 40.0,
-   "inbound": 0.0,
-   "wkAvg": 5.0,
-   "l30": 19.0,
-   "wkLeft": 8.0
-  },
-  {
    "asin": "B0FS38VB88",
    "sku": "RE8-LDRY-SHEETS-UK",
    "name": "RESHOEVN8R Laundry Sheets - Eco-Friendly Shoe Wash Detergent",
    "status": "Active",
-   "total": 33.0,
-   "avail": 33.0,
+   "total": 25.0,
+   "avail": 25.0,
    "inbound": 0.0,
-   "wkAvg": 3.0,
-   "l30": 9.0,
-   "wkLeft": 11.0
+   "wkAvg": 4.0,
+   "l30": 13.0,
+   "wkLeft": 6.0
+  },
+  {
+   "asin": "B08CJX3SDX",
+   "sku": "RE8-TREE-UK",
+   "name": "RESHOEVN8R Adjustable Shoe Trees for Men - Sneaker Shaper, 7-12",
+   "status": "Active",
+   "total": 36.0,
+   "avail": 0.0,
+   "inbound": 36.0,
+   "wkAvg": 5.0,
+   "l30": 19.0,
+   "wkLeft": 7.0
   },
   {
    "asin": "B08CSXXX5M",
    "sku": "RE8-ESSNTL-UK",
    "name": "RESHOEVN8R Essential Kit - Shoe Cleaner Set for Sneakers & Leather",
    "status": "Active",
-   "total": 344.0,
-   "avail": 245.0,
+   "total": 289.0,
+   "avail": 178.0,
    "inbound": 0.0,
-   "wkAvg": 21.0,
-   "l30": 80.0,
-   "wkLeft": 16.0
+   "wkAvg": 27.0,
+   "l30": 105.0,
+   "wkLeft": 11.0
   },
   {
    "asin": "B08TFDN7F3",
    "sku": "RE8-REPEL-UK",
    "name": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
    "status": "Active",
-   "total": 158.0,
-   "avail": 11.0,
+   "total": 144.0,
+   "avail": 0.0,
    "inbound": 144.0,
-   "wkAvg": 10.0,
-   "l30": 36.0,
+   "wkAvg": 9.0,
+   "l30": 35.0,
    "wkLeft": 16.0
-  },
-  {
-   "asin": "B08H5XPWQD",
-   "sku": "RE8-DRY-KIT-UK",
-   "name": "RESHOEVN8R Dry Suede Kit - Nubuck & Suede Cleaner Set",
-   "status": "Active",
-   "total": 150.0,
-   "avail": 101.0,
-   "inbound": 0.0,
-   "wkAvg": 6.0,
-   "l30": 22.0,
-   "wkLeft": 25.0
   },
   {
    "asin": "B08RS7P59K",
    "sku": "RE8-SIG-KIT-UK",
    "name": "RESHOEVN8R Shoe Cleaner Kit - Sneakers, Mesh, Canvas, Suede, Knit, Leather",
    "status": "Active",
-   "total": 319.0,
-   "avail": 220.0,
+   "total": 284.0,
+   "avail": 180.0,
    "inbound": 0.0,
-   "wkAvg": 11.0,
-   "l30": 39.0,
-   "wkLeft": 29.0
+   "wkAvg": 15.0,
+   "l30": 56.0,
+   "wkLeft": 19.0
+  },
+  {
+   "asin": "B09CX6ZJY1",
+   "sku": "RE8-LDRY-BAG-UK",
+   "name": "RESHOEVN8R Mesh Laundry Bag - Dual Lace Lock for Sneaker Washing",
+   "status": "Active",
+   "total": 38.0,
+   "avail": 38.0,
+   "inbound": 0.0,
+   "wkAvg": 2.0,
+   "l30": 7.0,
+   "wkLeft": 19.0
+  },
+  {
+   "asin": "B08H5XPWQD",
+   "sku": "RE8-DRY-KIT-UK",
+   "name": "RESHOEVN8R Dry Suede Kit - Nubuck & Suede Cleaner Set",
+   "status": "Active",
+   "total": 137.0,
+   "avail": 82.0,
+   "inbound": 0.0,
+   "wkAvg": 7.0,
+   "l30": 26.0,
+   "wkLeft": 20.0
   },
   {
    "asin": "B0FCKD54WY",
    "sku": "RE8-16OZ-BOT-UK",
    "name": "RESHOEVN8R All-Natural Sneaker Cleaning Solution, 16oz Bottle",
    "status": "Active",
-   "total": 359.0,
-   "avail": 263.0,
+   "total": 332.0,
+   "avail": 234.0,
    "inbound": 0.0,
-   "wkAvg": 12.0,
-   "l30": 46.0,
-   "wkLeft": 30.0
+   "wkAvg": 17.0,
+   "l30": 64.0,
+   "wkLeft": 20.0
   },
   {
    "asin": "B08CJX3SDX",
    "sku": "RE8-TREE-FBA",
    "name": "RESHOEVN8R Adjustable Shoe Trees for Men - Sneaker Shaper, 7-12",
    "status": "Active",
-   "total": 38.0,
+   "total": 36.0,
    "avail": 0.0,
    "inbound": 36.0,
    "wkAvg": 1.0,
    "l30": 1.0,
-   "wkLeft": 38.0
+   "wkLeft": 36.0
   },
   {
    "asin": "B09CX6ZJY1",
    "sku": "RE8-LDRY-BAG-FBA",
    "name": "RESHOEVN8R Mesh Laundry Bag - Dual Lace Lock for Sneaker Washing",
    "status": "Active",
-   "total": 40.0,
-   "avail": 40.0,
+   "total": 38.0,
+   "avail": 38.0,
    "inbound": 0.0,
    "wkAvg": 1.0,
    "l30": 1.0,
-   "wkLeft": 40.0
-  },
-  {
-   "asin": "B08B5HQXJ5",
-   "sku": "RE8-RT-FRESH-UK",
-   "name": "RESHOEVN8R Original Kit - Versatile Shoe Cleaner Set, All Materials",
-   "status": "Active",
-   "total": 274.0,
-   "avail": 274.0,
-   "inbound": 0.0,
-   "wkAvg": 5.0,
-   "l30": 17.0,
-   "wkLeft": 55.0
+   "wkLeft": 38.0
   },
   {
    "asin": "B08DNG8XQZ",
    "sku": "RE8-8OZ-BOT-UK",
    "name": "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care",
    "status": "Active",
-   "total": 444.0,
-   "avail": 322.0,
+   "total": 420.0,
+   "avail": 295.0,
    "inbound": 0.0,
-   "wkAvg": 8.0,
-   "l30": 30.0,
-   "wkLeft": 56.0
+   "wkAvg": 10.0,
+   "l30": 38.0,
+   "wkLeft": 42.0
+  },
+  {
+   "asin": "B08B5HQXJ5",
+   "sku": "RE8-RT-FRESH-UK",
+   "name": "RESHOEVN8R Original Kit - Versatile Shoe Cleaner Set, All Materials",
+   "status": "Active",
+   "total": 266.0,
+   "avail": 266.0,
+   "inbound": 0.0,
+   "wkAvg": 6.0,
+   "l30": 23.0,
+   "wkLeft": 44.0
   },
   {
    "asin": "B0BFG3FVZT",
@@ -328,11 +328,17 @@
    "avail": 40.0,
    "inbound": 0.0,
    "wkAvg": 1.0,
-   "l30": 2.0,
+   "l30": 1.0,
    "wkLeft": 0.0
   }
  ],
- "po": [],
+ "po": [
+  [
+   "RESHOEVN8R Refresh Kit - Routine Shoe Cleaner Set, All Materials ASIN: B0CTGGJ98X \u00b7 SKU: RE8-8BRUSH-UK",
+   "\u2014",
+   "120"
+  ]
+ ],
  "unmapped": [
   "B078SJYDPF",
   "B0CKDN5WVQ",
