@@ -1,0 +1,104 @@
+{
+ "_week": "2026-11-30 to 2026-12-06 (Week 49). Written fresh from this week's deck_data.json and extra.json.",
+ "week_story": [
+  "Revenue rose to $68.93 from $44.01, on 5 orders vs 2 the week before.",
+  "Every sale came from the 2\" Heel Wedges (5 units); the Heel Lifts 7/16\" sold nothing.",
+  "Sales landed on only three days (Dec 1, 4 and 5); the other four days had none.",
+  "Sellerise shows just 2 units of the 2\" Heel Wedges in stock, so the only selling item is close to running out."
+ ],
+ "refunds_title": "No refunds this week",
+ "refunds": [
+  "Refund money was $0 vs $28.57 last week."
+ ],
+ "pacing_reco": "December is $68.93 through Dec 6 ($11.49 a day), pacing to about $356 vs $267 in November. The account had no sales on these days last year.",
+ "ads_context": [
+  "Ad spend more than doubled to $161.63 (from $65.81) for $51.92 in ad sales, so ACoS rose to 311% and TACoS to 234%.",
+  "Net payout was -$135.31 before product costs, as ads cost more than twice what the shop sold."
+ ],
+ "ads_strategy": [
+  "Category keywords spent $140.97 for $38.94 (3 orders); auto targeting spent $20.66 for $12.98 (1 order).",
+  "There are no branded campaigns in Canada; all spend goes to generic heel searches."
+ ],
+ "bid_moves": [
+  "Pause the Heel Lifts broad campaign: $49.14 with no sales.",
+  "Cut the Heel Wedge broad campaign back: $63.08 for one $12.98 sale.",
+  "Negate “dancers pads for feet” on the heel wedge campaign: $24.72, 12 clicks, no sales.",
+  "6 campaign rows spent $69.66 with no sales in total."
+ ],
+ "coupons": [
+  "This week: no coupon orders.",
+  "No coupons ran in Canada this month."
+ ],
+ "promotions": [
+  "This week: no promotion orders or promotional discounts.",
+  "Fix stock and ads before adding any discounts."
+ ],
+ "events": [
+  "No sales events are set for Canada this month.",
+  "Holiday traffic is the chance to test one product with a small, tight budget.",
+  "Restock the 2\" Heel Wedges first: 2 units left."
+ ],
+ "reviews_title": "No review data in Sellerise",
+ "reviews_body": [
+  "Sellerise returned no review records, rating trend or negative reviews for the 2 Hapad Canada products over the last 90 days.",
+  "That means the review tracker isn't pulling for this account, not that there were no reviews."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for Hapad Canada in Sellerise (or pull Amazon's Customer Reviews report).",
+  "Check whether the Heel Lifts listing has any reviews at all; with no sales, low social proof may be part of the problem."
+ ],
+ "recommendations": [
+  [
+   "Inventory",
+   "Send stock of the 2\" Heel Wedges: only 2 units left and it is the only product selling.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Pause the Heel Lifts broad campaign ($49.14, no sales) until the listing converts.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Lower bids on the Heel Wedge broad campaign ($63.08 for $12.98) and negate “dancers pads for feet”.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Cap Canada ad spend near last week's $65.81 until ACoS comes down from 311%.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Listings",
+   "Check the hijacker and Buy Box alerts on the Heel Lifts listing (Nov 30) and confirm we hold the offer.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Data",
+   "Add Canada product costs in Sellerise; profit is shown before product costs.",
+   "Account team",
+   "By Dec 14"
+  ]
+ ],
+ "position": [
+  "December is $68.93 so far and pacing to about $356, ahead of November's $267.",
+  "Ads are the problem: $161.63 spent for $68.93 in total sales, all on one nearly sold-out product."
+ ],
+ "next_steps": [
+  "Restock the 2\" Heel Wedges.",
+  "Pause no-sale Heel Lifts ads.",
+  "Trim the broad Heel Wedge campaign.",
+  "Resolve the Heel Lifts hijacker alert."
+ ],
+ "data_ask": [
+  "Inbound plan for the 2\" Heel Wedges.",
+  "Product costs for Canada in Sellerise.",
+  "Inventory sheet page for Hapad Canada.",
+  "Review tracking turned on in Sellerise."
+ ]
+}
