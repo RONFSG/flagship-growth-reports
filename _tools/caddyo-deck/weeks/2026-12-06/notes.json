@@ -1,0 +1,73 @@
+{
+ "_week": "2026-11-30 to 2026-12-06 (Week 49). Written fresh from this week's numbers.",
+ "week_story": [
+  "Sales fell 16% to $3,521 on 115 units (159) and 102 orders (140) after the Black Friday week.",
+  "Cyber Monday (Nov 30) was the best day at $1,069; Tue Dec 1 was the low at $137, with $108 of ad spend and no ad sales.",
+  "Black Regular rose 20% to $753; Blue Regular fell 18% to $908 and the other Regular colours fell 30% to $909. Totes fell 25% to $532."
+ ],
+ "refunds_title": "Refunds up, payout up",
+ "refunds": [
+  "Refunds were $104 (5 units, 4.9% rate) vs $95 (3 units, 2.14%) last week.",
+  "Net payout rose 34% to $544 (15.4% margin vs 9.7%)."
+ ],
+ "pacing_reco": "December is at $2,451 through Dec 6 ($409 a day), pacing to about $12.7K vs November's $11,478 and $2,589 last December. Cut no-sale ad spend before scaling.",
+ "ads_context": [
+  "Ad spend fell 10% to $939, but ad sales fell 26% to $1,625.",
+  "ACoS rose to 57.8% from 47.7%; TACoS rose to 26.7% from 24.9%. Ads drove 46% of sales."
+ ],
+ "ads_strategy": [
+  "Category keywords: $438 for $672, 22 orders (65.2% ACoS). Auto: $293 for $577 (50.7%).",
+  "Branded keywords: $184 for $311 (59.1%). Brand video (SBV): $225 for $210 (107.2%)."
+ ],
+ "bid_moves": [
+  "Lower the Blue SBV “can cooler” phrase: $125 for $72 (172% ACoS).",
+  "Trim the bottles Auto campaign: $176 for $192 (91.6%).",
+  "Pause the 8 no-sale campaigns ($100), led by the bottles “can cooler” phrase ($31).",
+  "Raise the SB “the fridge freezable drink cooler” exact ($9 for $195, 4.8%) and Blue “icube” phrase ($9 for $51)."
+ ],
+ "coupons": [
+  "This week: 0 coupon orders (0 last week)."
+ ],
+ "promotions": [
+  "This week: 21 promotion orders and $74 in discounts (vs 1 order and $5 last week)."
+ ],
+ "events": [
+  "Cyber Monday (Nov 30): $1,069 on 36 orders.",
+  "December gifting: wine and travel totes are the gift line, but the leather tote has 1 unit left.",
+  "Sellerise flagged a lost Buy Box on the leather wine tote on Dec 6."
+ ],
+ "reviews_title": "Few review signals",
+ "reviews_body": [
+  "Listing ratings: 4.1 (sleeve family), 3.5 (Regular family), 5.0 (leather wine tote).",
+  "No reviews dated in the last 90 days."
+ ],
+ "reviews_reco": [
+  "Ask for reviews on the Cyber Monday orders.",
+  "Check the Regular family listing: 3.5 stars is the lowest rating."
+ ],
+ "recommendations": [
+  ["Inventory", "Restock the leather wine tote (1 unit, 0 inbound) and nylon tote (0 units); fix the lost Buy Box.", "Account team", "This week"],
+  ["Ads", "Lower the Blue SBV “can cooler” phrase bid ($125 for $72, 172% ACoS).", "Ads team", "Today"],
+  ["Ads", "Pause the 8 no-sale campaigns ($100).", "Ads team", "Today"],
+  ["Ads", "Trim the bottles Auto campaign ($176 for $192, 91.6%).", "Ads team", "This week"],
+  ["Ads", "Raise “the fridge freezable drink cooler” SB exact (4.8%) and Blue “icube” phrase (17.8%).", "Ads team", "This week"],
+  ["Ads", "Cut Tuesday-style no-sale days: check dayparting on Category keywords (65.2%).", "Ads team", "This week"],
+  ["Promotions", "Plan December gift coupons on the Regular coolers.", "Account team", "By Dec 11"]
+ ],
+ "position": [
+  "Sales fell 16% to $3,521 after Black Friday week; December is pacing to about $12.7K.",
+  "Net payout is $544 (from $407); TACoS is 26.7%."
+ ],
+ "next_steps": [
+  "Restock the wine totes.",
+  "Pause no-sale campaigns.",
+  "Lower SBV phrase bids.",
+  "Plan December coupons."
+ ],
+ "data_ask": [
+  "Inventory sheet with a readable date.",
+  "Wine tote inbound plan.",
+  "COGS per item in Sellerise.",
+  "Review tracking for all ASINs."
+ ]
+}

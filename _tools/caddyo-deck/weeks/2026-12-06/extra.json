@@ -1,0 +1,359 @@
+{
+ "_source": "Sellerise MCP, account CaddyO, marketplace US, pulled 2026-12-07 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 1614.53,
+   "units": 53,
+   "orders": 50,
+   "impressions": 196323,
+   "clicks": 599,
+   "refundUnits": 7,
+   "refundRate": 14.0,
+   "spend": 774.25,
+   "adSales": 1131.2,
+   "acos": 68.45,
+   "tacos": 47.96
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 2304.74,
+   "units": 80,
+   "orders": 69,
+   "impressions": 117941,
+   "clicks": 490,
+   "refundUnits": 3,
+   "refundRate": 4.35,
+   "spend": 620.77,
+   "adSales": 1414.85,
+   "acos": 43.88,
+   "tacos": 26.93
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 4194.84,
+   "units": 159,
+   "orders": 140,
+   "impressions": 157822,
+   "clicks": 712,
+   "refundUnits": 3,
+   "refundRate": 2.14,
+   "spend": 1043.06,
+   "adSales": 2186.8,
+   "acos": 47.7,
+   "tacos": 24.87
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 3520.82,
+   "units": 115,
+   "orders": 102,
+   "impressions": 197932,
+   "clicks": 648,
+   "refundUnits": 5,
+   "refundRate": 4.9,
+   "spend": 938.96,
+   "adSales": 1625.47,
+   "acos": 57.77,
+   "tacos": 26.67,
+   "net": 543.63,
+   "refunds": 104.43,
+   "adOrders": 49,
+   "cpc": 1.45,
+   "cvr": 7.56
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-06",
+  "days": 6,
+  "revenue": 2451.34,
+  "units": 73,
+  "orders": 66,
+  "spend": 765.23,
+  "adSales": 1175.25,
+  "acos": 65.11,
+  "tacos": 31.22,
+  "refundRate": 4.55
+ },
+ "mtdLY": {
+  "revenue": 481.41,
+  "units": 18,
+  "orders": 15,
+  "spend": 0
+ },
+ "daily": [
+  [
+   "2026-11-23",
+   352.71,
+   116.77,
+   353.48,
+   14,
+   11
+  ],
+  [
+   "2026-11-24",
+   595.11,
+   112.23,
+   344.48,
+   21,
+   12
+  ],
+  [
+   "2026-11-25",
+   422.35,
+   98.33,
+   198.47,
+   13,
+   6
+  ],
+  [
+   "2026-11-26",
+   810.37,
+   125.18,
+   521.04,
+   27,
+   16
+  ],
+  [
+   "2026-11-27",
+   1127.03,
+   185.93,
+   472.02,
+   36,
+   16
+  ],
+  [
+   "2026-11-28",
+   423.66,
+   175.08,
+   162.3,
+   14,
+   5
+  ],
+  [
+   "2026-11-29",
+   386.64,
+   230.35,
+   142.54,
+   15,
+   5
+  ],
+  [
+   "2026-11-30",
+   1069.48,
+   173.73,
+   450.22,
+   36,
+   17
+  ],
+  [
+   "2026-12-01",
+   137.36,
+   107.58,
+   0,
+   4,
+   0
+  ],
+  [
+   "2026-12-02",
+   278.94,
+   110.97,
+   225.7,
+   8,
+   6
+  ],
+  [
+   "2026-12-03",
+   706.34,
+   119.13,
+   252.6,
+   19,
+   8
+  ],
+  [
+   "2026-12-04",
+   527.89,
+   144.21,
+   249.65,
+   14,
+   7
+  ],
+  [
+   "2026-12-05",
+   341.13,
+   117.1,
+   223.65,
+   7,
+   5
+  ],
+  [
+   "2026-12-06",
+   459.68,
+   166.24,
+   223.65,
+   14,
+   6
+  ]
+ ],
+ "searchTerms": {
+  "total": 229,
+  "winners": 4,
+  "harvest": 0,
+  "negative": 0,
+  "noPurchase": 0,
+  "rows": [
+   [
+    "icube",
+    "SP",
+    57,
+    5,
+    3,
+    11.94,
+    79.61
+   ],
+   [
+    "icube wrapsulator",
+    "SP",
+    2494,
+    15,
+    1,
+    43.83,
+    21.71
+   ]
+  ],
+  "category": [
+   [
+    "the fridge freezable drink cooler",
+    "SB",
+    342,
+    3,
+    6,
+    4.3,
+    166.45
+   ],
+   [
+    "freezable koozie",
+    "SP",
+    2832,
+    16,
+    2,
+    21.14,
+    86.85
+   ],
+   [
+    "can cooler",
+    "SP",
+    3083,
+    14,
+    3,
+    25.62,
+    72.37
+   ],
+   [
+    "insulated single wine bag",
+    "SB",
+    1,
+    1,
+    1,
+    0.95,
+    59.95
+   ],
+   [
+    "wine flask with two cups attached",
+    "SB",
+    12,
+    2,
+    1,
+    2.63,
+    49.95
+   ]
+  ]
+ },
+ "targets": {
+  "total": 83,
+  "winners": 9,
+  "needsAttention": 25,
+  "highAcos": 9,
+  "noSales": 6,
+  "lowCtr": 9,
+  "rows": [
+   [
+    "can cooler (SB)",
+    "Phrase",
+    "Category",
+    124.53,
+    72.37,
+    172.07,
+    66,
+    2
+   ],
+   [
+    "can coolers",
+    "Phrase",
+    "Category",
+    40.64,
+    28.95,
+    140.38,
+    23,
+    1
+   ],
+   [
+    "icube wrapsulator",
+    "Exact",
+    "Brand",
+    36.91,
+    21.71,
+    170.01,
+    13,
+    1
+   ],
+   [
+    "can cooler",
+    "Phrase",
+    "Category",
+    30.76,
+    0,
+    null,
+    22,
+    0
+   ],
+   [
+    "wine bag",
+    "Phrase",
+    "Category",
+    27.68,
+    49.95,
+    55.42,
+    16,
+    1
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "currentAvgRating": 3.5,
+  "periodReviews": 0,
+  "negative": 0,
+  "note": "listing rating signals 4.1 (Wrapsulator sleeve family), 3.5 (Wrapsulator regular family) and 5.0 (leather wine tote); no reviews dated in the last 90 days"
+ },
+ "alerts": {
+  "total": 96,
+  "actionable": 6,
+  "critical": 5,
+  "warning": 1,
+  "byType": {
+   "Listing images": 34,
+   "Listing price": 20,
+   "Title": 13,
+   "Buy Box gained": 7,
+   "Inactive": 6,
+   "Buy Box lost": 5,
+   "Reimbursable units": 5,
+   "Description": 2,
+   "Bullets": 1,
+   "Low stock": 1,
+   "Rating star gain": 1,
+   "Title differentiation": 1
+  }
+ }
+}
