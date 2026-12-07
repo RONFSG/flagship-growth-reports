@@ -1,0 +1,74 @@
+{
+ "_week": "2026-11-30 to 2026-12-06 (Week 49). Written from this week's numbers.",
+ "week_story": [
+  "Revenue fell 14% to $8,076 (vs $9,351 in the Black Friday week) on 140 units (223) and 140 orders (216).",
+  "Cyber Monday (Nov 30) was the best day at $2,961 on 71 orders; Wed Dec 2 was the low at $419.",
+  "Cherry Red Strap Cuff (AL) led at $360 (5 units, vs $40); Graphite Grey Strap Cuff (AM) fell to $236 from $647. Strap Cuff Gloves fell 49% to $1,949; Pro Cuff rose 18% to $621."
+ ],
+ "refunds_title": "Refunds came back",
+ "refunds": [
+  "$358 refunded on 8 units (5.7% rate) vs $0 last week.",
+  "Net payout before COGS was $4,533 (56.1% margin) vs $5,269 (56.4%)."
+ ],
+ "pacing_reco": "December is $5,115 through Dec 6 ($853 a day, about $26.4K for the month) vs November's $20,234; the same days last year were $13,892, so gifting traffic needs to build.",
+ "ads_context": [
+  "Ad spend fell 30% to $1,353 (vs $1,941); ad sales fell 32% to $3,157.",
+  "ACoS rose to 42.9% from 41.6%; TACoS improved to 16.8% from 20.8%. Ads drove 39% of sales.",
+  "Campaign rows in Sellerise cover $1,210 of the $1,353 account ad spend."
+ ],
+ "ads_strategy": [
+  "Branded keywords: $304 for $680 (44.6% ACoS), 14 orders. Brand video and SB headline ads: $140 for $970 (14.4%).",
+  "Category keywords: $625 for $937 (66.6%), 18 orders. Competitor targeting: $122 for $140 (86.9%)."
+ ],
+ "bid_moves": [
+  "Scale the branded SB campaign ($133 for $970, 13.7%) and Pro Cuff auto ($21 for $225, 9.2%).",
+  "Lower “baseball gloves” phrase ($99 for $38, 264% ACoS) and “batting gloves” phrase ($77 for $80, 96%).",
+  "Trim “jax batting gloves” SP exact: $234 for $552 (42.4%) while the SB version returned $479 for $77.",
+  "Cut or negate the 14 no-sale campaign groups ($173)."
+ ],
+ "coupons": [
+  "This week: no coupon redemptions.",
+  "Last week: no coupon redemptions."
+ ],
+ "promotions": [
+  "This week: 16 promotion orders and $101 in promotional discounts."
+ ],
+ "events": [
+  "Cyber Monday (Nov 30) closed BF/CM with $2,961.",
+  "December gifting: last December sold $106,580, so plan holiday budgets on the top Strap Cuff sizes.",
+  "Pink Pro Cuff (2XL) lost and regained the Buy Box on Dec 7; 61 Buy Box loss alerts in 30 days."
+ ],
+ "reviews_title": "No review data in Sellerise",
+ "reviews_body": [
+  "Sellerise returned no review records, rating trend or negative reviews for JAX Athletics over the last 90 days.",
+  "That means the review tracker isn't pulling for this account, not that there were no reviews."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking in Sellerise or pull Amazon's Customer Reviews report.",
+  "Send review requests on the Cyber Monday orders."
+ ],
+ "recommendations": [
+  ["Ads", "Scale the branded SB campaign (13.7% ACoS) and Pro Cuff auto (9.2%).", "Ads team", "This week"],
+  ["Ads", "Lower “baseball gloves” phrase (264%) and “batting gloves” phrase (96%) bids.", "Ads team", "This week"],
+  ["Ads", "Cut the 14 no-sale campaign groups ($173).", "Ads team", "This week"],
+  ["Ads", "Add “batting gloves” and “jax strap cuff batting gloves” as SB exact: 2 orders each.", "Ads team", "This week"],
+  ["Ads", "Find the $143 of ad spend not tied to a campaign in Sellerise.", "Ads team", "This week"],
+  ["Marketing", "Set December gifting promos: December to date is $5,115 vs $13,892 last year.", "Account team", "By Dec 11"],
+  ["Account health", "Check Buy Box losses (61 in 30 days) and turn on review tracking.", "Account team", "Next week"]
+ ],
+ "position": [
+  "Sales fell 14% to $8,076 after the Black Friday week; TACoS improved to 16.8%.",
+  "December is pacing to about $26.4K, far below last December's $106,580."
+ ],
+ "next_steps": [
+  "Shift budget to branded SB.",
+  "Cut no-sale and high-ACoS category terms.",
+  "Launch December gift promos.",
+  "Turn on review tracking."
+ ],
+ "data_ask": [
+  "Inventory sheet page for JAX (none published yet).",
+  "December promotion plan.",
+  "Review tracking in Sellerise."
+ ]
+}
