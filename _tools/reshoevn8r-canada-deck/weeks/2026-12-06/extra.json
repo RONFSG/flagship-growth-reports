@@ -1,0 +1,415 @@
+{
+ "_source": "Sellerise MCP, account Reshoevn8r, marketplace CA, pulled 2026-12-07 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 4137.55,
+   "units": 88,
+   "orders": 88,
+   "impressions": 166313,
+   "clicks": 467,
+   "refundUnits": 1,
+   "refundRate": 1.14,
+   "spend": 712.56,
+   "adSales": 2126.69,
+   "acos": 33.51,
+   "tacos": 17.22
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 5379.16,
+   "units": 138,
+   "orders": 132,
+   "impressions": 239574,
+   "clicks": 544,
+   "refundUnits": 2,
+   "refundRate": 1.52,
+   "spend": 839.51,
+   "adSales": 2031.66,
+   "acos": 41.32,
+   "tacos": 15.61
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 9517.97,
+   "units": 271,
+   "orders": 262,
+   "impressions": 324119,
+   "clicks": 1236,
+   "refundUnits": 4,
+   "refundRate": 1.53,
+   "spend": 1495.63,
+   "adSales": 5032.92,
+   "acos": 29.72,
+   "tacos": 15.71
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 5269.55,
+   "units": 118,
+   "orders": 113,
+   "impressions": 389940,
+   "clicks": 1072,
+   "refundUnits": 8,
+   "refundRate": 7.08,
+   "spend": 1287.71,
+   "adSales": 2872.61,
+   "acos": 44.83,
+   "tacos": 24.44,
+   "net": 791.42,
+   "refunds": 151.12,
+   "adOrders": 73,
+   "cpc": 1.2,
+   "cvr": 6.81
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-06",
+  "days": 6,
+  "revenue": 3904.03,
+  "units": 85,
+  "orders": 82,
+  "spend": 1015.05,
+  "adSales": 2137.44,
+  "acos": 47.49,
+  "tacos": 26,
+  "refundRate": 7.32
+ },
+ "mtdLY": {
+  "revenue": 2915.04,
+  "units": 68,
+  "orders": 65,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 4.62
+ },
+ "daily": [
+  [
+   "2026-11-23",
+   987.81,
+   156.01,
+   515.46,
+   21,
+   11
+  ],
+  [
+   "2026-11-24",
+   797.61,
+   164.68,
+   466.32,
+   19,
+   11
+  ],
+  [
+   "2026-11-25",
+   738.48,
+   190.83,
+   372.4,
+   23,
+   14
+  ],
+  [
+   "2026-11-26",
+   1096.66,
+   168.16,
+   488.65,
+   30,
+   17
+  ],
+  [
+   "2026-11-27",
+   2011.41,
+   273.86,
+   1132.43,
+   60,
+   38
+  ],
+  [
+   "2026-11-28",
+   2106.33,
+   274.33,
+   1017.76,
+   62,
+   37
+  ],
+  [
+   "2026-11-29",
+   1779.67,
+   267.76,
+   1039.9,
+   47,
+   29
+  ],
+  [
+   "2026-11-30",
+   1365.52,
+   272.66,
+   735.17,
+   31,
+   20
+  ],
+  [
+   "2026-12-01",
+   528.87,
+   126.72,
+   346.51,
+   13,
+   9
+  ],
+  [
+   "2026-12-02",
+   562.56,
+   171.72,
+   430.08,
+   11,
+   10
+  ],
+  [
+   "2026-12-03",
+   731.51,
+   132.21,
+   201.67,
+   14,
+   5
+  ],
+  [
+   "2026-12-04",
+   765.02,
+   101.08,
+   311.24,
+   14,
+   7
+  ],
+  [
+   "2026-12-05",
+   573.26,
+   203.86,
+   407.53,
+   13,
+   11
+  ],
+  [
+   "2026-12-06",
+   742.81,
+   279.46,
+   440.41,
+   17,
+   11
+  ]
+ ],
+ "searchTerms": {
+  "total": 119,
+  "winners": 2,
+  "harvest": 1,
+  "negative": 2,
+  "noPurchase": 3,
+  "rows": [
+   [
+    "reshoev8r essential",
+    "SP",
+    1,
+    1,
+    1,
+    0.51,
+    63.9
+   ],
+   [
+    "reshoevn8r shoe cleaner kit",
+    "SP",
+    785,
+    8,
+    2,
+    9.44,
+    57.29
+   ],
+   [
+    "reshoevn8r cleaning kit",
+    "SB",
+    3,
+    1,
+    1,
+    0.25,
+    55.3
+   ],
+   [
+    "reshoevn8r signature shoe cleaning kit",
+    "SB",
+    6,
+    1,
+    1,
+    1.32,
+    44.24
+   ],
+   [
+    "reshoevn8r shoe cleaner",
+    "SP",
+    509,
+    4,
+    1,
+    4.82,
+    33.88
+   ],
+   [
+    "reshoevn8r shoe cleaner kit essential",
+    "SB",
+    2,
+    1,
+    1,
+    1.65,
+    27.9
+   ],
+   [
+    "re shoe vn8r",
+    "SP",
+    685,
+    21,
+    0,
+    15.59,
+    0
+   ],
+   [
+    "reshoev8r",
+    "SP",
+    179,
+    8,
+    0,
+    8.39,
+    0
+   ]
+  ],
+  "category": [
+   [
+    "sneaker cleaning kit",
+    "SP",
+    5539,
+    39,
+    2,
+    29.03,
+    127.8
+   ],
+   [
+    "suede protector spray",
+    "SP",
+    4269,
+    26,
+    3,
+    44.24,
+    90.57
+   ],
+   [
+    "sneaker cleaner kit",
+    "SB",
+    6,
+    2,
+    1,
+    1.52,
+    79.88
+   ],
+   [
+    "clean sneakers",
+    "SB",
+    1,
+    1,
+    1,
+    0.78,
+    79.88
+   ],
+   [
+    "sneaker restoring kit",
+    "SP",
+    1,
+    1,
+    1,
+    2.25,
+    79.88
+   ]
+  ]
+ },
+ "targets": {
+  "total": 322,
+  "winners": 11,
+  "needsAttention": 30,
+  "highAcos": 4,
+  "noSales": 5,
+  "lowCtr": 19,
+  "rows": [
+   [
+    "sneaker cleaner",
+    "Exact",
+    "Category",
+    51.96,
+    0,
+    null,
+    24,
+    0
+   ],
+   [
+    "suede protector spray",
+    "Exact",
+    "Category",
+    46.27,
+    90.57,
+    51.09,
+    27,
+    3
+   ],
+   [
+    "shoe cleaner kit",
+    "Exact",
+    "Category",
+    31.98,
+    55.3,
+    57.83,
+    12,
+    1
+   ],
+   [
+    "shoe cleaner",
+    "Exact",
+    "Category",
+    21.08,
+    0,
+    null,
+    8,
+    0
+   ],
+   [
+    "shoe cleaner",
+    "Phrase",
+    "Category",
+    20.05,
+    0,
+    null,
+    11,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 230,
+  "actionable": 107,
+  "critical": 102,
+  "warning": 5,
+  "byType": {
+   "Buy Box gained": 98,
+   "Buy Box lost": 97,
+   "Listing price": 11,
+   "Listing images": 8,
+   "Dimensions": 3,
+   "Inactive": 2,
+   "Bullets": 2,
+   "Child ASINs changed": 2,
+   "Parent ASIN changed": 2,
+   "Low stock": 1,
+   "Stranded": 1,
+   "Unsuppressed": 1,
+   "Suppressed": 1,
+   "Hijacker / liquidation": 1
+  }
+ }
+}

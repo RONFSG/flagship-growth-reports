@@ -1,0 +1,73 @@
+{
+  "_week": "2026-11-30 to 2026-12-06 (Week 49). Written from this week's numbers.",
+  "week_story": [
+    "Revenue fell 44.6% to $5,270 after the Black Friday week ($9,518); orders fell from 262 to 113.",
+    "Cyber Monday (Nov 30) brought $1,366; Tue–Sun ran $529–$765 a day.",
+    "Shoe Cleaner Kits fell 41.9% to $2,818 and Waterproof Shoe Spray 52.4% to $1,692; the spray has only 29 units available."
+  ],
+  "refunds_title": "Refunds jumped",
+  "refunds": [
+    "Refunds were $151 (7.08% refund rate, 8 units) vs $122 (1.53%) last week. Most likely Black Friday orders coming back; check the return reasons."
+  ],
+  "pacing_reco": "December is 33.9% ahead of last year for the first 6 days ($3,904 vs $2,915) and pacing to about $20.2K. Waterproof Shoe Spray is the stock risk: 29 available, nothing inbound.",
+  "ads_context": [
+    "Spend fell 13.9% to $1,288 but ad sales fell 42.9% to $2,873, so ACoS rose from 29.7% to 44.8%.",
+    "TACoS was 24.4% (15.7% last week). Ads drove 54.5% of sales; net payout fell 58.3% to $791."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $159 spent for $895 in sales (17.7% ACoS).",
+    "Auto targeting spent $517 for $1,085; category keywords $510 for $685. Together they are 80% of spend."
+  ],
+  "bid_moves": [
+    "Pause or cut SP “sneaker cleaner” exact: $52 spent, 24 clicks, no sales.",
+    "Lower the Cleaning Solution auto campaign: $100 for $56 in sales.",
+    "Review the 51 campaigns that spent $376 with no sales."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders (0 last week).",
+    "No coupons ran in Canada this week."
+  ],
+  "promotions": [
+    "This week: 12 promotion orders and $75 in promotional discounts (vs 22 orders and $115 last week).",
+    "Subscribe & Save orders: 3 (vs 8)."
+  ],
+  "events": [
+    "Boxing Day (Canada): Dec 26.",
+    "Holiday gifting runs through mid-December: confirm Amazon's last ship-by dates with the account team.",
+    "Priority: restock Waterproof Shoe Spray (29 available, 0 inbound) before Boxing Day."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for the Reshoevn8r Canada products over the last 90 days.",
+    "That means the review tracker isn't pulling for this marketplace, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for Reshoevn8r Canada in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Sellerise shows 107 actionable alerts (102 critical), mostly Buy Box lost (97) and regained (98); check who is taking the Buy Box."
+  ],
+  "recommendations": [
+    ["Inventory", "Send Waterproof Shoe Spray now: 29 available, 0 inbound, under 1 week of cover.", "Account team", "This week"],
+    ["Ads", "Pause SP “sneaker cleaner” exact ($52, no sales) and cut the Cleaning Solution auto campaign ($100 for $56).", "Ads team", "This week"],
+    ["Ads", "Lower bids on SP “suede protector spray” exact (51% ACoS) and “shoe cleaner kit” exact (58%).", "Ads team", "This week"],
+    ["Ads", "Pause or trim the 51 no-sale campaigns ($376) and the remarketing display ($9 for $0).", "Ads team", "This week"],
+    ["Ads", "Keep branded budgets open: 17.7% ACoS on $159.", "Ads team", "Ongoing"],
+    ["Account health", "Look into the Buy Box churn (97 lost alerts) and the hijacker / liquidation alert.", "Account team", "This week"],
+    ["Marketing", "Plan Boxing Day coupons or deals; no coupons ran this week.", "Account team", "By Dec 15"]
+  ],
+  "position": [
+    "Week 49 came in at $5,270, down 44.6% from the Black Friday week, with ACoS up to 44.8%.",
+    "December is 33.9% ahead of last year to date and pacing to about $20.2K."
+  ],
+  "next_steps": [
+    "Restock Waterproof Shoe Spray.",
+    "Cut no-sale and high-ACoS category spend.",
+    "Fix the Buy Box churn.",
+    "Plan Boxing Day promotions."
+  ],
+  "data_ask": [
+    "Waterproof Shoe Spray restock date.",
+    "Boxing Day deal and coupon plan.",
+    "Review tracking turned on in Sellerise.",
+    "Return reasons for this week's 8 refunds."
+  ]
+}
