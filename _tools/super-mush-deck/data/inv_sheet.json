@@ -3,26 +3,26 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 3413.0,
-   "avail": 3035.0,
-   "inbound": 0.0,
-   "wkAvg": 246.0,
-   "l30": 945.0,
+   "total": 3192.0,
+   "avail": 2861.0,
+   "inbound": 1.0,
+   "wkAvg": 257.0,
+   "l30": 985.0,
    "n": 5,
    "asins": [
     "B0CLN1NQJ3",
     "B0FDM8VY56",
-    "B0CLN3LQF6",
     "B0F1B3ST2V",
+    "B0CLN3LQF6",
     "B0CLN17M2D"
    ]
   },
   "g2": {
-   "total": 3913.0,
-   "avail": 3853.0,
+   "total": 3846.0,
+   "avail": 3770.0,
    "inbound": 0.0,
-   "wkAvg": 99.0,
-   "l30": 376.0,
+   "wkAvg": 97.0,
+   "l30": 367.0,
    "n": 6,
    "asins": [
     "B0GWKD4VH8",
@@ -34,11 +34,11 @@
    ]
   },
   "g3": {
-   "total": 701.0,
-   "avail": 636.0,
+   "total": 619.0,
+   "avail": 551.0,
    "inbound": 0.0,
-   "wkAvg": 130.0,
-   "l30": 503.0,
+   "wkAvg": 117.0,
+   "l30": 448.0,
    "n": 4,
    "asins": [
     "B0GLHZKB9Q",
@@ -74,11 +74,11 @@
    "sku": "GYPNSB10",
    "name": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 10 Count",
    "status": "Active",
-   "total": 278.0,
-   "avail": 244.0,
+   "total": 234.0,
+   "avail": 197.0,
    "inbound": 0.0,
-   "wkAvg": 91.0,
-   "l30": 354.0,
+   "wkAvg": 80.0,
+   "l30": 309.0,
    "wkLeft": 3.0
   },
   {
@@ -86,24 +86,24 @@
    "sku": "GYSLBR60",
    "name": "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 60 Count",
    "status": "Active",
-   "total": 1027.0,
-   "avail": 787.0,
+   "total": 938.0,
+   "avail": 744.0,
    "inbound": 0.0,
-   "wkAvg": 130.0,
-   "l30": 503.0,
-   "wkLeft": 8.0
+   "wkAvg": 135.0,
+   "l30": 522.0,
+   "wkLeft": 7.0
   },
   {
    "asin": "B0GLJHX6J8",
    "sku": "GYSLBR10",
    "name": "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 10 Count",
    "status": "Active",
-   "total": 137.0,
-   "avail": 111.0,
+   "total": 113.0,
+   "avail": 105.0,
    "inbound": 0.0,
-   "wkAvg": 21.0,
-   "l30": 81.0,
-   "wkLeft": 7.0
+   "wkAvg": 19.0,
+   "l30": 71.0,
+   "wkLeft": 6.0
   },
   {
    "asin": "B0FDM8VY56",
@@ -114,7 +114,7 @@
    "avail": 0.0,
    "inbound": 0.0,
    "wkAvg": 2.0,
-   "l30": 6.0,
+   "l30": 5.0,
    "wkLeft": 0.0
   },
   {
@@ -122,23 +122,35 @@
    "sku": "GYLMG28",
    "name": "SuperMush Daily Lion\u2019s Mane Mushroom Gummies - Grape Flavor (28 Count)",
    "status": "Active",
-   "total": 166.0,
-   "avail": 163.0,
+   "total": 158.0,
+   "avail": 151.0,
    "inbound": 0.0,
-   "wkAvg": 14.0,
-   "l30": 51.0,
-   "wkLeft": 12.0
+   "wkAvg": 15.0,
+   "l30": 58.0,
+   "wkLeft": 11.0
+  },
+  {
+   "asin": "B0F1B3ST2V",
+   "sku": "GYCRT60",
+   "name": "SuperMush Daily Creatine Gummies - Strength & Recovery - 60 Count",
+   "status": "Active",
+   "total": 229.0,
+   "avail": 212.0,
+   "inbound": 0.0,
+   "wkAvg": 17.0,
+   "l30": 62.0,
+   "wkLeft": 13.0
   },
   {
    "asin": "B0GLHX3TQM",
    "sku": "GYENTG10",
    "name": "SuperMush Daily Energy Gummies - Lion's Mane & Cordyceps - 10 Count",
    "status": "Active",
-   "total": 142.0,
-   "avail": 137.0,
+   "total": 131.0,
+   "avail": 111.0,
    "inbound": 0.0,
-   "wkAvg": 11.0,
-   "l30": 41.0,
+   "wkAvg": 10.0,
+   "l30": 38.0,
    "wkLeft": 13.0
   },
   {
@@ -146,24 +158,24 @@
    "sku": "GYENTG60",
    "name": "SuperMush Daily Energy Gummies - Lion's Mane & Cordyceps - 60 Count",
    "status": "Active",
-   "total": 561.0,
-   "avail": 510.0,
-   "inbound": 0.0,
-   "wkAvg": 33.0,
-   "l30": 126.0,
+   "total": 533.0,
+   "avail": 490.0,
+   "inbound": 1.0,
+   "wkAvg": 32.0,
+   "l30": 122.0,
    "wkLeft": 17.0
   },
   {
-   "asin": "B0F1B3ST2V",
-   "sku": "GYCRT60",
-   "name": "SuperMush Daily Creatine Gummies - Strength & Recovery - 60 Count",
+   "asin": "B0GLHZKB9Q",
+   "sku": "FBA19GHC7K0K.missing1",
+   "name": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 10 Count",
    "status": "Active",
-   "total": 249.0,
-   "avail": 237.0,
+   "total": 141.0,
+   "avail": 138.0,
    "inbound": 0.0,
-   "wkAvg": 15.0,
-   "l30": 55.0,
-   "wkLeft": 17.0
+   "wkAvg": 8.0,
+   "l30": 30.0,
+   "wkLeft": 18.0
   },
   {
    "asin": "B0D9PK2CBV",
@@ -178,88 +190,76 @@
    "wkLeft": 20.0
   },
   {
-   "asin": "B0GLHZKB9Q",
-   "sku": "FBA19GHC7K0K.missing1",
-   "name": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 10 Count",
-   "status": "Active",
-   "total": 144.0,
-   "avail": 144.0,
-   "inbound": 0.0,
-   "wkAvg": 7.0,
-   "l30": 27.0,
-   "wkLeft": 21.0
-  },
-  {
    "asin": "B0CLN17M2D",
    "sku": "GYSXSB60",
    "name": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 60 Count",
    "status": "Active",
-   "total": 1576.0,
-   "avail": 1501.0,
+   "total": 1492.0,
+   "avail": 1415.0,
    "inbound": 0.0,
-   "wkAvg": 66.0,
-   "l30": 255.0,
-   "wkLeft": 24.0
+   "wkAvg": 71.0,
+   "l30": 274.0,
+   "wkLeft": 21.0
   },
   {
    "asin": "B0G6J12SZ8",
    "sku": "GYSLBR28",
    "name": "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 28 Count",
    "status": "Active",
-   "total": 1006.0,
-   "avail": 987.0,
+   "total": 988.0,
+   "avail": 969.0,
    "inbound": 0.0,
-   "wkAvg": 35.0,
-   "l30": 134.0,
-   "wkLeft": 29.0
+   "wkAvg": 31.0,
+   "l30": 118.0,
+   "wkLeft": 32.0
   },
   {
    "asin": "B0GWKC2NLQ",
    "sku": "GYSJTG28",
    "name": "SuperMush Daily Shilajit Mushroom Gummies with Lion's Mane, 28 Count",
    "status": "Active",
-   "total": 428.0,
-   "avail": 422.0,
+   "total": 425.0,
+   "avail": 418.0,
    "inbound": 0.0,
-   "wkAvg": 12.0,
-   "l30": 44.0,
-   "wkLeft": 36.0
+   "wkAvg": 11.0,
+   "l30": 39.0,
+   "wkLeft": 39.0
   },
   {
    "asin": "B0G6HMFPMZ",
    "sku": "GYPNSB28",
    "name": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 28 Count",
    "status": "Active",
-   "total": 1271.0,
-   "avail": 1252.0,
+   "total": 1246.0,
+   "avail": 1223.0,
    "inbound": 0.0,
-   "wkAvg": 27.0,
-   "l30": 105.0,
-   "wkLeft": 47.0
+   "wkAvg": 28.0,
+   "l30": 108.0,
+   "wkLeft": 45.0
   },
   {
    "asin": "B0G6HZ5Y7V",
    "sku": "GYENTG28",
    "name": "SuperMush Daily Energy Gummies - Lion's Mane & Cordyceps - 28 Count",
    "status": "Active",
-   "total": 519.0,
-   "avail": 507.0,
+   "total": 509.0,
+   "avail": 491.0,
    "inbound": 0.0,
-   "wkAvg": 9.0,
-   "l30": 34.0,
-   "wkLeft": 58.0
+   "wkAvg": 10.0,
+   "l30": 38.0,
+   "wkLeft": 51.0
   },
   {
    "asin": "B0GM3G3SXP",
    "sku": "GYCRT30",
    "name": "SuperMush Daily Creatine Gummies - Strength & Recovery - 30 Count",
    "status": "Active",
-   "total": 523.0,
-   "avail": 522.0,
+   "total": 520.0,
+   "avail": 518.0,
    "inbound": 0.0,
    "wkAvg": 2.0,
-   "l30": 8.0,
-   "wkLeft": 262.0
+   "l30": 6.0,
+   "wkLeft": 260.0
   }
  ],
  "po": [
@@ -271,12 +271,12 @@
   [
    "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 60 Count ASIN: B0CLN1NQJ3 \u00b7 SKU: GYSLBR60",
    "\u2014",
-   "500"
+   "700"
   ],
   [
    "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 10 Count ASIN: B0GLJHX6J8 \u00b7 SKU: GYSLBR10",
    "\u2014",
-   "150"
+   "100"
   ]
  ],
  "unmapped": []

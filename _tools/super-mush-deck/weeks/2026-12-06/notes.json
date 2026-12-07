@@ -1,0 +1,72 @@
+{
+  "_week": "2026-11-30 to 2026-12-06 (Week 49). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Revenue was $10,032, up 1.8% on last week, while ad spend fell 6.9% to $2,434.",
+    "Sunday Dec 6 was the best day at $2,221. The 28/30-count (+19.6%) and 10-count (+21.1%) lines grew; the 60-count line slipped 3.7%."
+  ],
+  "refunds_title": "Refunds stayed low",
+  "refunds": [
+    "Refunds were $102 (1.88% rate, 8 units), down from $223 (2.32%) the week before. Nothing to act on this week."
+  ],
+  "pacing_reco": "December is ahead of last year so far; keep the efficient branded and auto spend running through the holiday weeks and keep cutting category keywords with no sales.",
+  "ads_context": [
+    "ACoS has fallen for two weeks in a row: 154.0% (Nov 16–22), 126.0%, now 101.5%.",
+    "Ad sales rose 15.7% to $2,398 on 6.9% less spend, so TACoS dropped to 24.3% from 26.5%."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $480 spent for $964 in sales (49.8% ACoS) and 42 orders.",
+    "Category keywords: $1,248 spent for $612 in sales (203.9% ACoS); spend there is down 24.3% vs last week."
+  ],
+  "bid_moves": [
+    "Pause “spicy gummies for couples” (exact): $116 spent, 29 clicks, no sales.",
+    "Cut the bid on “energy gummies” (exact): $102 spent for one $15.59 order.",
+    "59 campaigns spent $737 this week with no sales: review and pause."
+  ],
+  "coupons": [
+    "This week: 14 coupon orders.",
+    "Last week: 17 coupon orders.",
+    "Subscribe & Save orders: 92 this week vs 116 last week."
+  ],
+  "promotions": [
+    "This week: 78 promotion orders, $217 in promotional discounts (vs 63 orders and $251 last week).",
+    "Discounts stayed small, so the revenue gain came from traffic and conversion, not deeper deals."
+  ],
+  "events": [
+    "Holiday gifting runs through mid-December; Amazon's last-shipping dates for Christmas are the key cut-off.",
+    "Deal and coupon set-up deadlines: to confirm with the account team.",
+    "Priority: keep the 10-count gummies in stock (about 4.7 weeks of available stock)."
+  ],
+  "reviews_title": "Review data not available",
+  "reviews_body": [
+    "Sellerise blocked the review request for SuperMush: review insights are switched off for AI tools in this account's Sellerise settings.",
+    "So this slide has no star rating, review count or negative-review data this week."
+  ],
+  "reviews_reco": [
+    "Turn on review insights for AI tools in Sellerise (Settings → AI Integrations → Permission Control) so next week's deck shows ratings and reviews.",
+    "Sellerise also logged 4 rating-drop alerts in the last 30 days, worth a manual look in Seller Central."
+  ],
+  "recommendations": [
+    ["Ads", "Pause “spicy gummies for couples” and cut the “energy gummies” exact bid; together they cost $218 for one order.", "Ads team", "This week"],
+    ["Ads", "Review the 59 campaigns that spent $737 with no sales and pause the ones with no orders over 30 days.", "Ads team", "This week"],
+    ["Ads", "Add the 4 converting searches (e.g. “energy gummies no sugar”, “strong sleep aid gummies”) as exact keywords; negate the 5 no-sale searches after review.", "Ads team", "This week"],
+    ["Ads", "Keep budget on branded keywords (49.8% ACoS, 42 orders) while category keywords run at 203.9% ACoS.", "Ads team", "Ongoing"],
+    ["Inventory", "Plan a 10-count replenishment (about 4.7 weeks of available stock) and restock Dr. G Daily Greens, which is out of stock.", "Account team", "By Dec 14"],
+    ["Account health", "Work through the 37 critical Sellerise alerts, starting with the 25 Buy Box losses and 11 hijacker alerts.", "Account team", "This week"],
+    ["Data", "Switch on Sellerise review and Search Query Performance access for AI tools so both slides fill in.", "Account team", "Next week"]
+  ],
+  "position": [
+    "December to date is $8,365 through Dec 6, up 9.8% on the same days last year ($7,618).",
+    "At this pace December lands near $43.2K, above November's $39.3K."
+  ],
+  "next_steps": [
+    "Cut no-sale and high-ACoS category spend.",
+    "Harvest converting searches into exact keywords.",
+    "Replenish 10-count and Dr. G Greens.",
+    "Clear the Buy Box and hijacker alerts."
+  ],
+  "data_ask": [
+    "Sellerise access for reviews and Search Query Performance (both blocked this week).",
+    "Holiday deal and coupon plan.",
+    "Inbound plan for the 10-count gummies."
+  ]
+}
