@@ -3,96 +3,96 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 684.0,
-   "avail": 484.0,
-   "inbound": 73.0,
-   "wkAvg": 343.0,
-   "l30": 1333.0,
+   "total": 527.0,
+   "avail": 367.0,
+   "inbound": 0.0,
+   "wkAvg": 289.0,
+   "l30": 1125.0,
    "n": 1,
    "asins": [
     "B08CSXXX5M"
    ]
   },
   "g2": {
-   "total": 6144.0,
-   "avail": 5917.0,
-   "inbound": 0.0,
-   "wkAvg": 511.0,
-   "l30": 1987.0,
+   "total": 7441.0,
+   "avail": 5294.0,
+   "inbound": 1323.0,
+   "wkAvg": 542.0,
+   "l30": 2110.0,
    "n": 1,
    "asins": [
     "B08TFDN7F3"
    ]
   },
   "g3": {
-   "total": 1731.0,
-   "avail": 1419.0,
+   "total": 1437.0,
+   "avail": 1318.0,
    "inbound": 0.0,
-   "wkAvg": 146.0,
-   "l30": 566.0,
+   "wkAvg": 187.0,
+   "l30": 728.0,
    "n": 1,
    "asins": [
     "B08RS7P59K"
    ]
   },
   "g4": {
-   "total": 2058.0,
-   "avail": 1060.0,
-   "inbound": 768.0,
-   "wkAvg": 212.0,
-   "l30": 821.0,
+   "total": 1711.0,
+   "avail": 767.0,
+   "inbound": 770.0,
+   "wkAvg": 251.0,
+   "l30": 971.0,
    "n": 2,
    "asins": [
-    "B08DNG8XQZ",
-    "B0FCKD54WY"
+    "B0FCKD54WY",
+    "B08DNG8XQZ"
    ]
   },
   "g5": {
-   "total": 2865.0,
-   "avail": 2542.0,
-   "inbound": 25.0,
-   "wkAvg": 143.0,
-   "l30": 556.0,
+   "total": 2690.0,
+   "avail": 2532.0,
+   "inbound": 37.0,
+   "wkAvg": 137.0,
+   "l30": 534.0,
    "n": 1,
    "asins": [
     "B0CTGGJ98X"
    ]
   },
   "g6": {
-   "total": 562.0,
-   "avail": 304.0,
+   "total": 492.0,
+   "avail": 137.0,
    "inbound": 240.0,
-   "wkAvg": 52.0,
-   "l30": 201.0,
+   "wkAvg": 54.0,
+   "l30": 210.0,
    "n": 1,
    "asins": [
     "B08H5XPWQD"
    ]
   },
   "g7": {
-   "total": 565.0,
-   "avail": 515.0,
+   "total": 499.0,
+   "avail": 419.0,
    "inbound": 24.0,
-   "wkAvg": 52.0,
-   "l30": 201.0,
+   "wkAvg": 56.0,
+   "l30": 218.0,
    "n": 1,
    "asins": [
     "B0BFG5NH7B"
    ]
   },
   "pr": {
-   "total": 6031.0,
-   "avail": 4542.0,
-   "inbound": 240.0,
-   "wkAvg": 140.0,
-   "l30": 524.0,
+   "total": 5905.0,
+   "avail": 5059.0,
+   "inbound": 157.0,
+   "wkAvg": 151.0,
+   "l30": 576.0,
    "n": 9,
    "asins": [
+    "B0H96QDVF8",
     "B08HSH7VHV",
     "B0CKDN5WVQ",
-    "B0H96QDVF8",
-    "B08HWWWDB6",
     "B08CJX3SDX",
+    "B08HWWWDB6",
     "B0BWL4NB9H",
     "B08B5HQXJ5",
     "B0F5Z1L662",
@@ -106,155 +106,155 @@
    "sku": "RE8-ESSNTL-FBA",
    "name": "RESHOEVN8R Essential Kit - Shoe Cleaner Set for Sneakers & Leather",
    "status": "Active",
-   "total": 684.0,
-   "avail": 484.0,
-   "inbound": 73.0,
-   "wkAvg": 343.0,
-   "l30": 1333.0,
+   "total": 527.0,
+   "avail": 367.0,
+   "inbound": 0.0,
+   "wkAvg": 289.0,
+   "l30": 1125.0,
    "wkLeft": 2.0
-  },
-  {
-   "asin": "B08DNG8XQZ",
-   "sku": "RE8-8OZ-BOT-FBA",
-   "name": "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care",
-   "status": "Active",
-   "total": 1211.0,
-   "avail": 517.0,
-   "inbound": 600.0,
-   "wkAvg": 123.0,
-   "l30": 476.0,
-   "wkLeft": 10.0
-  },
-  {
-   "asin": "B0FCKD54WY",
-   "sku": "RE8-16OZ-BOT",
-   "name": "RESHOEVN8R All-Natural Sneaker Cleaning Solution, 16oz Bottle",
-   "status": "Active",
-   "total": 847.0,
-   "avail": 543.0,
-   "inbound": 168.0,
-   "wkAvg": 89.0,
-   "l30": 345.0,
-   "wkLeft": 10.0
-  },
-  {
-   "asin": "B0BFG5NH7B",
-   "sku": "RE8-MINK-OIL-FBA",
-   "name": "RESHOEVN8R Leather Conditioner Mink Oil Spray, 6oz - Boots & Shoes",
-   "status": "Active",
-   "total": 565.0,
-   "avail": 515.0,
-   "inbound": 24.0,
-   "wkAvg": 52.0,
-   "l30": 201.0,
-   "wkLeft": 11.0
-  },
-  {
-   "asin": "B08H5XPWQD",
-   "sku": "RE8-DRY-KIT-FBA",
-   "name": "RESHOEVN8R Dry Suede Kit - Nubuck & Suede Cleaner Set",
-   "status": "Active",
-   "total": 562.0,
-   "avail": 304.0,
-   "inbound": 240.0,
-   "wkAvg": 52.0,
-   "l30": 201.0,
-   "wkLeft": 11.0
-  },
-  {
-   "asin": "B08HSH7VHV",
-   "sku": "RE8-LDRY-PODS",
-   "name": "RESHOEVN8R Laundry Sheets - Eco-Friendly Shoe Wash Detergent",
-   "status": "Active",
-   "total": 301.0,
-   "avail": 292.0,
-   "inbound": 0.0,
-   "wkAvg": 28.0,
-   "l30": 108.0,
-   "wkLeft": 11.0
-  },
-  {
-   "asin": "B08TFDN7F3",
-   "sku": "RE8-REPEL-FBA",
-   "name": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
-   "status": "Active",
-   "total": 6144.0,
-   "avail": 5917.0,
-   "inbound": 0.0,
-   "wkAvg": 511.0,
-   "l30": 1987.0,
-   "wkLeft": 12.0
   },
   {
    "asin": "B08RS7P59K",
    "sku": "RE8-SIG-KIT-FBA",
    "name": "RESHOEVN8R Signature Kit - Flagship Shoe Cleaner Set, All Materials",
    "status": "Active",
-   "total": 1731.0,
-   "avail": 1419.0,
+   "total": 1437.0,
+   "avail": 1318.0,
    "inbound": 0.0,
-   "wkAvg": 146.0,
-   "l30": 566.0,
-   "wkLeft": 12.0
+   "wkAvg": 187.0,
+   "l30": 728.0,
+   "wkLeft": 8.0
   },
   {
-   "asin": "B0CKDN5WVQ",
-   "sku": "RE8-DEO-6oz",
-   "name": "RESHOEVN8R Sneaker Odor Eliminator Spray - Shoe Deodorizer, 6oz",
+   "asin": "B0FCKD54WY",
+   "sku": "RE8-16OZ-BOT",
+   "name": "RESHOEVN8R All-Natural Sneaker Cleaning Solution, 16oz Bottle",
    "status": "Active",
-   "total": 262.0,
-   "avail": 106.0,
-   "inbound": 82.0,
-   "wkAvg": 21.0,
-   "l30": 79.0,
-   "wkLeft": 12.0
+   "total": 654.0,
+   "avail": 391.0,
+   "inbound": 168.0,
+   "wkAvg": 109.0,
+   "l30": 421.0,
+   "wkLeft": 6.0
+  },
+  {
+   "asin": "B08DNG8XQZ",
+   "sku": "RE8-8OZ-BOT-FBA",
+   "name": "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care",
+   "status": "Active",
+   "total": 1057.0,
+   "avail": 376.0,
+   "inbound": 602.0,
+   "wkAvg": 142.0,
+   "l30": 550.0,
+   "wkLeft": 7.0
+  },
+  {
+   "asin": "B0BFG5NH7B",
+   "sku": "RE8-MINK-OIL-FBA",
+   "name": "RESHOEVN8R Leather Conditioner Mink Oil Spray, 6oz - Boots & Shoes",
+   "status": "Active",
+   "total": 499.0,
+   "avail": 419.0,
+   "inbound": 24.0,
+   "wkAvg": 56.0,
+   "l30": 218.0,
+   "wkLeft": 9.0
   },
   {
    "asin": "B0H96QDVF8",
    "sku": "RE8-30PK-WIPES",
    "name": "RESHOEVN8R Multi-Purpose Shoe Cleaning Wipes for Stains & Messes, 30 Wipes",
    "status": "Active",
-   "total": 197.0,
-   "avail": 189.0,
+   "total": 159.0,
+   "avail": 142.0,
    "inbound": 0.0,
-   "wkAvg": 14.0,
-   "l30": 53.0,
-   "wkLeft": 14.0
+   "wkAvg": 23.0,
+   "l30": 87.0,
+   "wkLeft": 7.0
   },
   {
-   "asin": "B08HWWWDB6",
-   "sku": "RE8-MAT-FBA-stickerless",
-   "name": "RESHOEVN8R Super Absorbent Cleaning Mat, 19\"x17\" - Water-Resistant",
+   "asin": "B08H5XPWQD",
+   "sku": "RE8-DRY-KIT-FBA",
+   "name": "RESHOEVN8R Dry Suede Kit - Nubuck & Suede Cleaner Set",
    "status": "Active",
-   "total": 54.0,
-   "avail": 41.0,
+   "total": 492.0,
+   "avail": 137.0,
+   "inbound": 240.0,
+   "wkAvg": 54.0,
+   "l30": 210.0,
+   "wkLeft": 9.0
+  },
+  {
+   "asin": "B08HSH7VHV",
+   "sku": "RE8-LDRY-PODS",
+   "name": "RESHOEVN8R Laundry Sheets - Eco-Friendly Shoe Wash Detergent",
+   "status": "Active",
+   "total": 307.0,
+   "avail": 295.0,
    "inbound": 0.0,
-   "wkAvg": 4.0,
-   "l30": 15.0,
-   "wkLeft": 14.0
+   "wkAvg": 29.0,
+   "l30": 112.0,
+   "wkLeft": 11.0
+  },
+  {
+   "asin": "B0CKDN5WVQ",
+   "sku": "RE8-DEO-6oz",
+   "name": "RESHOEVN8R Sneaker Odor Eliminator Spray - Shoe Deodorizer, 6oz",
+   "status": "Active",
+   "total": 234.0,
+   "avail": 129.0,
+   "inbound": 73.0,
+   "wkAvg": 22.0,
+   "l30": 85.0,
+   "wkLeft": 11.0
   },
   {
    "asin": "B08CJX3SDX",
    "sku": "RE8-TREE-FBA",
    "name": "RESHOEVN8R Adjustable Shoe Trees for Men - Sneaker Shaper, 7-12",
    "status": "Active",
-   "total": 151.0,
-   "avail": 35.0,
-   "inbound": 114.0,
+   "total": 117.0,
+   "avail": 30.0,
+   "inbound": 84.0,
    "wkAvg": 10.0,
    "l30": 36.0,
-   "wkLeft": 15.0
+   "wkLeft": 12.0
+  },
+  {
+   "asin": "B08HWWWDB6",
+   "sku": "RE8-MAT-FBA-stickerless",
+   "name": "RESHOEVN8R Super Absorbent Cleaning Mat, 19\"x17\" - Water-Resistant",
+   "status": "Active",
+   "total": 51.0,
+   "avail": 48.0,
+   "inbound": 0.0,
+   "wkAvg": 4.0,
+   "l30": 15.0,
+   "wkLeft": 13.0
+  },
+  {
+   "asin": "B08TFDN7F3",
+   "sku": "RE8-REPEL-FBA",
+   "name": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
+   "status": "Active",
+   "total": 7441.0,
+   "avail": 5294.0,
+   "inbound": 1323.0,
+   "wkAvg": 542.0,
+   "l30": 2110.0,
+   "wkLeft": 14.0
   },
   {
    "asin": "B0CTGGJ98X",
    "sku": "RE8-8BRUSH-CA",
    "name": "RESHOEVN8R Refresh Kit - Routine Shoe Cleaner Set, All Materials",
    "status": "Active",
-   "total": 2865.0,
-   "avail": 2542.0,
-   "inbound": 25.0,
-   "wkAvg": 143.0,
-   "l30": 556.0,
+   "total": 2690.0,
+   "avail": 2532.0,
+   "inbound": 37.0,
+   "wkAvg": 137.0,
+   "l30": 534.0,
    "wkLeft": 20.0
   },
   {
@@ -262,23 +262,23 @@
    "sku": "RE8-STARTER-FBA.1",
    "name": "RESHOEVN8R Starter Kit - Compact Shoe Cleaner Set, All Materials",
    "status": "Active",
-   "total": 287.0,
-   "avail": 220.0,
-   "inbound": 44.0,
-   "wkAvg": 13.0,
-   "l30": 47.0,
-   "wkLeft": 22.0
+   "total": 284.0,
+   "avail": 263.0,
+   "inbound": 0.0,
+   "wkAvg": 11.0,
+   "l30": 42.0,
+   "wkLeft": 26.0
   },
   {
    "asin": "B08B5HQXJ5",
    "sku": "RE8-RT-FRESH-FBA",
    "name": "RESHOEVN8R Original Kit - Versatile Shoe Cleaner Set, All Materials",
    "status": "Active",
-   "total": 302.0,
-   "avail": 299.0,
+   "total": 296.0,
+   "avail": 291.0,
    "inbound": 0.0,
    "wkAvg": 11.0,
-   "l30": 40.0,
+   "l30": 42.0,
    "wkLeft": 27.0
   },
   {
@@ -286,33 +286,59 @@
    "sku": "RE8-CULTURE-KIT",
    "name": "RESHOEVN8R Culture Collab Kit - Limited-Edition Shoe Cleaner Set",
    "status": "Active",
-   "total": 639.0,
-   "avail": 636.0,
+   "total": 653.0,
+   "avail": 614.0,
    "inbound": 0.0,
-   "wkAvg": 18.0,
-   "l30": 66.0,
-   "wkLeft": 36.0
+   "wkAvg": 16.0,
+   "l30": 60.0,
+   "wkLeft": 41.0
   },
   {
    "asin": "B0DJ4BSQ3D",
    "sku": "RE8-FOAM-8OZ",
    "name": "RESHOEVN8R All-Purpose OxiClean Foam Cleaner, 8oz - Shoes & Hats",
    "status": "Active",
-   "total": 3838.0,
-   "avail": 2724.0,
+   "total": 3804.0,
+   "avail": 3247.0,
    "inbound": 0.0,
-   "wkAvg": 21.0,
-   "l30": 80.0,
-   "wkLeft": 183.0
+   "wkAvg": 25.0,
+   "l30": 97.0,
+   "wkLeft": 152.0
   }
  ],
- "po": [],
+ "po": [
+  [
+   "RESHOEVN8R Essential Kit - Shoe Cleaner Set for Sneakers & Leather ASIN: B08CSXXX5M \u00b7 SKU: RE8-ESSNTL-FBA",
+   "\u2014",
+   "3,500"
+  ],
+  [
+   "RESHOEVN8R Signature Kit - Flagship Shoe Cleaner Set, All Materials ASIN: B08RS7P59K \u00b7 SKU: RE8-SIG-KIT-FBA",
+   "\u2014",
+   "700"
+  ],
+  [
+   "RESHOEVN8R All-Natural Sneaker Cleaning Solution, 16oz Bottle ASIN: B0FCKD54WY \u00b7 SKU: RE8-16OZ-BOT",
+   "\u2014",
+   "550"
+  ],
+  [
+   "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care ASIN: B08DNG8XQZ \u00b7 SKU: RE8-8OZ-BOT-FBA",
+   "\u2014",
+   "550"
+  ],
+  [
+   "RESHOEVN8R Leather Conditioner Mink Oil Spray, 6oz - Boots & Shoes ASIN: B0BFG5NH7B \u00b7 SKU: RE8-MINK-OIL-FBA",
+   "\u2014",
+   "48"
+  ]
+ ],
  "unmapped": [
+  "B0H96QDVF8",
   "B08HSH7VHV",
   "B0CKDN5WVQ",
-  "B0H96QDVF8",
-  "B08HWWWDB6",
   "B08CJX3SDX",
+  "B08HWWWDB6",
   "B0BWL4NB9H",
   "B08B5HQXJ5",
   "B0F5Z1L662",
