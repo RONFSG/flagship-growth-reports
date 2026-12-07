@@ -1,5 +1,5 @@
 {
- "asOf": "Nov 24, 2026",
+ "asOf": "Nov 30, 2026",
  "ytd": 7245.92,
  "units": 1393,
  "shipments": 16,
@@ -8,7 +8,7 @@
  "missing": 19,
  "receiveRate": 100.9,
  "recoveryRate": 99.9,
- "resolved": 31,
+ "resolved": 33,
  "mtd": 472.35,
  "mtdUnits": 95,
  "monthly": [],
@@ -23,15 +23,15 @@
   ],
   [
    "Shipment Reconciliation",
-   2136.75
+   2203.73
+  ],
+  [
+   "Damaged Inventory",
+   1024.93
   ],
   [
    "Damaged_Inbound",
    998.82
-  ],
-  [
-   "Damaged Inventory",
-   808.93
   ],
   [
    "Lost_Warehouse",
@@ -581,7 +581,7 @@
    "id": "21665640681",
    "date": "Aug 18, 2026",
    "type": "Damaged Inventory",
-   "note": "Amazon closed the case due to a lack of response from the seller.",
+   "note": "Amazon closed the case because no response was received from the seller regarding the requested Order ID and FNSKU.",
    "status": "Reconciled",
    "units": 1,
    "value": 0.0
@@ -590,52 +590,79 @@
    "id": "21876076561",
    "date": "Sep 3, 2026",
    "type": "Damaged Inventory",
-   "note": "Insufficient correspondence text provided to determine case outcome.",
+   "note": "Amazon confirmed that 4 units were damaged and reimbursed, while 1 unit was reclassified to defective disposition.",
    "status": "Reconciled",
-   "units": 1,
+   "units": 5,
    "value": 0.0
   },
   {
    "id": "21949026541",
    "date": "Sep 8, 2026",
    "type": "Damaged Inventory",
-   "note": "Insufficient correspondence text provided to determine case outcome.",
+   "note": "Amazon approved reimbursements totaling 32.68 USD across 5 verified damaged units.",
    "status": "Reconciled",
-   "units": 1,
+   "units": 6,
    "value": 0.0
   },
   {
    "id": "22137496171",
    "date": "Sep 18, 2026",
    "type": "Damaged Inventory",
-   "note": "Insufficient correspondence text provided to determine case outcome.",
+   "note": "Amazon processed reimbursements for 5 damaged units and regraded 1 unit to defective disposition.",
    "status": "Reconciled",
-   "units": 1,
+   "units": 6,
    "value": 0.0
   },
   {
    "id": "22265711281",
    "date": "Sep 24, 2026",
    "type": "Damaged Inventory",
-   "note": "Insufficient correspondence text provided to determine case outcome.",
+   "note": "Amazon completed the investigation for the requested transaction IDs and confirmed reimbursement for 2 damaged units under RMS IDs 22937946171 and 2292933096.",
    "status": "Reconciled",
-   "units": 1,
+   "units": 2,
    "value": 0.0
+  },
+  {
+   "id": "22288114241",
+   "date": "Sep 25, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon investigated the damaged inventory request and submitted a reimbursement of 216.00 USD for 96 units under Reimbursement ID 23445245761.",
+   "status": "Reimbursed",
+   "units": 96,
+   "value": 216.0
   },
   {
    "id": "22369736551",
    "date": "Oct 1, 2026",
    "type": "Damaged Inventory",
-   "note": "Insufficient correspondence text provided to determine case outcome.",
+   "note": "Amazon investigated 5 damaged inventory adjustments for FNSKU B0GYV1MSTY, regrading 4 units to DEFECTIVE disposition and adding them back to inventory.",
    "status": "Reconciled",
-   "units": 1,
+   "units": 5,
    "value": 0.0
+  },
+  {
+   "id": "22570382811",
+   "date": "Oct 13, 2026",
+   "type": "Shipment Reconciliation",
+   "note": "Amazon completed the review of shipment FBA19J51Z586 and initiated reimbursement ID 23569525321 for some of the items.",
+   "status": "Reimbursed",
+   "units": 1,
+   "value": 66.98
   },
   {
    "id": "22589150001",
    "date": "Oct 14, 2026",
    "type": "Damaged Inventory",
-   "note": "Insufficient correspondence text provided to determine case outcome.",
+   "note": "Amazon investigated 6 unreconciled inventory adjustments and returned 3 regraded units to inventory with updated dispositions.",
+   "status": "Reconciled",
+   "units": 6,
+   "value": 0.0
+  },
+  {
+   "id": "22812236971",
+   "date": "Oct 26, 2026",
+   "type": "Shipment Reconciliation",
+   "note": "Amazon successfully rescheduled the pickup date for inbound shipment FBA19TZ9LB9B to November 4, 2026.",
    "status": "Reconciled",
    "units": 1,
    "value": 0.0
@@ -644,9 +671,9 @@
    "id": "22850716931",
    "date": "Oct 28, 2026",
    "type": "Damaged Inventory",
-   "note": "Insufficient correspondence text provided to determine case outcome.",
+   "note": "Amazon completed the investigation for 6 inventory adjustments, confirming 2 units regraded and added back to inventory, 1 unit previously reimbursed under Reimbursement ID 23019565761, and 3 transaction IDs ineligible for reimbursement.",
    "status": "Reconciled",
-   "units": 1,
+   "units": 7,
    "value": 0.0
   },
   {
@@ -717,6 +744,78 @@
    "date": "Nov 16, 2026",
    "type": "Damaged Inventory",
    "note": "Amazon completed the review of ten transaction IDs regarding warehouse damage classifications and regraded inventory dispositions after inspection.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23507399851",
+   "date": "Nov 19, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon identified 1 misplaced unit of FNSKU B0B7NX8KDR, which was subsequently found undamaged and returned to sellable inventory under Transaction ID 20084510542628. No reimbursement is required as the inventory was fully recovered.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23581965921",
+   "date": "Nov 24, 2026",
+   "type": "Shipment Reconciliation",
+   "note": "Amazon stated the shipment is still in Receiving status and cannot be reconciled or investigated until receiving completes or the shipment closes. If differences remain after closure, the shipment will be eligible for investigation on January 24, 2027.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23628387211",
+   "date": "Nov 26, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon confirmed the inventory was damaged in-transit and approved a reimbursement of 3.94 USD for 1 unit under Reimbursement ID 23957622471.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23628394311",
+   "date": "Nov 26, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon completed the investigation and restored 1 unit of FNSKU B0B7NWRNXF to sellable status under reference ID 20085948491987.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23628315311",
+   "date": "Nov 26, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon approved a reimbursement of 10.15 USD for 1 damaged unit of FNSKU X004XPYE7T under Reimbursement ID 23958688891.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23628287601",
+   "date": "Nov 26, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon approved a reimbursement of 4.50 USD for 1 damaged unit of FNSKU B0B7NWRNXF under Reimbursement ID 23958417571.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23628475531",
+   "date": "Nov 26, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon confirmed that the warehouse-damaged unit could not be located, processed it as a lost unit, and approved a reimbursement of 3.94 USD under Reimbursement ID 23957593321.",
+   "status": "Reconciled",
+   "units": 1,
+   "value": 0.0
+  },
+  {
+   "id": "23628447851",
+   "date": "Nov 26, 2026",
+   "type": "Damaged Inventory",
+   "note": "Amazon completed its investigation and regraded transaction ID 20084817287573, returning 1 unit of FNSKU B0B7NWRNXF to sellable inventory.",
    "status": "Reconciled",
    "units": 1,
    "value": 0.0

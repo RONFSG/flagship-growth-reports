@@ -3,21 +3,21 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 4698.0,
-   "avail": 1667.0,
-   "inbound": 11.0,
-   "wkAvg": 422.0,
-   "l30": 1628.0,
+   "total": 3435.0,
+   "avail": 1230.0,
+   "inbound": 13.0,
+   "wkAvg": 584.0,
+   "l30": 2264.0,
    "n": 8,
    "asins": [
-    "B0F9HRTK2M",
     "B0FTBSQP28",
-    "B0DQX8JHSF",
     "B0B7NX8KDR",
-    "B0B7P1FXTZ",
     "B0GYV1MSTY",
     "B0B7NWRNXF",
-    "B0F9HRTK2M"
+    "B0DQX8JHSF",
+    "B0F9HRTK2M",
+    "B0F9HRTK2M",
+    "B0B7P1FXTZ"
    ]
   },
   "pr": {
@@ -32,64 +32,28 @@
  },
  "skus": [
   {
-   "asin": "B0F9HRTK2M",
-   "sku": "RB-VP-JBP4Flavor-12oz-12pk-FBA",
-   "name": "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans",
-   "status": "Active",
-   "total": 800.0,
-   "avail": 708.0,
-   "inbound": 2.0,
-   "wkAvg": 115.0,
-   "l30": 445.0,
-   "wkLeft": 6.0
-  },
-  {
    "asin": "B0FTBSQP28",
    "sku": "RB-JCP-12oz-6pk-FBA",
    "name": "Rationale Non-Alcoholic Cherry Blossom Japanese Style - 6 Pack 12oz Cans",
    "status": "Active",
-   "total": 391.0,
-   "avail": 56.0,
+   "total": 310.0,
+   "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 48.0,
-   "l30": 184.0,
-   "wkLeft": 2.0
-  },
-  {
-   "asin": "B0DQX8JHSF",
-   "sku": "RB-KLC-12oz-6pk-FBA",
-   "name": "RationAle Non-Alcoholic Kolsch Style Craft Beer - 6 Pack 12oz Cans",
-   "status": "Active",
-   "total": 235.0,
-   "avail": 40.0,
-   "inbound": 6.0,
-   "wkAvg": 36.0,
-   "l30": 140.0,
-   "wkLeft": 6.0
+   "wkAvg": 62.0,
+   "l30": 240.0,
+   "wkLeft": 0.0
   },
   {
    "asin": "B0B7NX8KDR",
    "sku": "RB-WCIPA-12oz-6pk-FBA",
    "name": "RationAle Non-Alcoholic West Coast IPA Craft Beer - 6 Pack 12oz Cans",
    "status": "Active",
-   "total": 520.0,
+   "total": 218.0,
    "avail": 0.0,
    "inbound": 0.0,
-   "wkAvg": 54.0,
-   "l30": 209.0,
-   "wkLeft": 3.0
-  },
-  {
-   "asin": "B0B7P1FXTZ",
-   "sku": "RB-MC-12oz-6pk-FBA",
-   "name": "RationAle Non-Alcoholic Mexican Cerveza Craft Beer - 6 Pack 12oz Cans",
-   "status": "Active",
-   "total": 1660.0,
-   "avail": 606.0,
-   "inbound": 0.0,
-   "wkAvg": 85.0,
-   "l30": 327.0,
-   "wkLeft": 18.0
+   "wkAvg": 55.0,
+   "l30": 213.0,
+   "wkLeft": 0.0
   },
   {
    "asin": "B0GYV1MSTY",
@@ -99,21 +63,45 @@
    "total": 3.0,
    "avail": 0.0,
    "inbound": 3.0,
-   "wkAvg": 3.0,
-   "l30": 10.0,
-   "wkLeft": 1.0
+   "wkAvg": 2.0,
+   "l30": 6.0,
+   "wkLeft": 2.0
   },
   {
    "asin": "B0B7NWRNXF",
    "sku": "RB-HIPA-12oz-6pk-FBA",
    "name": "RationAle Non-Alcoholic Hazy IPA Craft Beer - 6 Pack 12oz Cans",
    "status": "Active",
-   "total": 1081.0,
-   "avail": 250.0,
+   "total": 783.0,
+   "avail": 68.0,
    "inbound": 0.0,
-   "wkAvg": 80.0,
-   "l30": 310.0,
-   "wkLeft": 10.0
+   "wkAvg": 132.0,
+   "l30": 513.0,
+   "wkLeft": 3.0
+  },
+  {
+   "asin": "B0DQX8JHSF",
+   "sku": "RB-KLC-12oz-6pk-FBA",
+   "name": "RationAle Non-Alcoholic Kolsch Style Craft Beer - 6 Pack 12oz Cans",
+   "status": "Active",
+   "total": 179.0,
+   "avail": 65.0,
+   "inbound": 2.0,
+   "wkAvg": 48.0,
+   "l30": 185.0,
+   "wkLeft": 3.0
+  },
+  {
+   "asin": "B0F9HRTK2M",
+   "sku": "RB-VP-JBP4Flavor-12oz-12pk-FBA",
+   "name": "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans",
+   "status": "Active",
+   "total": 547.0,
+   "avail": 389.0,
+   "inbound": 8.0,
+   "wkAvg": 162.0,
+   "l30": 630.0,
+   "wkLeft": 3.0
   },
   {
    "asin": "B0F9HRTK2M",
@@ -121,49 +109,25 @@
    "name": "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans",
    "status": "Active",
    "total": 8.0,
-   "avail": 7.0,
+   "avail": 8.0,
    "inbound": 0.0,
    "wkAvg": 1.0,
    "l30": 3.0,
-   "wkLeft": 7.0
+   "wkLeft": 8.0
+  },
+  {
+   "asin": "B0B7P1FXTZ",
+   "sku": "RB-MC-12oz-6pk-FBA",
+   "name": "RationAle Non-Alcoholic Mexican Cerveza Craft Beer - 6 Pack 12oz Cans",
+   "status": "Active",
+   "total": 1387.0,
+   "avail": 700.0,
+   "inbound": 0.0,
+   "wkAvg": 122.0,
+   "l30": 474.0,
+   "wkLeft": 10.0
   }
  ],
- "po": [
-  [
-   "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans ASIN: B0F9HRTK2M \u00b7 SKU: RB-VP-JBP4Flavor-12oz-12pk-FBA",
-   "\u2014",
-   "600"
-  ],
-  [
-   "Rationale Non-Alcoholic Cherry Blossom Japanese Style - 6 Pack 12oz Cans ASIN: B0FTBSQP28 \u00b7 SKU: RB-JCP-12oz-6pk-FBA",
-   "\u2014",
-   "400"
-  ],
-  [
-   "RationAle Non-Alcoholic Kolsch Style Craft Beer - 6 Pack 12oz Cans ASIN: B0DQX8JHSF \u00b7 SKU: RB-KLC-12oz-6pk-FBA",
-   "\u2014",
-   "400"
-  ],
-  [
-   "RationAle Non-Alcoholic West Coast IPA Craft Beer - 6 Pack 12oz Cans ASIN: B0B7NX8KDR \u00b7 SKU: RB-WCIPA-12oz-6pk-FBA",
-   "\u2014",
-   "300"
-  ],
-  [
-   "RationAle Non-Alcoholic Mexican Cerveza Craft Beer - 6 Pack 12oz Cans ASIN: B0B7P1FXTZ \u00b7 SKU: RB-MC-12oz-6pk-FBA",
-   "\u2014",
-   "300"
-  ],
-  [
-   "RationAle Non-Alcoholic Mexican Lager Craft Beer-12 Pack 19.2oz Tallboy Can ASIN: B0GYV1MSTY \u00b7 SKU: RB-MC-19oz-FBA",
-   "\u2014",
-   "200"
-  ],
-  [
-   "RationAle Non-Alcoholic Hazy IPA Craft Beer - 6 Pack 12oz Cans ASIN: B0B7NWRNXF \u00b7 SKU: RB-HIPA-12oz-6pk-FBA",
-   "\u2014",
-   "200"
-  ]
- ],
+ "po": [],
  "unmapped": []
 }
