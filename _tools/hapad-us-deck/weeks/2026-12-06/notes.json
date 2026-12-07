@@ -1,0 +1,116 @@
+{
+ "_week": "2026-11-30 to 2026-12-06 (Week 49). Written fresh from this week's deck_data.json and extra.json.",
+ "week_story": [
+  "Revenue fell 6.9% to $17,486; orders fell 15.8% to 935 as the holiday rush faded.",
+  "Cyber Monday (Nov 30) was the best day at $4,267; Saturday ($1,594) and Sunday ($1,930) were the slowest.",
+  "Metatarsal Pads (52% of sales) slipped 5.9% to $9,087; the Medium 6-pack fell 18% to $3,963 while the Large 6-pack grew 16% to $2,362.",
+  "Dancer Pad doubled to $808 (93 units); Metatarsal Bars rose 23%, Scaphoid Pads fell 26% and Heel Lifts 2.5\" fell 45%."
+ ],
+ "refunds_title": "Refunds steady in dollars",
+ "refunds": [
+  "Refund money was $933 vs $921 last week; the refund rate rose to 6.84% from 5.68% as orders dropped."
+ ],
+ "pacing_reco": "December is $13,219 through Dec 6 ($2,203 a day), pacing to about $68.3K vs $81,766 in November. The same 6 days last year were $7,457, so December is up 77% so far.",
+ "ads_context": [
+  "Ad spend came down 28% to $2,693 after BF/CM, and ad sales fell 21% to $4,623, so ACoS improved to 58.3% (from 64.1%) and TACoS to 15.4% (from 19.9%).",
+  "Sponsored Products ran at 55.0% ACoS on $1,442; Sponsored Brands video spent $750 for $1,141 (65.8%) and Sponsored Brands $456 for $768 (59.4%)."
+ ],
+ "ads_strategy": [
+  "Branded keywords returned $1,919 on $1,093 (57.0% ACoS) and brought 100 orders.",
+  "Category keywords cost $945 for $1,437 (65.8%); auto targeting ran at 54.2% on $603; competitor targets were the most efficient at 36.9%."
+ ],
+ "bid_moves": [
+  "Lower the SB video on the Medium 1-pair pad: $181 for $60 in sales (5 orders).",
+  "Trim SB “hapad metatarsal bars” broad ($259 for $206) and “hapad metatarsal pads” broad ($149 for $50).",
+  "Scale the Morton's Neuroma SB video: $67 brought $325 (20.5% ACoS, 24 orders).",
+  "24 targets spent $100 with no sales; pause or negate them."
+ ],
+ "coupons": [
+  "This week: 282 coupon orders, about 30% of the 935 orders.",
+  "Coupons kept running after Cyber Monday; check they still pay back at this lower volume."
+ ],
+ "promotions": [
+  "This week: 107 promotion orders and $784 in promotional discounts (vs $469 last week).",
+  "Discounting rose while revenue fell, so check which promotions are still worth running into mid-December."
+ ],
+ "events": [
+  "Cyber Monday landed on Nov 30 and was the best day of the week ($4,267).",
+  "Next: last-minute holiday shipping cut-offs in mid-December; plan coupons around them.",
+  "Watch Scaphoid Pads stock (about 4 weeks available) through the holidays."
+ ],
+ "reviews_title": "No review data in Sellerise",
+ "reviews_body": [
+  "Sellerise returned no review records, rating trend or negative reviews for the 110 Hapad US products over the last 90 days.",
+  "That means the review tracker isn't pulling for this account, not that there were no reviews."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for Hapad US in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show star rating and review count per line.",
+  "With the refund rate at 6.84%, read the newest 1–3 star reviews on the Metatarsal Pad 6-packs first."
+ ],
+ "recommendations": [
+  [
+   "Ads",
+   "Cut the Medium 1-pair SB video ($181 for $60) and lower the SB “hapad metatarsal pads” broad bid ($149 for $50).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Lower the Small 6-pack SB video bid: $376 for $460 at 81.8% ACoS.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Move more budget to the Morton's Neuroma SB video (20.5% ACoS) and the Long. Arch exact target ($25 for $129).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Pause or negate the 24 no-sale targets ($100 spent) and the Scaphoid auto ($156 for $130).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Search terms",
+   "Add exact keywords for “hapad metatarsal pads women” ($11 for $103) and “mortons neuroma pads” ($20 for $76).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Send Scaphoid Pads replenishment: about 4 weeks available, 302 inbound.",
+   "Account team",
+   "By Dec 14"
+  ],
+  [
+   "Listings",
+   "Check the Buy Box losses on Scaphoid Pad Medium and IPK Pad Women (18 Buy Box lost alerts in 30 days).",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Promotions",
+   "Review the 107 promotion orders and $784 in discounts; keep only the offers that still pay back.",
+   "Account team",
+   "By Dec 10"
+  ]
+ ],
+ "position": [
+  "December is up 77% on last year to date and pacing to about $68.3K.",
+  "This week eased to $17,486 after Cyber Monday, but profit improved: net payout rose 30% to $5,056 as ad spend fell 28%."
+ ],
+ "next_steps": [
+  "Trim high-ACoS SB video and broad targets.",
+  "Scale Morton's Neuroma and Long. Arch winners.",
+  "Restock Scaphoid Pads.",
+  "Fix Buy Box on Scaphoid Medium and IPK Women."
+ ],
+ "data_ask": [
+  "Holiday promotion and coupon plan for December.",
+  "Scaphoid Pads inbound ETA.",
+  "Review tracking turned on in Sellerise.",
+  "Search Query Performance for the Medium 6-pack (none for this week)."
+ ]
+}
