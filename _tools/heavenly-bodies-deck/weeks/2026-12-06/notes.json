@@ -1,0 +1,72 @@
+{
+ "_week": "2026-11-30 to 2026-12-06 (Week 49). Written from this week's numbers; rewrite every key each Monday.",
+ "week_story": [
+  "Revenue was $13,260, up 13% from $11,716, on 216 units (192) and 208 orders (180).",
+  "Saturday Dec 5 was the best day at $2,569; Mon Nov 30 (Cyber Monday) added $2,097 and Wednesday was the low at $1,273.",
+  "Tarot rose 2% to $9,620 (166 units, 73% of sales). The Tarot + Astrology 2-pack tripled to $2,158 (25 units vs 8); Astrology rose 10% to $953; the Tarot 3-pack fell 40% to $340."
+ ],
+ "refunds_title": "Refunds stayed low",
+ "refunds": [
+  "Refunds were $230 on 6 units (2.9% refund rate), vs $239 on 5 units last week. Net payout before COGS rose 16% to $8,682 (65.5% margin vs 63.9%)."
+ ],
+ "pacing_reco": "December is at $11,163 through Dec 6 ($1,860 a day, about $57.7K for the month vs November's $46,562); keep gift traffic on the Tarot deck and the 2-pack.",
+ "ads_context": [
+  "Ad spend rose 21% to $500 while ad sales rose 6% to $1,813, so ACoS went to 27.6% from 24.1%.",
+  "TACoS stayed low at 3.8% (3.5% last week). Ads drove 14% of sales; the rest was organic."
+ ],
+ "ads_strategy": [
+  "Brand defense product targets: $151 for $837 and 13 orders (18.1% ACoS). Branded keywords: $50 for $227, 3 orders (22.0%).",
+  "Category keywords: $202 for $529, 9 orders (38.1%). Auto: $92 for $220, 4 orders (41.7%)."
+ ],
+ "bid_moves": [
+  "Scale the Tarot defense product targets ($127 for $575, 22.1%) and the Display defense ads ($24 for $262, 9.3%).",
+  "Lower bids on Auto ($92 for $220, 41.7%) and the 2-pack category phrase campaign ($49 for $82, 59.5%).",
+  "The “astrology” phrase target cost $34 for one $45 sale (75.8%); the search “astrology” cost $16 on 24 clicks with no sale.",
+  "Pause the 7 no-sale campaigns ($36), led by the Tarot Cards phrase campaign ($17)."
+ ],
+ "coupons": [
+  "This week: no coupon redemptions.",
+  "Last week: no coupon redemptions."
+ ],
+ "promotions": [
+  "This week: 62 promotion orders, $190 in promotional discounts (vs 53 orders and $160 last week)."
+ ],
+ "events": [
+  "Cyber Monday (Nov 30) opened the week at $2,097.",
+  "December gifting: keep the Tarot and Astrology boxsets visible until the holiday shipping cut-off.",
+  "10 listing price changes were logged in 30 days (incl. both 3-packs on Nov 30 and Dec 1): confirm current prices."
+ ],
+ "reviews_title": "No new reviews in 90 days",
+ "reviews_body": [
+  "Sellerise shows no reviews dated in the last 90 days for the 3 rated products.",
+  "Current ratings: Tarot deck 5.0, Astrology 4.4, Tarot + Astrology 2-pack 5.0."
+ ],
+ "reviews_reco": [
+  "Send review requests on the Cyber Monday and December orders for the Tarot and Astrology decks.",
+  "Fix the critical dimensions alert on the Tarot deck (open since Nov 28)."
+ ],
+ "recommendations": [
+  ["Ads", "Raise budget on Tarot defense product targets (22.1%) and Display defense (9.3%).", "Ads team", "This week"],
+  ["Ads", "Lower bids on Auto (41.7%) and the 2-pack category phrase campaign (59.5%).", "Ads team", "This week"],
+  ["Ads", "Lower the “astrology” phrase bid (75.8%) and review “astrology” and “tarot decks” as negatives.", "Ads team", "This week"],
+  ["Ads", "Pause the 7 no-sale campaigns ($36).", "Ads team", "This week"],
+  ["Inventory", "Check 2-pack stock: 142 available and it sold 25 this week.", "Inventory team", "This week"],
+  ["Catalog", "Resolve the critical dimensions alert on the Tarot deck (73% of sales).", "Account team", "This week"],
+  ["Account health", "Run review requests on December orders.", "Account team", "Next week"]
+ ],
+ "position": [
+  "December is at $11,163 through Dec 6 and pacing to about $57.7K, ahead of November's $46,562.",
+  "The week grew 13% to $13,260 with TACoS at 3.8%."
+ ],
+ "next_steps": [
+  "Shift spend to defense ads.",
+  "Trim Auto and category phrase bids.",
+  "Cut no-sale campaigns.",
+  "Fix the Tarot dimensions alert."
+ ],
+ "data_ask": [
+  "December promotion and coupon plan.",
+  "Holiday shipping cut-off dates.",
+  "Search query data for the Tarot deck (none in Sellerise this week)."
+ ]
+}

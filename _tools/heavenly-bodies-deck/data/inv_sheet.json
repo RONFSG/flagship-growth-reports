@@ -3,41 +3,41 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 3336.0,
-   "avail": 2964.0,
+   "total": 3069.0,
+   "avail": 2869.0,
    "inbound": 0.0,
-   "wkAvg": 154.0,
-   "l30": 600.0,
+   "wkAvg": 151.0,
+   "l30": 587.0,
    "n": 1,
    "asins": [
     "B0HB125M7H"
    ]
   },
   "g2": {
-   "total": 710.0,
-   "avail": 699.0,
+   "total": 695.0,
+   "avail": 690.0,
    "inbound": 0.0,
    "wkAvg": 17.0,
-   "l30": 64.0,
+   "l30": 65.0,
    "n": 1,
    "asins": [
     "B0HB19P39M"
    ]
   },
   "g3": {
-   "total": 151.0,
-   "avail": 151.0,
+   "total": 149.0,
+   "avail": 142.0,
    "inbound": 0.0,
-   "wkAvg": 8.0,
-   "l30": 31.0,
+   "wkAvg": 9.0,
+   "l30": 32.0,
    "n": 1,
    "asins": [
     "B0HB6KJXPX"
    ]
   },
   "g4": {
-   "total": 61.0,
-   "avail": 59.0,
+   "total": 58.0,
+   "avail": 53.0,
    "inbound": 0.0,
    "wkAvg": 2.0,
    "l30": 8.0,
@@ -47,11 +47,11 @@
    ]
   },
   "g5": {
-   "total": 96.0,
-   "avail": 96.0,
+   "total": 95.0,
+   "avail": 91.0,
    "inbound": 0.0,
-   "wkAvg": 0.0,
-   "l30": 0.0,
+   "wkAvg": 1.0,
+   "l30": 1.0,
    "n": 1,
    "asins": [
     "B0HB73ZMDP"
@@ -73,60 +73,60 @@
    "sku": "Tarort + Astrology",
    "name": "Heavenly Bodies Tarot & Astrology: Deck and Hardback Guidebook (Deluxe Boxset) - 2\u2026",
    "status": "Active",
-   "total": 151.0,
-   "avail": 151.0,
+   "total": 149.0,
+   "avail": 142.0,
    "inbound": 0.0,
-   "wkAvg": 8.0,
-   "l30": 31.0,
-   "wkLeft": 19.0
+   "wkAvg": 9.0,
+   "l30": 32.0,
+   "wkLeft": 17.0
   },
   {
    "asin": "B0HB125M7H",
    "sku": "TAROT",
    "name": "Heavenly Bodies Tarot: Deck and Hardback Guidebook (Deluxe Boxset) [Hardcover] Lily\u2026",
    "status": "Active",
-   "total": 3336.0,
-   "avail": 2964.0,
+   "total": 3069.0,
+   "avail": 2869.0,
    "inbound": 0.0,
-   "wkAvg": 154.0,
-   "l30": 600.0,
-   "wkLeft": 22.0
+   "wkAvg": 151.0,
+   "l30": 587.0,
+   "wkLeft": 20.0
   },
   {
    "asin": "B0HB783R1K",
    "sku": "Tarot-3PK",
    "name": "Heavenly Bodies Tarot: Deck and Hardback Guidebook (Deluxe Boxset) - 3 pack\u2026",
    "status": "Active",
-   "total": 61.0,
-   "avail": 59.0,
+   "total": 58.0,
+   "avail": 53.0,
    "inbound": 0.0,
    "wkAvg": 2.0,
    "l30": 8.0,
-   "wkLeft": 31.0
+   "wkLeft": 29.0
   },
   {
    "asin": "B0HB19P39M",
    "sku": "ASTROLOGY",
    "name": "Heavenly Bodies Astrology: Deck and Hardback Guidebook (Deluxe Boxset) [Hardcover]\u2026",
    "status": "Active",
-   "total": 710.0,
-   "avail": 699.0,
+   "total": 695.0,
+   "avail": 690.0,
    "inbound": 0.0,
    "wkAvg": 17.0,
-   "l30": 64.0,
-   "wkLeft": 42.0
+   "l30": 65.0,
+   "wkLeft": 41.0
   },
   {
    "asin": "B0HB73ZMDP",
    "sku": "Astrology-3PK",
    "name": "Heavenly Bodies Astrology: Deck and Hardback Guidebook (Deluxe Boxset) - 3 pack\u2026",
    "status": "Active",
-   "total": 96.0,
-   "avail": 96.0,
+   "total": 95.0,
+   "avail": 91.0,
    "inbound": 0.0,
-   "wkAvg": 0.0,
-   "l30": 0.0,
-   "wkLeft": 96.0
+   "wkAvg": 1.0,
+   "l30": 1.0,
+   "wkLeft": 95.0
   }
  ],
  "po": [],
