@@ -1,0 +1,175 @@
+{
+  "_source": "Sellerise MCP (backfill: Flagship MCP week incomplete on 2026-12-07), account Addasound, marketplace US, targetCurrency USD. Totals/daily/per-ASIN productSales via get_account_metrics; products via get_products salesProfitSummaryByAsin. Total Sales = productSales. Pulled 2026-12-07.",
+  "week": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "prevWeek": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "current": {
+    "revenue": 451.97,
+    "productSales": 490.07,
+    "salesTaxes": 26.88,
+    "units": 7,
+    "ppcSpend": 248.96,
+    "ppcSales": 282.29,
+    "ppcClicks": 199,
+    "ppcImpressions": 78069,
+    "ppcOrders": 4
+  },
+  "prev": {
+    "revenue": 256.35,
+    "productSales": 264.62,
+    "salesTaxes": 13.91,
+    "units": 4,
+    "ppcSpend": 312.7,
+    "ppcSales": 407.42,
+    "ppcClicks": 330,
+    "ppcImpressions": 138966,
+    "ppcOrders": 4
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "revenue": 179.52,
+      "salesTaxes": 13.76,
+      "productSales": 165.76
+    },
+    {
+      "date": "2026-11-30",
+      "revenue": 119.69,
+      "salesTaxes": 8.22,
+      "productSales": 176.45
+    },
+    {
+      "date": "2026-12-01",
+      "revenue": 78.83,
+      "salesTaxes": 4.9,
+      "productSales": 73.93
+    },
+    {
+      "date": "2026-12-02",
+      "revenue": 73.93,
+      "salesTaxes": 0,
+      "productSales": 73.93
+    },
+    {
+      "date": "2026-12-03",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-05",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0BSV6XGGT",
+      "title": "ADDASOUND Epic 512 USB Headset with Dual Noise Cancelling Mics, Stereo",
+      "cur": {
+        "revenue": 179.52,
+        "salesTaxes": 13.76,
+        "units": 2,
+        "sessions": 27,
+        "productSales": 165.76
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 26,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HCRG1ZQJ",
+      "title": "ADDASOUND Epic 511 USB Headset with Dual Noise Cancelling Mics, Mono",
+      "cur": {
+        "revenue": 152.76,
+        "salesTaxes": 4.9,
+        "units": 2,
+        "sessions": 13,
+        "productSales": 147.86
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 9,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B07WNKL6PB",
+      "title": "ADDASOUND Crystal 2732 QD Call Center Headset, Dual-Ear, Noise Cancelling",
+      "cur": {
+        "revenue": 63.89,
+        "salesTaxes": 3.97,
+        "units": 1,
+        "sessions": 17,
+        "productSales": 59.92
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 35,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0BSV7V95M",
+      "title": "ADDASOUND Epic 302 USB Headset with Noise Cancelling Mic and DSP, Stereo",
+      "cur": {
+        "revenue": 55.8,
+        "salesTaxes": 4.25,
+        "units": 1,
+        "sessions": 32,
+        "productSales": 51.55
+      },
+      "prev": {
+        "revenue": 46.89,
+        "salesTaxes": 3.07,
+        "units": 1,
+        "sessions": 34,
+        "productSales": 51.55
+      }
+    },
+    {
+      "asin": "B0HCRH3V8J",
+      "title": "ADDASOUND Crystal SR2731 USB Headset with Noise Cancelling Mic, Mono",
+      "cur": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 11,
+        "productSales": 0
+      },
+      "prev": {
+        "revenue": 49.54,
+        "salesTaxes": 2.8,
+        "units": 1,
+        "sessions": 4,
+        "productSales": 55.64
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Addasound grew total sales 85.2% to $490 (prior $264) on 7 units, led by the Epic 512 USB Headset at $165 and the Epic 511 USB Headset at $147. Cyber Monday, Nov 30 was the peak day at $176. TACoS improved sharply to 50.8% from 118.17%.",
+    "**Metrics to Watch —** Sales came in the first four days of the week, with no orders Thu Dec 3 through Sat Dec 5 even though ads kept running. PPC revenue eased to $282 (-30.7%) and ad conversion was 2.01%. The Crystal SR2731 had 11 sessions and no sales. We are reviewing late-week traffic and listing pricing to keep orders flowing every day.",
+    "**Ad Spend Efficiency —** Ad spend was reduced to $248 from $312, an efficiency move that cut TACoS to 50.8%. ROAS was 1.13x (prior 1.30x) with 88.2% ACOS and a 0.25% ad CTR, so improving conversion and CTR is now the focus.",
+    "**Actions This Week —** We will concentrate budget on the Epic 512 and Epic 511 USB Headsets, the two SKUs driving sales. We will pause search terms with clicks and no orders to raise ad conversion above 2.01%. We will also test new ad creative to lift ad CTR above 0.25%."
+  ]
+}

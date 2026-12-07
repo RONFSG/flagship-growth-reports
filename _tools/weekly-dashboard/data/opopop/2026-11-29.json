@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP (backfill: Flagship MCP week incomplete on 2026-12-07), account Opopop, marketplace US, targetCurrency USD. Totals/daily/per-ASIN productSales via get_account_metrics; products via get_products salesProfitSummaryByAsin. Total Sales = productSales. Pulled 2026-12-07.",
+  "week": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "prevWeek": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "current": {
+    "revenue": 97247.97,
+    "productSales": 96213.3,
+    "salesTaxes": 978.81,
+    "units": 3249,
+    "ppcSpend": 11544.97,
+    "ppcSales": 45339.33,
+    "ppcClicks": 8811,
+    "ppcImpressions": 906913,
+    "ppcOrders": 1338
+  },
+  "prev": {
+    "revenue": 74294.07,
+    "productSales": 72908.49,
+    "salesTaxes": 1417.12,
+    "units": 3009,
+    "ppcSpend": 10736.09,
+    "ppcSales": 42662.28,
+    "ppcClicks": 8377,
+    "ppcImpressions": 831884,
+    "ppcOrders": 1428
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "revenue": 13803.2,
+      "salesTaxes": 212.28,
+      "productSales": 13580.45
+    },
+    {
+      "date": "2026-11-30",
+      "revenue": 14855.82,
+      "salesTaxes": 198.72,
+      "productSales": 14645.63
+    },
+    {
+      "date": "2026-12-01",
+      "revenue": 9510.62,
+      "salesTaxes": 107.21,
+      "productSales": 9394.43
+    },
+    {
+      "date": "2026-12-02",
+      "revenue": 11156.78,
+      "salesTaxes": 97.33,
+      "productSales": 11047.98
+    },
+    {
+      "date": "2026-12-03",
+      "revenue": 10829.54,
+      "salesTaxes": 98.8,
+      "productSales": 10728.89
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 16064.05,
+      "salesTaxes": 131.82,
+      "productSales": 15925.1
+    },
+    {
+      "date": "2026-12-05",
+      "revenue": 21027.96,
+      "salesTaxes": 132.65,
+      "productSales": 20890.82
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0HCR4DDSH",
+      "title": "Opopop Flavor-Wrapped Microwave Popcorn Kit, Popper Bowl + 4 Flavor Sachets",
+      "cur": {
+        "revenue": 55949.25,
+        "salesTaxes": 163.74,
+        "units": 1396,
+        "sessions": 8979,
+        "productSales": 55743.04
+      },
+      "prev": {
+        "revenue": 32520.21,
+        "salesTaxes": 264.37,
+        "units": 798,
+        "sessions": 5405,
+        "productSales": 32202.02
+      }
+    },
+    {
+      "asin": "B0B75YMMZJ",
+      "title": "Opopop Silicone Popcorn Popper - Collapsible Microwave Popcorn Maker",
+      "cur": {
+        "revenue": 11517.93,
+        "salesTaxes": 618.92,
+        "units": 499,
+        "sessions": 3784,
+        "productSales": 10891.03
+      },
+      "prev": {
+        "revenue": 13985.7,
+        "salesTaxes": 912.18,
+        "units": 679,
+        "sessions": 4745,
+        "productSales": 13072.02
+      }
+    },
+    {
+      "asin": "B0HCQCSXYD",
+      "title": "Opopop Super Butter Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "revenue": 9528.54,
+        "salesTaxes": 57.08,
+        "units": 280,
+        "sessions": 3313,
+        "productSales": 9468.82
+      },
+      "prev": {
+        "revenue": 6749.48,
+        "salesTaxes": 63.99,
+        "units": 214,
+        "sessions": 2041,
+        "productSales": 6674.66
+      }
+    },
+    {
+      "asin": "B0HCQ4ZY5Y",
+      "title": "Opopop Salty Caramel Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "revenue": 5541.18,
+        "salesTaxes": 42.4,
+        "units": 162,
+        "sessions": 1874,
+        "productSales": 5498.78
+      },
+      "prev": {
+        "revenue": 4881.89,
+        "salesTaxes": 44.56,
+        "units": 153,
+        "sessions": 2079,
+        "productSales": 4834.47
+      }
+    },
+    {
+      "asin": "B0H2NMFRF4",
+      "title": "Opopop Butter Pop Microwave Popcorn, 2.8oz, 2-Pack Cases, 6 Bags Each",
+      "cur": {
+        "revenue": 4805.23,
+        "salesTaxes": 41.47,
+        "units": 457,
+        "sessions": 1868,
+        "productSales": 4747.79
+      },
+      "prev": {
+        "revenue": 3343.68,
+        "salesTaxes": 22.94,
+        "units": 379,
+        "sessions": 1357,
+        "productSales": 3316.25
+      }
+    },
+    {
+      "asin": "B0HCQCT8NZ",
+      "title": "Opopop Butter Luxe Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "revenue": 3062.67,
+        "salesTaxes": 19.97,
+        "units": 90,
+        "sessions": 1669,
+        "productSales": 3042.7
+      },
+      "prev": {
+        "revenue": 2741.01,
+        "salesTaxes": 27.48,
+        "units": 87,
+        "sessions": 1340,
+        "productSales": 2713.53
+      }
+    },
+    {
+      "asin": "B0C6NGZX6D",
+      "title": "Opopop Microwave Popcorn Pop Cups - Super Butter 6-Pack, Non-GMO",
+      "cur": {
+        "revenue": 2871.56,
+        "salesTaxes": 8.73,
+        "units": 214,
+        "sessions": 1151,
+        "productSales": 2870.32
+      },
+      "prev": {
+        "revenue": 6420.09,
+        "salesTaxes": 54.17,
+        "units": 538,
+        "sessions": 2144,
+        "productSales": 6436.15
+      }
+    },
+    {
+      "asin": "B0HCQKPSC8",
+      "title": "Opopop Vanilla Kettle Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "revenue": 2578.24,
+        "salesTaxes": 21.4,
+        "units": 76,
+        "sessions": 845,
+        "productSales": 2556.84
+      },
+      "prev": {
+        "revenue": 1798.05,
+        "salesTaxes": 13.23,
+        "units": 57,
+        "sessions": 691,
+        "productSales": 1777.83
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Opopop delivered $96,213 in total sales for Week 49, up 32.0% from $72,908 the prior week, on 3,249 units. Organic revenue jumped 68.2% to $50,873, led by the Flavor-Wrapped Microwave Popcorn Kit at $55,743 (+73.1%) with units up 74.9% to 1,396 and sessions up 66.1%. Saturday, Dec 5 was the peak day at $20,890 as holiday gifting demand built through the week.",
+    "**Metrics to Watch —** The Silicone Popcorn Popper eased to $10,891 (-16.7%) as sessions dipped 20.3%, with shoppers shifting toward the Flavor-Wrapped Kit, which includes a popper bowl. Super Butter 6 Sachets grew sales to $9,468 (+41.9%) on sessions up 62.3%, but CVR slipped to 8.5% (-19.4%), so there is more volume to capture from that traffic. We are tightening Popper targeting and sharpening the Super Butter offer to convert the extra visits.",
+    "**Ad Spend Efficiency —** TACoS improved to 12.0% from 14.73% as total sales grew much faster than spend. Ad spend of $11,544 drove $45,339 in PPC revenue (+6.3%) for a 3.93x ROAS (prior 3.97x) and 25.5% ACOS, with a healthy 0.97% ad CTR and 15.19% ad conversion rate.",
+    "**Actions This Week —** We will shift incremental budget to the Flavor-Wrapped Microwave Popcorn Kit to ride its 15.5% CVR through peak gifting weeks. We will test new Sponsored Brands creative for the Super Butter 6 Sachets to lift CVR back toward 10%. We will also refine Silicone Popper keywords toward standalone 'microwave popcorn maker' searches to recover its session volume."
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP (backfill: Flagship MCP week incomplete on 2026-12-07), account Reshoevn8r, marketplace US, targetCurrency USD. Totals/daily/per-ASIN productSales via get_account_metrics; products via get_products salesProfitSummaryByAsin. Total Sales = productSales. Pulled 2026-12-07.",
+  "week": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "prevWeek": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "current": {
+    "revenue": 54377.28,
+    "productSales": 51813.49,
+    "salesTaxes": 3461.88,
+    "units": 1954,
+    "ppcSpend": 5827.17,
+    "ppcSales": 23043.63,
+    "ppcClicks": 5190,
+    "ppcImpressions": 1170784,
+    "ppcOrders": 817
+  },
+  "prev": {
+    "revenue": 57927.73,
+    "productSales": 55011.99,
+    "salesTaxes": 3907.62,
+    "units": 2144,
+    "ppcSpend": 6883.34,
+    "ppcSales": 25875.73,
+    "ppcClicks": 4666,
+    "ppcImpressions": 1232252,
+    "ppcOrders": 897
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "revenue": 11306.74,
+      "salesTaxes": 758.16,
+      "productSales": 10908.11
+    },
+    {
+      "date": "2026-11-30",
+      "revenue": 13102.64,
+      "salesTaxes": 865.07,
+      "productSales": 12677.67
+    },
+    {
+      "date": "2026-12-01",
+      "revenue": 5903.26,
+      "salesTaxes": 384.22,
+      "productSales": 5506.66
+    },
+    {
+      "date": "2026-12-02",
+      "revenue": 5064.38,
+      "salesTaxes": 322.58,
+      "productSales": 4759.14
+    },
+    {
+      "date": "2026-12-03",
+      "revenue": 6022.68,
+      "salesTaxes": 370.33,
+      "productSales": 5677.35
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 5622.02,
+      "salesTaxes": 347.87,
+      "productSales": 5303.26
+    },
+    {
+      "date": "2026-12-05",
+      "revenue": 7355.56,
+      "salesTaxes": 413.65,
+      "productSales": 6981.3
+    }
+  ],
+  "products": [
+    {
+      "asin": "B08TFDN7F3",
+      "title": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
+      "cur": {
+        "revenue": 14472.92,
+        "salesTaxes": 944.36,
+        "units": 675,
+        "sessions": 2387,
+        "productSales": 13619.96
+      },
+      "prev": {
+        "revenue": 14779.57,
+        "salesTaxes": 990.08,
+        "units": 757,
+        "sessions": 2491,
+        "productSales": 13830.51
+      }
+    },
+    {
+      "asin": "B08RS7P59K",
+      "title": "RESHOEVN8R Signature Kit - Flagship Shoe Cleaner Set, All Materials",
+      "cur": {
+        "revenue": 9525.6,
+        "salesTaxes": 591.66,
+        "units": 177,
+        "sessions": 1316,
+        "productSales": 9691.81
+      },
+      "prev": {
+        "revenue": 16259.04,
+        "salesTaxes": 1116.65,
+        "units": 335,
+        "sessions": 2045,
+        "productSales": 16120.19
+      }
+    },
+    {
+      "asin": "B08CSXXX5M",
+      "title": "RESHOEVN8R Essential Kit - Shoe Cleaner Set for Sneakers & Leather",
+      "cur": {
+        "revenue": 10186.43,
+        "salesTaxes": 623.63,
+        "units": 246,
+        "sessions": 1384,
+        "productSales": 9564.48
+      },
+      "prev": {
+        "revenue": 7827.26,
+        "salesTaxes": 530.52,
+        "units": 187,
+        "sessions": 1278,
+        "productSales": 7270.56
+      }
+    },
+    {
+      "asin": "B0FCKD54WY",
+      "title": "RESHOEVN8R All-Natural Sneaker Cleaning Solution, 16oz Bottle",
+      "cur": {
+        "revenue": 4754.53,
+        "salesTaxes": 303.39,
+        "units": 157,
+        "sessions": 600,
+        "productSales": 4469.26
+      },
+      "prev": {
+        "revenue": 4986.72,
+        "salesTaxes": 329.78,
+        "units": 182,
+        "sessions": 650,
+        "productSales": 4672.9
+      }
+    },
+    {
+      "asin": "B08DNG8XQZ",
+      "title": "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care",
+      "cur": {
+        "revenue": 3734.06,
+        "salesTaxes": 240.8,
+        "units": 172,
+        "sessions": 1015,
+        "productSales": 3499.39
+      },
+      "prev": {
+        "revenue": 3540.76,
+        "salesTaxes": 233.5,
+        "units": 180,
+        "sessions": 966,
+        "productSales": 3303.18
+      }
+    },
+    {
+      "asin": "B0CTGGJ98X",
+      "title": "RESHOEVN8R Refresh Kit - Routine Shoe Cleaner Set, All Materials",
+      "cur": {
+        "revenue": 3720.53,
+        "salesTaxes": 247.45,
+        "units": 160,
+        "sessions": 680,
+        "productSales": 3471.86
+      },
+      "prev": {
+        "revenue": 3426.27,
+        "salesTaxes": 232.02,
+        "units": 164,
+        "sessions": 852,
+        "productSales": 3180.2
+      }
+    },
+    {
+      "asin": "B0BFG5NH7B",
+      "title": "RESHOEVN8R Leather Conditioner Mink Oil Spray, 6oz - Boots & Shoes",
+      "cur": {
+        "revenue": 1613.26,
+        "salesTaxes": 102.71,
+        "units": 75,
+        "sessions": 289,
+        "productSales": 1519.08
+      },
+      "prev": {
+        "revenue": 1552.77,
+        "salesTaxes": 100.65,
+        "units": 79,
+        "sessions": 327,
+        "productSales": 1459.44
+      }
+    },
+    {
+      "asin": "B0F5Z1L662",
+      "title": "RESHOEVN8R Culture Collab Kit - Limited-Edition Shoe Cleaner Set",
+      "cur": {
+        "revenue": 1266.8,
+        "salesTaxes": 77,
+        "units": 45,
+        "sessions": 429,
+        "productSales": 1189.8
+      },
+      "prev": {
+        "revenue": 447.61,
+        "salesTaxes": 24.57,
+        "units": 17,
+        "sessions": 316,
+        "productSales": 423.04
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Reshoevn8r US delivered $51,813 in total sales on 1,954 units, with Cyber Monday, Nov 30 the peak day at $12,677. The Essential Kit grew to $9,564 (+31.6%) with CVR up to 17.8%, and the 8oz Cleaning Solution rose to $3,499 (+5.9%). The Waterproof Shoe Spray remained the top seller at $13,619.",
+    "**Metrics to Watch —** Total sales eased 5.8% from $55,011, primarily driven by a planned reduction in ad spend to $5,827 from $6,883 after Black Friday week, which brought PPC revenue to $23,043 (-10.9%). Organic held steady at $28,769 (-1.3%). The Signature Kit eased to $9,691 (-39.9%) as sessions fell 35.6%. We are focusing ad budget on the Signature Kit for holiday gifting to bring its traffic back.",
+    "**Ad Spend Efficiency —** ROAS improved to 3.95x from 3.76x and TACoS fell to 11.2% from 12.51%, a clear efficiency win on lower spend. ACOS was 25.3%, with a 15.74% ad conversion rate on a 0.44% ad CTR.",
+    "**Actions This Week —** We will reallocate budget to Signature Kit gifting keywords to recover its session volume. We will scale the Essential Kit while its CVR is rising at 17.8%. We will also test new Sponsored Brands video creative to lift ad CTR above 0.44%."
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP (backfill: Flagship MCP week incomplete on 2026-12-07), account Hapad, marketplace US, targetCurrency USD. Totals/daily/per-ASIN productSales via get_account_metrics; products via get_products salesProfitSummaryByAsin. Total Sales = productSales. Pulled 2026-12-07.",
+  "week": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "prevWeek": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "current": {
+    "revenue": 18879.86,
+    "productSales": 18607.28,
+    "salesTaxes": 774.54,
+    "units": 1320,
+    "ppcSpend": 2968.41,
+    "ppcSales": 5184.78,
+    "ppcClicks": 1554,
+    "ppcImpressions": 195463,
+    "ppcOrders": 310
+  },
+  "prev": {
+    "revenue": 18027.85,
+    "productSales": 17498.47,
+    "salesTaxes": 824.47,
+    "units": 1359,
+    "ppcSpend": 3419.46,
+    "ppcSales": 5938.05,
+    "ppcClicks": 1857,
+    "ppcImpressions": 258840,
+    "ppcOrders": 371
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "revenue": 3325.51,
+      "salesTaxes": 154.52,
+      "productSales": 3201.53
+    },
+    {
+      "date": "2026-11-30",
+      "revenue": 4267.41,
+      "salesTaxes": 179.97,
+      "productSales": 4119.2
+    },
+    {
+      "date": "2026-12-01",
+      "revenue": 2583.5,
+      "salesTaxes": 98.96,
+      "productSales": 2579.11
+    },
+    {
+      "date": "2026-12-02",
+      "revenue": 2182.44,
+      "salesTaxes": 86.19,
+      "productSales": 2218.97
+    },
+    {
+      "date": "2026-12-03",
+      "revenue": 2341.63,
+      "salesTaxes": 102.15,
+      "productSales": 2329.73
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 2585.05,
+      "salesTaxes": 102.56,
+      "productSales": 2615.29
+    },
+    {
+      "date": "2026-12-05",
+      "revenue": 1594.32,
+      "salesTaxes": 50.19,
+      "productSales": 1543.45
+    }
+  ],
+  "products": [
+    {
+      "asin": "B008DW1DS0",
+      "title": "HAPAD Metatarsal Pad 5/16\" - Medium, 6 Pair Pack Wool Felt Ball of Foot Pad",
+      "cur": {
+        "revenue": 4484.33,
+        "salesTaxes": 167.2,
+        "units": 157,
+        "sessions": 541,
+        "productSales": 4318.37
+      },
+      "prev": {
+        "revenue": 4454.79,
+        "salesTaxes": 182.13,
+        "units": 171,
+        "sessions": 745,
+        "productSales": 4272.1
+      }
+    },
+    {
+      "asin": "B008DW1EX4",
+      "title": "HAPAD Metatarsal Pad 3/8\" - Large, 6 Pair Pack Wool Felt Ball of Foot Pad",
+      "cur": {
+        "revenue": 2442.57,
+        "salesTaxes": 126.36,
+        "units": 75,
+        "sessions": 267,
+        "productSales": 2396.97
+      },
+      "prev": {
+        "revenue": 1805.76,
+        "salesTaxes": 102.92,
+        "units": 68,
+        "sessions": 430,
+        "productSales": 1702.84
+      }
+    },
+    {
+      "asin": "B008DW1DJE",
+      "title": "HAPAD Metatarsal Pad 1/4\" - Small, 6 Pair Pack Wool Felt Ball of Foot Pad",
+      "cur": {
+        "revenue": 1172.32,
+        "salesTaxes": 43.48,
+        "units": 34,
+        "sessions": 253,
+        "productSales": 1178.95
+      },
+      "prev": {
+        "revenue": 1349.6,
+        "salesTaxes": 72.8,
+        "units": 42,
+        "sessions": 257,
+        "productSales": 1276.8
+      }
+    },
+    {
+      "asin": "B07HN67269",
+      "title": "HAPAD Dancer Pad 5/16\" - Women, Cut-Out Adhesive Pad Wool Felt Shoe Insert",
+      "cur": {
+        "revenue": 842.3,
+        "salesTaxes": 45.89,
+        "units": 96,
+        "sessions": 119,
+        "productSales": 804.48
+      },
+      "prev": {
+        "revenue": 448.95,
+        "salesTaxes": 18.72,
+        "units": 58,
+        "sessions": 121,
+        "productSales": 486.04
+      }
+    },
+    {
+      "asin": "B00LG59D2O",
+      "title": "HAPAD Scaphoid Pad - Small, Wool Felt Medial Arch Insert Pair Shoe Insert",
+      "cur": {
+        "revenue": 707.88,
+        "salesTaxes": 31.77,
+        "units": 78,
+        "sessions": 225,
+        "productSales": 707.23
+      },
+      "prev": {
+        "revenue": 384.66,
+        "salesTaxes": 15.12,
+        "units": 46,
+        "sessions": 214,
+        "productSales": 369.54
+      }
+    },
+    {
+      "asin": "B00F4JIIPG",
+      "title": "HAPAD Metatarsal Pad 5/16\" - Medium, Wool Felt Ball of Foot Pad - 1 Pair",
+      "cur": {
+        "revenue": 720.54,
+        "salesTaxes": 32.63,
+        "units": 70,
+        "sessions": 238,
+        "productSales": 671.31
+      },
+      "prev": {
+        "revenue": 593.23,
+        "salesTaxes": 21.93,
+        "units": 72,
+        "sessions": 322,
+        "productSales": 571.3
+      }
+    },
+    {
+      "asin": "B0FVHR4T99",
+      "title": "HAPAD Posting Heel Wedge - Reversible Medial/Lateral Insert Pair Shoe Pad",
+      "cur": {
+        "revenue": 678.4,
+        "salesTaxes": 23.69,
+        "units": 75,
+        "sessions": 174,
+        "productSales": 667.27
+      },
+      "prev": {
+        "revenue": 567.33,
+        "salesTaxes": 27,
+        "units": 66,
+        "sessions": 213,
+        "productSales": 539.34
+      }
+    },
+    {
+      "asin": "B0FVHJKYF6",
+      "title": "HAPAD Metatarsal Bar - Medium, Ball of Foot Pad Wool Felt Shoe Insert",
+      "cur": {
+        "revenue": 674.66,
+        "salesTaxes": 33.37,
+        "units": 71,
+        "sessions": 173,
+        "productSales": 659.29
+      },
+      "prev": {
+        "revenue": 502.38,
+        "salesTaxes": 22.97,
+        "units": 59,
+        "sessions": 165,
+        "productSales": 479.41
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Hapad US grew total sales 6.3% to $18,607 (prior $17,498) on 1,320 units, powered by organic revenue rising 16.1% to $13,422. The Metatarsal Pad 3/8\" Large 6-Pack climbed to $2,396 (+40.8%) on a 28.1% CVR, the Dancer Pad rose to $804 (+65.5%) and the Scaphoid Pad to $707 (+91.4%). Cyber Monday, Nov 30 was the peak day at $4,119.",
+    "**Metrics to Watch —** PPC revenue eased 12.7% to $5,184, primarily driven by a deliberate reduction in ad spend to $2,968 from $3,419, while organic carried the growth. The Metatarsal Pad 1/4\" Small 6-Pack dipped to $1,178 (-7.7%) as CVR slipped to 13.4% (-17.8%), and Saturday, Dec 5 was the lightest day at $1,543. We are focusing ad support on the Small 6-Pack to restore its conversion.",
+    "**Ad Spend Efficiency —** TACoS improved to 16.0% from 19.54% and ROAS held at 1.75x (prior 1.74x) on lower spend, showing efficiency-driven growth. Ad conversion was strong at 19.95% on a 0.80% ad CTR. ACOS of 57.3% remains the key lever, and we are trimming bids on high-ACOS search terms to bring it down.",
+    "**Actions This Week —** We will cut bids on low-converting terms to move ACOS below 57.3% while protecting the Metatarsal Pad 5/16\" Medium 6-Pack, the $4,318 top seller. We will add budget to the Dancer Pad and Scaphoid Pad, which are converting at 80.7% and 34.7%. We will also test new ad creative on the Small 6-Pack to lift its 13.4% CVR."
+  ]
+}

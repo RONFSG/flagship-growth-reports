@@ -1,0 +1,175 @@
+{
+  "_source": "Sellerise MCP (backfill: Flagship MCP week incomplete on 2026-12-07), account TokenWorks, marketplace US, targetCurrency USD. Totals/daily/per-ASIN productSales via get_account_metrics; products via get_products salesProfitSummaryByAsin. Total Sales = productSales. Pulled 2026-12-07.",
+  "week": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "prevWeek": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "current": {
+    "revenue": 23042.28,
+    "productSales": 21390.5,
+    "salesTaxes": 1622.81,
+    "units": 26,
+    "ppcSpend": 327.48,
+    "ppcSales": 4726.25,
+    "ppcClicks": 78,
+    "ppcImpressions": 18890,
+    "ppcOrders": 4
+  },
+  "prev": {
+    "revenue": 42877.35,
+    "productSales": 40026,
+    "salesTaxes": 2829.37,
+    "units": 55,
+    "ppcSpend": 642.73,
+    "ppcSales": 7143,
+    "ppcClicks": 263,
+    "ppcImpressions": 92261,
+    "ppcOrders": 9
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-11-30",
+      "revenue": 9515.8,
+      "salesTaxes": 704.81,
+      "productSales": 8800
+    },
+    {
+      "date": "2026-12-01",
+      "revenue": 1064.65,
+      "salesTaxes": 69.65,
+      "productSales": 995
+    },
+    {
+      "date": "2026-12-02",
+      "revenue": 4339.98,
+      "salesTaxes": 248.99,
+      "productSales": 4080
+    },
+    {
+      "date": "2026-12-03",
+      "revenue": 5652.07,
+      "salesTaxes": 434.58,
+      "productSales": 5210.5
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 1733.08,
+      "salesTaxes": 123.08,
+      "productSales": 1610
+    },
+    {
+      "date": "2026-12-05",
+      "revenue": 736.7,
+      "salesTaxes": 41.7,
+      "productSales": 695
+    }
+  ],
+  "products": [
+    {
+      "asin": "B01N21V0IA",
+      "title": "IDVisor Smart V2 ID Scanner - Drivers License and Passport Age Verification & Customer Management + Charger Cradle, Han",
+      "cur": {
+        "revenue": 15249.32,
+        "salesTaxes": 1197.84,
+        "units": 16,
+        "sessions": 185,
+        "productSales": 14029.5
+      },
+      "prev": {
+        "revenue": 25750.29,
+        "salesTaxes": 1848.31,
+        "units": 30,
+        "sessions": 315,
+        "productSales": 23880
+      }
+    },
+    {
+      "asin": "B01N1373F6",
+      "title": "AgeVisor Mini Countertop ID Scanner – Fast & Reliable Age Verification, Compact Design, for Bars, Retail, Nightclubs, a",
+      "cur": {
+        "revenue": 3595.64,
+        "salesTaxes": 233.65,
+        "units": 5,
+        "sessions": 75,
+        "productSales": 3355
+      },
+      "prev": {
+        "revenue": 2957.23,
+        "salesTaxes": 177.23,
+        "units": 4,
+        "sessions": 72,
+        "productSales": 2780
+      }
+    },
+    {
+      "asin": "B0HP28RG49",
+      "title": "IDVisor Smart V3 Drivers License and Passport Age Verification ID Scanner",
+      "cur": {
+        "revenue": 2017.43,
+        "salesTaxes": 46.43,
+        "units": 2,
+        "sessions": 11,
+        "productSales": 1971
+      },
+      "prev": {
+        "revenue": 2774.29,
+        "salesTaxes": 146.29,
+        "units": 3,
+        "sessions": 17,
+        "productSales": 2628
+      }
+    },
+    {
+      "asin": "B078SFGLDL",
+      "title": "IDVisor Smart Plus ID Scanner - Drivers License and Passport Age Verification & Customer Management - Extra Large 5\" LC",
+      "cur": {
+        "revenue": 2110.34,
+        "salesTaxes": 140.34,
+        "units": 2,
+        "sessions": 48,
+        "productSales": 1970
+      },
+      "prev": {
+        "revenue": 10979.23,
+        "salesTaxes": 631.23,
+        "units": 12,
+        "sessions": 69,
+        "productSales": 10348
+      }
+    },
+    {
+      "asin": "B0B1PBQ1CT",
+      "title": "TokenWorks IDVisor Smart V2 ID Scanner Battery",
+      "cur": {
+        "revenue": 69.55,
+        "salesTaxes": 4.55,
+        "units": 1,
+        "sessions": 4,
+        "productSales": 65
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** TokenWorks ran its most efficient ad week, with ROAS up to 14.43x from 11.11x on a 6.9% ACOS and a 1.5% TACoS. The AgeVisor Mini Countertop ID Scanner grew to $3,355 (+20.7%). Cyber Monday, Nov 30 was the peak day at $8,800. Total sales were $21,390 on 26 units.",
+    "**Metrics to Watch —** Total sales eased 46.6% from $40,026, which included strong Black Friday week demand. Ad spend was reduced to $327 from $642 and PPC revenue eased to $4,726 (-33.8%), while organic was $16,664 (-49.3%). The IDVisor Smart V2 eased to $14,029 (-41.2%) and the Smart Plus to $1,970 (-81.0%). High-ticket scanner orders are naturally lumpy week to week, and we are rebuilding ad coverage on the Smart V2 to bring volume back.",
+    "**Ad Spend Efficiency —** ROAS improved to 14.43x and ACOS to 6.9%, so every ad dollar is working harder. Spend of $327 produced $4,726 in PPC revenue at a 5.13% ad conversion rate and a 0.41% ad CTR. That efficiency gives room to scale.",
+    "**Actions This Week —** We will restore spend toward the prior $642 level, focused on IDVisor Smart V2 keywords, while ACOS sits at 6.9%. We will scale the AgeVisor Mini on its 20.7% sales growth. We will also test new Sponsored Brands creative for the Smart V3 and Smart Plus to lift ad CTR above 0.41%."
+  ]
+}

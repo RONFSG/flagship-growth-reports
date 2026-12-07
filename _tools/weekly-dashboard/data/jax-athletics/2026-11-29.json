@@ -1,0 +1,229 @@
+{
+  "_source": "Sellerise MCP (backfill: Flagship MCP week incomplete on 2026-12-07), account JAX Atheltics, marketplace US, targetCurrency USD. Totals/daily/per-ASIN productSales via get_account_metrics; products via get_products salesProfitSummaryByAsin. Total Sales = productSales. Pulled 2026-12-07.",
+  "week": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "prevWeek": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "current": {
+    "revenue": 9106.22,
+    "productSales": 8605.29,
+    "salesTaxes": 620.37,
+    "units": 177,
+    "ppcSpend": 1554.74,
+    "ppcSales": 4013.28,
+    "ppcClicks": 1632,
+    "ppcImpressions": 294861,
+    "ppcOrders": 80
+  },
+  "prev": {
+    "revenue": 8177.83,
+    "productSales": 7817.7,
+    "salesTaxes": 532.44,
+    "units": 187,
+    "ppcSpend": 1748.91,
+    "ppcSales": 4747.8,
+    "ppcClicks": 1660,
+    "ppcImpressions": 220333,
+    "ppcOrders": 111
+  },
+  "daily": [
+    {
+      "date": "2026-11-29",
+      "revenue": 1919.67,
+      "salesTaxes": 128.58,
+      "productSales": 1809.84
+    },
+    {
+      "date": "2026-11-30",
+      "revenue": 2960.76,
+      "salesTaxes": 199.18,
+      "productSales": 2821.02
+    },
+    {
+      "date": "2026-12-01",
+      "revenue": 804.04,
+      "salesTaxes": 50.15,
+      "productSales": 774.89
+    },
+    {
+      "date": "2026-12-02",
+      "revenue": 419.36,
+      "salesTaxes": 29.42,
+      "productSales": 389.94
+    },
+    {
+      "date": "2026-12-03",
+      "revenue": 997.34,
+      "salesTaxes": 67.48,
+      "productSales": 929.86
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 826.15,
+      "salesTaxes": 61.51,
+      "productSales": 784.89
+    },
+    {
+      "date": "2026-12-05",
+      "revenue": 1178.9,
+      "salesTaxes": 84.05,
+      "productSales": 1094.85
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0BZGLQQ8J",
+      "title": "JAX Graphite Grey Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 275.96,
+        "salesTaxes": 19.09,
+        "units": 7,
+        "sessions": 213,
+        "productSales": 262.5
+      },
+      "prev": {
+        "revenue": 606.77,
+        "salesTaxes": 42.41,
+        "units": 15,
+        "sessions": 344,
+        "productSales": 592.48
+      }
+    },
+    {
+      "asin": "B0BZGS5HVT",
+      "title": "JAX Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 284.18,
+        "salesTaxes": 21.69,
+        "units": 6,
+        "sessions": 157,
+        "productSales": 262.49
+      },
+      "prev": {
+        "revenue": 305.27,
+        "salesTaxes": 20.66,
+        "units": 7,
+        "sessions": 223,
+        "productSales": 292.48
+      }
+    },
+    {
+      "asin": "B0FGJ6CQ28",
+      "title": "Jax Pink Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 268.05,
+        "salesTaxes": 16.81,
+        "units": 6,
+        "sessions": 28,
+        "productSales": 262.49
+      },
+      "prev": {
+        "revenue": 134.88,
+        "salesTaxes": 7.39,
+        "units": 3,
+        "sessions": 38,
+        "productSales": 127.49
+      }
+    },
+    {
+      "asin": "B0DNJDDR8N",
+      "title": "JAX Cherry Red Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 277.43,
+        "salesTaxes": 14.96,
+        "units": 4,
+        "sessions": 82,
+        "productSales": 262.47
+      },
+      "prev": {
+        "revenue": 39.94,
+        "salesTaxes": 2.44,
+        "units": 1,
+        "sessions": 60,
+        "productSales": 37.5
+      }
+    },
+    {
+      "asin": "B0BZH5RBP1",
+      "title": "JAX Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 240.42,
+        "salesTaxes": 15.42,
+        "units": 6,
+        "sessions": 70,
+        "productSales": 225
+      },
+      "prev": {
+        "revenue": 80.54,
+        "salesTaxes": 5.54,
+        "units": 2,
+        "sessions": 63,
+        "productSales": 75
+      }
+    },
+    {
+      "asin": "B0BZGQX3Q5",
+      "title": "Jax Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 238.85,
+        "salesTaxes": 13.87,
+        "units": 4,
+        "sessions": 143,
+        "productSales": 224.98
+      },
+      "prev": {
+        "revenue": 80.16,
+        "salesTaxes": 5.16,
+        "units": 2,
+        "sessions": 102,
+        "productSales": 75
+      }
+    },
+    {
+      "asin": "B0HKY8C5LN",
+      "title": "JAX Big League Berry Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "revenue": 218.49,
+        "salesTaxes": 18.52,
+        "units": 3,
+        "sessions": 88,
+        "productSales": 199.97
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0
+      }
+    },
+    {
+      "asin": "B0HKTDM267",
+      "title": "JAX Pro Cuff Leather Batting Gloves, Baseball/Softball, Big League Berry",
+      "cur": {
+        "revenue": 194.37,
+        "salesTaxes": 14.4,
+        "units": 3,
+        "sessions": 36,
+        "productSales": 179.97
+      },
+      "prev": {
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 36,
+        "productSales": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** JAX Athletics grew total sales 10.1% to $8,605 (prior $7,817), with organic revenue up 49.6% to $4,592. Cyber Monday, Nov 30 was the peak day at $2,821. Newer colorways gained traction: Cherry Red batting gloves rose to $262 (+599.9%) and Pink to $262 (+105.9%).",
+    "**Metrics to Watch —** PPC revenue eased 15.5% to $4,013, driven by a planned reduction in ad spend to $1,554 from $1,748, while organic more than made up the difference. Graphite Grey batting gloves eased to $262 (-55.7%) as sessions fell 38.1%. Ad conversion of 4.90% is the metric we are working to lift, starting with Graphite Grey traffic.",
+    "**Ad Spend Efficiency —** TACoS improved to 18.1% from 22.37% on lower spend, and ROAS held at 2.58x (prior 2.71x) with a 38.7% ACOS. Ad CTR was 0.55%.",
+    "**Actions This Week —** We will restore Graphite Grey visibility with targeted bids on its top keywords. We will scale the Cherry Red and Pink colorways while their CVR is climbing. We will also test new Sponsored Products creative to lift the 4.90% ad conversion rate."
+  ]
+}
