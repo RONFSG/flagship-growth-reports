@@ -1,0 +1,404 @@
+{
+ "_source": "Sellerise MCP, account Sidekick, marketplace US, pulled 2026-12-07 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 6960.15,
+   "units": 204,
+   "orders": 193,
+   "impressions": 196105,
+   "clicks": 894,
+   "refundUnits": 6,
+   "refundRate": 3.11,
+   "spend": 793.95,
+   "adSales": 3408.21,
+   "acos": 23.3,
+   "tacos": 11.41
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 6011.71,
+   "units": 185,
+   "orders": 170,
+   "impressions": 199895,
+   "clicks": 857,
+   "refundUnits": 8,
+   "refundRate": 4.71,
+   "spend": 748.49,
+   "adSales": 2607.58,
+   "acos": 28.7,
+   "tacos": 12.45
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 9687.46,
+   "units": 333,
+   "orders": 304,
+   "impressions": 270553,
+   "clicks": 1108,
+   "refundUnits": 3,
+   "refundRate": 0.99,
+   "spend": 1308.87,
+   "adSales": 3461.06,
+   "acos": 37.82,
+   "tacos": 13.51
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 5988.33,
+   "units": 192,
+   "orders": 189,
+   "impressions": 173646,
+   "clicks": 793,
+   "refundUnits": 2,
+   "refundRate": 1.06,
+   "spend": 841.87,
+   "adSales": 1619.98,
+   "acos": 51.97,
+   "tacos": 14.06,
+   "net": 2922.78,
+   "refunds": 51.69,
+   "adOrders": 53,
+   "cpc": 1.06,
+   "cvr": 6.68
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-06",
+  "days": 6,
+  "revenue": 4096.54,
+  "units": 131,
+  "orders": 128,
+  "spend": 629.17,
+  "adSales": 1172.09,
+  "acos": 53.68,
+  "tacos": 15.36,
+  "refundRate": 1.56
+ },
+ "mtdLY": {
+  "revenue": 1356,
+  "units": 52,
+  "orders": 49,
+  "spend": 0
+ },
+ "daily": [
+  [
+   "2026-11-23",
+   813.31,
+   102.57,
+   211.98,
+   26,
+   8
+  ],
+  [
+   "2026-11-24",
+   1142.18,
+   95.25,
+   457.34,
+   37,
+   16
+  ],
+  [
+   "2026-11-25",
+   1011.08,
+   111.52,
+   305.72,
+   29,
+   12
+  ],
+  [
+   "2026-11-26",
+   1020.33,
+   114.6,
+   322.38,
+   38,
+   11
+  ],
+  [
+   "2026-11-27",
+   2049.62,
+   272.74,
+   751.54,
+   58,
+   19
+  ],
+  [
+   "2026-11-28",
+   1792.9,
+   381.31,
+   623.78,
+   56,
+   21
+  ],
+  [
+   "2026-11-29",
+   1724.51,
+   230.64,
+   326.83,
+   60,
+   12
+  ],
+  [
+   "2026-11-30",
+   1891.79,
+   212.7,
+   447.89,
+   61,
+   15
+  ],
+  [
+   "2026-12-01",
+   727.25,
+   117.36,
+   163.68,
+   24,
+   4
+  ],
+  [
+   "2026-12-02",
+   973.39,
+   105.44,
+   360.29,
+   30,
+   11
+  ],
+  [
+   "2026-12-03",
+   424.23,
+   101.01,
+   175.78,
+   14,
+   6
+  ],
+  [
+   "2026-12-04",
+   460.54,
+   92.87,
+   110.34,
+   17,
+   5
+  ],
+  [
+   "2026-12-05",
+   797.79,
+   89.71,
+   82.85,
+   20,
+   3
+  ],
+  [
+   "2026-12-06",
+   713.34,
+   122.78,
+   279.15,
+   23,
+   9
+  ]
+ ],
+ "searchTerms": {
+  "total": 125,
+  "winners": 5,
+  "harvest": 0,
+  "negative": 0,
+  "noPurchase": 1,
+  "rows": [
+   [
+    "sidekick comic box divider",
+    "SP",
+    1132,
+    18,
+    3,
+    32.65,
+    131.4
+   ],
+   [
+    "sidekick",
+    "SP",
+    6044,
+    21,
+    1,
+    26.39,
+    54.95
+   ],
+   [
+    "sidekick comic box divider",
+    "SB",
+    16,
+    6,
+    1,
+    5.53,
+    33.5
+   ],
+   [
+    "sidekick divider",
+    "SP",
+    4,
+    1,
+    1,
+    1.47,
+    33.5
+   ],
+   [
+    "sidekick trading card divider",
+    "SP",
+    6,
+    1,
+    1,
+    0.97,
+    29.95
+   ],
+   [
+    "sidekick comic box dividers",
+    "SP",
+    0,
+    0,
+    1,
+    0,
+    17.95
+   ],
+   [
+    "sidekick comic box dividers",
+    "SB",
+    1,
+    1,
+    1,
+    1.43,
+    14.25
+   ]
+  ],
+  "category": [
+   [
+    "comic book bags and boards",
+    "SP",
+    3561,
+    25,
+    4,
+    18.88,
+    139.8
+   ],
+   [
+    "comic book dividers",
+    "SP",
+    1594,
+    12,
+    3,
+    16.3,
+    125.2
+   ],
+   [
+    "comic dividers",
+    "SP",
+    93,
+    3,
+    3,
+    7.05,
+    115.85
+   ],
+   [
+    "comic stopper",
+    "SP",
+    40,
+    7,
+    2,
+    9.6,
+    94.2
+   ],
+   [
+    "card dividers",
+    "SP",
+    9506,
+    34,
+    2,
+    52.96,
+    73.94
+   ]
+  ]
+ },
+ "targets": {
+  "total": 182,
+  "winners": 19,
+  "needsAttention": 32,
+  "highAcos": 7,
+  "noSales": 1,
+  "lowCtr": 12,
+  "rows": [
+   [
+    "card dividers",
+    "Phrase",
+    "Category",
+    83.31,
+    54.95,
+    151.61,
+    35,
+    1
+   ],
+   [
+    "SD views retargeting (30-day)",
+    "SD",
+    "Category",
+    61.32,
+    0,
+    null,
+    72,
+    0
+   ],
+   [
+    "card dividers",
+    "Exact",
+    "Category",
+    42.34,
+    18.99,
+    222.96,
+    30,
+    1
+   ],
+   [
+    "box buddy card divider",
+    "Exact",
+    "Category",
+    23.14,
+    29.95,
+    77.26,
+    22,
+    1
+   ],
+   [
+    "sidekick",
+    "Exact",
+    "Brand",
+    19.87,
+    54.95,
+    36.16,
+    17,
+    1
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 621,
+  "actionable": 289,
+  "critical": 286,
+  "warning": 3,
+  "byType": {
+   "Buy Box gained": 278,
+   "Buy Box lost": 278,
+   "Listing price": 24,
+   "Badge gained": 7,
+   "Badge lost": 6,
+   "Hijacker (liquidation)": 5,
+   "Hijacker": 4,
+   "Dimensions": 4,
+   "Title": 3,
+   "Low stock": 3,
+   "Inactive": 2,
+   "New reimbursable units": 2,
+   "Category": 2,
+   "Bullets": 1,
+   "Title differentiation": 1,
+   "Images": 1
+  }
+ }
+}

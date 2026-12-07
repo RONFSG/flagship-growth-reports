@@ -1,0 +1,72 @@
+{
+  "_week": "2026-11-30 to 2026-12-06 (Week 49). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Sales fell back after Black Friday week: $5,988 vs $9,687 (-38%). Cyber Monday (Nov 30) was the best day at $1,892; the rest of the week ran $424–$973 a day.",
+    "Mini Trading Card Box fell most (-59%, $1,461); the 25-Pack dropped from $1,063 to $335. Comic ProLine 100-Ct Bags rose to $693 from $282."
+  ],
+  "refunds_title": "Refunds stay low",
+  "refunds": [
+    "2 refunds ($51.69), a 1.06% refund rate, vs $70.88 last week. Nothing to act on."
+  ],
+  "pacing_reco": "December is $4,097 through Dec 6, already 3x the same days last year ($1,356). Keep the dividers in stock and visible for gift buying before Christmas.",
+  "ads_context": [
+    "Spend $842 (-36%) bought $1,620 in ad sales (-53%), so ACoS rose to 52.0% from 37.8%.",
+    "TACoS held at 14.1% (13.5% last week) because organic sales fell about as fast as ads."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $120 for $286 in sales (42.1% ACoS). “sidekick comic box divider” exact returned 5.2x.",
+    "Category keywords: $487 for $1,015 (48.0% ACoS). Sponsored Display spent $103 with no sales."
+  ],
+  "bid_moves": [
+    "Cut “card dividers” (phrase + exact): $132 spent for $99.",
+    "Pause the Comic Box SD retargeting audience: $73 with no sales.",
+    "Raise “comic book bags and boards” exact: $17 for $105 (6.1x)."
+  ],
+  "coupons": [
+    "This week: no coupon orders.",
+    "Last week: no coupon orders either."
+  ],
+  "promotions": [
+    "This week: 25 promotion orders, $46.65 in promo discounts (vs 64 orders, $129.41 in Black Friday week).",
+    "Promotions stepped down with the end of the Black Friday / Cyber Monday deals."
+  ],
+  "events": [
+    "Christmas gifting: Dec 7–20 is the last stretch for orders that arrive by Dec 25.",
+    "Last-minute deal and coupon set-up: confirm with the account team this week.",
+    "Priority: keep Comic Box Divider 6-Pack and 2-Pack in stock and funded through Dec 20."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise found no review records, rating trend or negative reviews for the 28 Sidekick products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for Sidekick in Sellerise (or pull Amazon's Customer Reviews report) so the deck shows ratings per line.",
+    "Check the Mini Trading Card Box listings first: that line fell 59% this week."
+  ],
+  "recommendations": [
+    ["Ads", "Cut bids on “card dividers” phrase and exact ($132 spent, $99 in sales).", "Ads team", "This week"],
+    ["Ads", "Pause the 15 campaigns with spend and no sales ($159), starting with the SD retargeting audiences ($103).", "Ads team", "This week"],
+    ["Ads", "Raise budget on the winners: “sidekick comic box divider” exact (5.2x) and “comic book bags and boards” exact (6.1x).", "Ads team", "This week"],
+    ["Ads", "Lower the Mini Trading Card Box auto bids: $89 spent for $145 (61.9% ACoS).", "Ads team", "This week"],
+    ["Listings", "Look into the Mini Trading Card Box drop: the 10-Pack fell to $645 from $1,497 and the 25-Pack to $335 from $1,063.", "Account team", "This week"],
+    ["Inventory", "Update the inventory sheet (last update Oct 26) and confirm stock on the Comic ProLine 100-Ct bags.", "Account team", "By Dec 9"],
+    ["Marketing", "Plan a pre-Christmas coupon on the Comic Box Divider 6-Pack and 2-Pack.", "Account team", "By Dec 10"]
+  ],
+  "position": [
+    "December is $4,097 through Dec 6 and pacing to about $21.2K, vs $30.4K in November and $8.7K last December.",
+    "This week cooled to $6.0K after Black Friday week; ACoS jumped to 52%."
+  ],
+  "next_steps": [
+    "Cut no-sale and high-ACoS ad spend.",
+    "Fund the branded and bags-and-boards winners.",
+    "Find out why Mini Trading Card Box fell.",
+    "Refresh the inventory sheet."
+  ],
+  "data_ask": [
+    "Updated inventory sheet (last one is Oct 26).",
+    "Christmas coupon and deal plan.",
+    "Review tracking turned on in Sellerise.",
+    "Product costs (COGS) in Sellerise for profit after costs."
+  ]
+}
