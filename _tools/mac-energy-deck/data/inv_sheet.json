@@ -3,55 +3,56 @@
  "week": 0,
  "groups": {
   "g1": {
-   "total": 12036.0,
-   "avail": 259.0,
-   "inbound": 9282.0,
-   "wkAvg": 1988.0,
-   "l30": 7743.0,
-   "n": 1,
+   "total": 13152.0,
+   "avail": 384.0,
+   "inbound": 7022.0,
+   "wkAvg": 1934.0,
+   "l30": 7534.0,
+   "n": 2,
    "asins": [
+    "B0H4SCZBHY",
     "B0H4SCZBHY"
    ]
   },
   "g2": {
-   "total": 9365.0,
-   "avail": 6850.0,
+   "total": 8255.0,
+   "avail": 5420.0,
    "inbound": 1950.0,
-   "wkAvg": 735.0,
-   "l30": 2863.0,
+   "wkAvg": 907.0,
+   "l30": 3531.0,
    "n": 1,
    "asins": [
     "B0H4XJ5G4X"
    ]
   },
   "g3": {
-   "total": 11193.0,
-   "avail": 7160.0,
+   "total": 8704.0,
+   "avail": 5257.0,
    "inbound": 0.0,
-   "wkAvg": 1050.0,
-   "l30": 4091.0,
+   "wkAvg": 1676.0,
+   "l30": 6528.0,
    "n": 1,
    "asins": [
     "B0H4WZBN85"
    ]
   },
   "g4": {
-   "total": 14523.0,
-   "avail": 12422.0,
+   "total": 12306.0,
+   "avail": 10111.0,
    "inbound": 0.0,
-   "wkAvg": 808.0,
-   "l30": 3147.0,
+   "wkAvg": 1277.0,
+   "l30": 4975.0,
    "n": 1,
    "asins": [
     "B0H4XHB9NM"
    ]
   },
   "g5": {
-   "total": 13770.0,
-   "avail": 11699.0,
-   "inbound": 60.0,
-   "wkAvg": 866.0,
-   "l30": 3371.0,
+   "total": 11081.0,
+   "avail": 8855.0,
+   "inbound": 68.0,
+   "wkAvg": 1465.0,
+   "l30": 5705.0,
    "n": 1,
    "asins": [
     "B0H4X94TKY"
@@ -69,71 +70,103 @@
  },
  "skus": [
   {
-   "asin": "B0H4SCZBHY",
-   "sku": "55000-FBA",
-   "name": "MAC Energy by Conor McGregor 4-in-1 Variety Pack Sugar Free Energy Drink",
-   "status": "Active",
-   "total": 12036.0,
-   "avail": 259.0,
-   "inbound": 9282.0,
-   "wkAvg": 1988.0,
-   "l30": 7743.0,
-   "wkLeft": 6.0
-  },
-  {
    "asin": "B0H4WZBN85",
    "sku": "55000-FBA-New",
    "name": "MAC Energy by Conor McGregor Forbidden Green Apple Sugar Free Energy Drink",
    "status": "Active",
-   "total": 11193.0,
-   "avail": 7160.0,
+   "total": 8704.0,
+   "avail": 5257.0,
    "inbound": 0.0,
-   "wkAvg": 1050.0,
-   "l30": 4091.0,
-   "wkLeft": 11.0
+   "wkAvg": 1676.0,
+   "l30": 6528.0,
+   "wkLeft": 5.0
   },
   {
-   "asin": "B0H4XJ5G4X",
-   "sku": "52000-FBA",
-   "name": "MAC Energy by Conor McGregor Macberry Lychee Sugar Free Energy Drink",
+   "asin": "B0H4SCZBHY",
+   "sku": "55000-FBA",
+   "name": "MAC Energy by Conor McGregor 4-in-1 Variety Pack Sugar Free Energy Drink",
    "status": "Active",
-   "total": 9365.0,
-   "avail": 6850.0,
-   "inbound": 1950.0,
-   "wkAvg": 735.0,
-   "l30": 2863.0,
-   "wkLeft": 13.0
+   "total": 13152.0,
+   "avail": 249.0,
+   "inbound": 7022.0,
+   "wkAvg": 1934.0,
+   "l30": 7534.0,
+   "wkLeft": 7.0
   },
   {
    "asin": "B0H4X94TKY",
    "sku": "54000-FBA",
    "name": "MAC Energy by Conor McGregor Proper Punch Sugar Free Energy Drink",
    "status": "Active",
-   "total": 13770.0,
-   "avail": 11699.0,
-   "inbound": 60.0,
-   "wkAvg": 866.0,
-   "l30": 3371.0,
-   "wkLeft": 16.0
+   "total": 11081.0,
+   "avail": 8855.0,
+   "inbound": 68.0,
+   "wkAvg": 1465.0,
+   "l30": 5705.0,
+   "wkLeft": 8.0
+  },
+  {
+   "asin": "B0H4XJ5G4X",
+   "sku": "52000-FBA",
+   "name": "MAC Energy by Conor McGregor Macberry Lychee Sugar Free Energy Drink",
+   "status": "Active",
+   "total": 8255.0,
+   "avail": 5420.0,
+   "inbound": 1950.0,
+   "wkAvg": 907.0,
+   "l30": 3531.0,
+   "wkLeft": 9.0
   },
   {
    "asin": "B0H4XHB9NM",
    "sku": "53000-FBA",
    "name": "MAC Energy by Conor McGregor Orange Creamsicle Sugar Free Energy Drink",
    "status": "Active",
-   "total": 14523.0,
-   "avail": 12422.0,
+   "total": 12306.0,
+   "avail": 10111.0,
    "inbound": 0.0,
-   "wkAvg": 808.0,
-   "l30": 3147.0,
-   "wkLeft": 18.0
+   "wkAvg": 1277.0,
+   "l30": 4975.0,
+   "wkLeft": 10.0
+  },
+  {
+   "asin": "B0H4SCZBHY",
+   "sku": "55000",
+   "name": "MAC Energy by Conor McGregor 4-in-1 Variety Pack Sugar Free Energy Drink",
+   "status": "Active",
+   "total": 0.0,
+   "avail": 135.0,
+   "inbound": 0.0,
+   "wkAvg": 0.0,
+   "l30": 0.0,
+   "wkLeft": 0.0
   }
  ],
  "po": [
   [
-   "MAC Energy by Conor McGregor 4-in-1 Variety Pack Sugar Free Energy Drink ASIN: B0H4SCZBHY \u00b7 SKU: 55000-FBA",
-   "Inbound 3900 Units delayed in Amazon receiving.",
+   "MAC Energy by Conor McGregor Forbidden Green Apple Sugar Free Energy Drink ASIN: B0H4WZBN85 \u00b7 SKU: 55000-FBA-New",
+   "\u2014",
    "11,700"
+  ],
+  [
+   "MAC Energy by Conor McGregor 4-in-1 Variety Pack Sugar Free Energy Drink ASIN: B0H4SCZBHY \u00b7 SKU: 55000-FBA",
+   "\u2014",
+   "11,700"
+  ],
+  [
+   "MAC Energy by Conor McGregor Proper Punch Sugar Free Energy Drink ASIN: B0H4X94TKY \u00b7 SKU: 54000-FBA",
+   "\u2014",
+   "7,800"
+  ],
+  [
+   "MAC Energy by Conor McGregor Macberry Lychee Sugar Free Energy Drink ASIN: B0H4XJ5G4X \u00b7 SKU: 52000-FBA",
+   "\u2014",
+   "7,800"
+  ],
+  [
+   "MAC Energy by Conor McGregor Orange Creamsicle Sugar Free Energy Drink ASIN: B0H4XHB9NM \u00b7 SKU: 53000-FBA",
+   "\u2014",
+   "7,800"
   ]
  ],
  "unmapped": []

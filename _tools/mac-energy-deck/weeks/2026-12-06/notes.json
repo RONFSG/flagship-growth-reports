@@ -1,0 +1,73 @@
+{
+  "_week": "2026-11-30 to 2026-12-06 (Week 49). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Revenue was $111.6K, down 57.6% from Black Friday week ($263.4K). Cyber Monday (Nov 30) alone brought $40.4K.",
+    "Dec 1–6 settled at $9.7K–$14.1K a day. Every flavor fell; the Variety Pack held up best (-36.2%) despite only 384 units available."
+  ],
+  "refunds_title": "Refunds rose after the sale",
+  "refunds": [
+    "Refunds were $3,217 (4.96% rate) vs $2,382 (1.20%) the week before. This is returns from the Black Friday and Cyber Monday orders coming back; worth checking the return reasons by flavor."
+  ],
+  "pacing_reco": "December is pacing to about $367.7K, roughly half of November's $672.1K, while ad spend is still near Black Friday levels. Bring daily budgets back in line with post-holiday demand.",
+  "ads_context": [
+    "Ad spend fell 53.0% to $99.2K, but ad sales fell faster (-63.2% to $45.9K).",
+    "ACoS rose to 215.9% from 169.3% and TACoS to 88.9% from 80.1%. Spend stayed at $11K–$12K a day on Dec 1–5 while sales dropped back."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $4,933 spent for $5,690 in sales (86.7% ACoS) and 233 orders: the only strategy returning more than it costs.",
+    "Competitor targeting ($30.9K for $11.1K) and category keywords ($21.5K for $7.7K) both ran near 277–279% ACoS."
+  ],
+  "bid_moves": [
+    "Cut the “energy drink” exact bid in the Proper Punch campaign: $18,285 spent for $7,299 in sales (250.5% ACoS) on a $2,500/day budget.",
+    "Lower the SB “energy drinks” exact target: $2,849 for $525 in sales (542.2% ACoS).",
+    "52 campaigns spent $1,406 with no sales, mostly competitor audience display: pause them."
+  ],
+  "coupons": [
+    "This week: 646 coupon orders.",
+    "Last week (Black Friday): 3,386 coupon orders.",
+    "Subscribe & Save orders: 1,785 this week vs 6,524 last week."
+  ],
+  "promotions": [
+    "This week: 1,296 promotion orders and $11.2K in promotional discounts (vs 5,502 orders and $42.2K last week).",
+    "Discounting stepped down with the end of the holiday deals, in line with the drop in units."
+  ],
+  "events": [
+    "Holiday gifting continues through mid-December; Amazon's last-shipping dates for Christmas are the key cut-off.",
+    "Deal and coupon set-up for late December and January: to confirm with the account team.",
+    "Priority: get the 7,022 inbound Variety Pack units checked in; only 384 are available."
+  ],
+  "reviews_title": "4.4 stars, no new reviews",
+  "reviews_body": [
+    "The rating is 4.4 stars, shared across all flavors through the Variety Pack listing.",
+    "Sellerise shows no new reviews dated in the last 90 days and no negative reviews."
+  ],
+  "reviews_reco": [
+    "With thousands of holiday orders shipped, turn on review requests so the new buyers leave ratings.",
+    "Check the return reasons behind the 4.96% refund rate this week for any product or packaging issue."
+  ],
+  "recommendations": [
+    ["Inventory", "Chase check-in of the 7,022 inbound Variety Pack units; only 384 are available (about 0.2 weeks).", "Account team", "This week"],
+    ["Ads", "Reset daily budgets to post-holiday demand: Dec 1–5 spend ran $11K–$12K a day against $9.7K–$12.9K in daily revenue.", "Ads team", "This week"],
+    ["Ads", "Cut the “energy drink” exact bid in the Proper Punch campaign ($18.3K spend, 250.5% ACoS) and the SB “energy drinks” target (542.2% ACoS).", "Ads team", "This week"],
+    ["Ads", "Pause the 52 campaigns with spend and no sales ($1,406), mostly competitor audience display.", "Ads team", "This week"],
+    ["Ads", "Protect branded keywords (86.7% ACoS, 233 orders) and shift budget there from competitor and category targeting.", "Ads team", "Ongoing"],
+    ["Inventory", "Plan Green Apple replenishment: about 3.1 weeks available and nothing inbound.", "Account team", "By Dec 14"],
+    ["Account health", "Resolve the 4 dimension alerts (flagged on the Variety Pack) and review returns behind the 4.96% refund rate.", "Account team", "This week"]
+  ],
+  "position": [
+    "December to date is $71.2K through Dec 6, with no sales last year to compare against.",
+    "At the current daily pace December lands near $367.7K, about half of November's $672.1K."
+  ],
+  "next_steps": [
+    "Get the Variety Pack back in stock.",
+    "Bring ad spend down to post-holiday demand.",
+    "Shift budget toward branded keywords.",
+    "Check returns from the holiday orders."
+  ],
+  "data_ask": [
+    "Search Query Performance for Nov 29–Dec 5 (not yet loaded in Sellerise).",
+    "Variety Pack inbound ETA and shipment status.",
+    "COGS in Sellerise so net payout reflects true profit.",
+    "Holiday and January promotion plan."
+  ]
+}
