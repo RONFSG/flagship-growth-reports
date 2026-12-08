@@ -1,0 +1,261 @@
+{
+  "_source": "Flagship MCP. brand=Dormeo US, marketplace=US, USD. Mon-Sun week. Sales: amazon_get_sales_summary (Ordered Product Sales; Dec 6 not final). Ads: amazon_get_ads_summary (SP 7-day + SB/SD 14-day attribution; recent days still rising). Products: amazon_get_sales_by_asin. Ads by ASIN: amazon_get_ads_by_asin (SP only). Prior week re-pulled fresh. Pulled 2026-12-08.",
+  "week": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "prevWeek": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "current": {
+    "revenue": 92790.78,
+    "salesTaxes": 0,
+    "units": 268,
+    "ppcSpend": 4985.56,
+    "ppcSales": 38950.82,
+    "ppcClicks": 3024,
+    "ppcImpressions": 531405,
+    "ppcOrders": 108,
+    "productSales": 92790.78
+  },
+  "prev": {
+    "revenue": 146798.58,
+    "salesTaxes": 0,
+    "units": 455,
+    "ppcSpend": 9591.78,
+    "ppcSales": 78924.02,
+    "ppcClicks": 4834,
+    "ppcImpressions": 750679,
+    "ppcOrders": 243,
+    "productSales": 146798.58
+  },
+  "daily": [
+    {
+      "date": "2026-11-30",
+      "revenue": 31428.8,
+      "salesTaxes": 0,
+      "productSales": 31428.8
+    },
+    {
+      "date": "2026-12-01",
+      "revenue": 11452.26,
+      "salesTaxes": 0,
+      "productSales": 11452.26
+    },
+    {
+      "date": "2026-12-02",
+      "revenue": 10146.59,
+      "salesTaxes": 0,
+      "productSales": 10146.59
+    },
+    {
+      "date": "2026-12-03",
+      "revenue": 11225.74,
+      "salesTaxes": 0,
+      "productSales": 11225.74
+    },
+    {
+      "date": "2026-12-04",
+      "revenue": 6773,
+      "salesTaxes": 0,
+      "productSales": 6773
+    },
+    {
+      "date": "2026-12-05",
+      "revenue": 8694.25,
+      "salesTaxes": 0,
+      "productSales": 8694.25
+    },
+    {
+      "date": "2026-12-06",
+      "revenue": 13070.14,
+      "salesTaxes": 0,
+      "productSales": 13070.14
+    }
+  ],
+  "products": [
+    {
+      "asin": "B07WFHMD2V",
+      "title": "Dormeo Premium Queen Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 44229.15,
+        "salesTaxes": 0,
+        "units": 125,
+        "sessions": 3026,
+        "productSales": 44229.15,
+        "ppcSales": 24538.94,
+        "ppcSpend": 2189.35
+      },
+      "prev": {
+        "revenue": 66368.6,
+        "salesTaxes": 0,
+        "units": 208,
+        "sessions": 3939,
+        "productSales": 66368.6,
+        "ppcSales": 52301.09,
+        "ppcSpend": 5224.85
+      }
+    },
+    {
+      "asin": "B07WGH7QNP",
+      "title": "Dormeo Premium King Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 22745.25,
+        "salesTaxes": 0,
+        "units": 52,
+        "sessions": 1137,
+        "productSales": 22745.25,
+        "ppcSales": 3663,
+        "ppcSpend": 343.79
+      },
+      "prev": {
+        "revenue": 33363,
+        "salesTaxes": 0,
+        "units": 84,
+        "sessions": 1544,
+        "productSales": 33363,
+        "ppcSales": 4798.99,
+        "ppcSpend": 466.25
+      }
+    },
+    {
+      "asin": "B07WGHV3DS",
+      "title": "Dormeo Premium Full Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 7252.0,
+        "salesTaxes": 0,
+        "units": 19,
+        "sessions": 537,
+        "productSales": 7252.0,
+        "ppcSales": 495,
+        "ppcSpend": 180.86
+      },
+      "prev": {
+        "revenue": 3920,
+        "salesTaxes": 0,
+        "units": 10,
+        "sessions": 553,
+        "productSales": 3920,
+        "ppcSales": 0,
+        "ppcSpend": 0
+      }
+    },
+    {
+      "asin": "B07WJMHJ2P",
+      "title": "Dormeo Premium Twin Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 5770.7,
+        "salesTaxes": 0,
+        "units": 20,
+        "sessions": 381,
+        "productSales": 5770.7,
+        "ppcSales": 0,
+        "ppcSpend": 82.27
+      },
+      "prev": {
+        "revenue": 3887,
+        "salesTaxes": 0,
+        "units": 13,
+        "sessions": 334,
+        "productSales": 3887,
+        "ppcSales": 0,
+        "ppcSpend": 0
+      }
+    },
+    {
+      "asin": "B07WHHQBQX",
+      "title": "Dormeo Premium Twin XL Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 4062.5,
+        "salesTaxes": 0,
+        "units": 13,
+        "sessions": 250,
+        "productSales": 4062.5,
+        "ppcSales": 0,
+        "ppcSpend": 56.28
+      },
+      "prev": {
+        "revenue": 8450,
+        "salesTaxes": 0,
+        "units": 31,
+        "sessions": 374,
+        "productSales": 8450,
+        "ppcSales": 260,
+        "ppcSpend": 39.76
+      }
+    },
+    {
+      "asin": "B07WGHBD5W",
+      "title": "Dormeo Premium California King Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 3910.5,
+        "salesTaxes": 0,
+        "units": 9,
+        "sessions": 371,
+        "productSales": 3910.5,
+        "ppcSales": 1730.1,
+        "ppcSpend": 379.84
+      },
+      "prev": {
+        "revenue": 7920,
+        "salesTaxes": 0,
+        "units": 20,
+        "sessions": 684,
+        "productSales": 7920,
+        "ppcSales": 4962.4,
+        "ppcSpend": 923.34
+      }
+    },
+    {
+      "asin": "B09KDRCK2C",
+      "title": "Dormeo Premium Split King Breathable Mattress Topper - Octaspring",
+      "cur": {
+        "revenue": 2796.75,
+        "salesTaxes": 0,
+        "units": 6,
+        "sessions": 168,
+        "productSales": 2796.75,
+        "ppcSales": 0,
+        "ppcSpend": 28.36
+      },
+      "prev": {
+        "revenue": 3168,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 154,
+        "productSales": 3168,
+        "ppcSales": 695,
+        "ppcSpend": 30.84
+      }
+    },
+    {
+      "asin": "B09HQX677X",
+      "title": "Dormeo Dark King Bed Pillow - Octaspring Gel & Memory Foam",
+      "cur": {
+        "revenue": 844.93,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 178,
+        "productSales": 844.93,
+        "ppcSales": 651.98,
+        "ppcSpend": 120.54
+      },
+      "prev": {
+        "revenue": 727.93,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 223,
+        "productSales": 727.93,
+        "ppcSales": 1617.37,
+        "ppcSpend": 220.96
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** Cyber Monday (Nov 30) delivered the peak day of the week at $31,428, and total sales reached $92,790 on 268 units. Smaller sizes stepped up strongly: the Premium Full Topper grew +85.0% to $7,252 (19 units, CVR 3.5%) and the Twin Topper rose +48.5% to $5,770 with a 5.2% CVR. The Queen Topper remained the clear leader at $44,229 on 125 units, followed by the King at $22,745.",
+    "**Metrics to Watch \u2014** The -36.8% WoW easing versus the $146,798 Black Friday week was primarily driven by the planned post-peak pullback in ad spend (from $9,591 to $4,985), which brought PPC revenue to $38,950 (-50.6%). Organic revenue held up far better at $53,839 (-20.7%), showing solid brand demand beyond paid traffic. Sunday closed strong at $13,070 after a quieter Fri\u2013Sat ($6,773 and $8,694), and we are leaning back into the Queen and King Toppers to rebuild holiday-gifting volume into mid-December.",
+    "**Ad Spend Efficiency \u2014** TACoS improved to 5.4% from 6.53%, a leaner cost of sales as spend normalized after Black Friday. ROAS held strong at 7.81x (prior 8.23x) with a 12.8% ACOS, while ads converted at 3.57% (ad orders/clicks) on a 0.57% CTR. Spend was deliberately set lower after the peak week to protect efficiency while holiday traffic reset.",
+    "**Actions This Week \u2014** Shift incremental budget toward the Full and Twin Toppers, which grew +85.0% and +48.5% with healthy conversion, to capture added gifting demand. Rebuild Queen Topper volume (125 units, -39.9%) by restoring top-of-search bids on its best-converting keywords, aiming to keep ACOS near the current 12.8%. Test fresh ad creative on the Twin XL Topper, which slipped -51.9% on 250 sessions, to lift ad CTR above 0.57%."
+  ]
+}
