@@ -1,0 +1,72 @@
+{
+ "_week": "2026-11-30 to 2026-12-06 (Week 49). Written from that week's numbers.",
+ "week_story": [
+  "Revenue fell 39% to $96.0K on 268 units after the Black Friday week ($156.9K, 455 units). Cyber Monday (Nov 30) was the best day at $33.5K, over a third of the week.",
+  "Dec 1–6 settled at $7.0K–$13.9K a day. Queen led with $45.8K (124 units) and King added $23.3K (52 units); Full was the only line up, +53% to $7.6K."
+ ],
+ "refunds_title": "Refunds rose",
+ "refunds": [
+  "Refunds were $4,591 on 18 units (6.8% refund rate), up from $3,377 (2.9%) in the Black Friday week as holiday orders start coming back. Watch this into December."
+ ],
+ "pacing_reco": "December is at $62.6K through Dec 6, 47% behind the same days last year ($118.7K). Last December totalled $449.9K, so the gifting weeks before Christmas need to carry the month.",
+ "ads_context": [
+  "Ad spend fell 41% to $5,790 and ad sales fell 44% to $45,379 as BF/CM traffic ended.",
+  "ACoS edged up to 12.8% (from 12.2%) and TACoS eased to 6.0% (from 6.3%)."
+ ],
+ "ads_strategy": [
+  "Branded keywords returned $26,487 on $2,594 (9.8% ACoS, 75 orders); brand defense added $11,898 at 9.0% ACoS.",
+  "Category keywords spent $1,489 for $5,099 (29.2% ACoS). Audience display ($306), Streaming TV ($139) and competitor targeting ($139) had no sales."
+ ],
+ "bid_moves": [
+  "Lower bids on “mattress topper” (exact): $479 spent for $1,405 in sales (4 orders).",
+  "Pause or cut “full mattress topper” (exact, $91) and “queen size mattress topper memory foam” (exact, $106): no orders this week.",
+  "Cut bids on SnowTek & Essentials branded exact: $88 spent for one $99 order (89% ACoS)."
+ ],
+ "coupons": [
+  "This week: 76 coupon orders (0 in the Black Friday week).",
+  "November in total: 174 coupon orders."
+ ],
+ "promotions": [
+  "This week: 1 promotion order and $2,649 in promotional discounts (vs 25 orders and $170 last week).",
+  "November in total: 67 promotion orders and $8,226 in promotional discounts."
+ ],
+ "events": [
+  "Holiday gifting weeks: Dec 7 – Dec 24, ending with Amazon's last-day delivery cutoffs.",
+  "Post-holiday and New Year sleep sales follow from Dec 26.",
+  "Priority: keep Queen and King in stock and deals live through the gifting weeks."
+ ],
+ "reviews_title": "No new reviews in Sellerise",
+ "reviews_body": [
+  "Sellerise shows 0 reviews dated in the last 90 days for the Dormeo US products, so there is no rating trend to show.",
+  "Current listing ratings: Premium topper 4.2, SnowTek sheets 4.6, Dark King pillow 3.8, SnowTek topper 3.6."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for Dormeo US in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show new reviews per line.",
+  "The SnowTek topper slipped to 3.6; read its newest 1–3 star reviews before adding spend behind it."
+ ],
+ "recommendations": [
+  ["Inventory", "The week 49 sheet shows nothing inbound and 0 available for SnowTek & Essentials and pillows; confirm the next shipments.", "Account team", "This week"],
+  ["Inventory", "Queen (406 available, ~6 weeks) and King (476, ~5 weeks) cover December at the sheet's pace; plan January stock now.", "Account team", "By Dec 15"],
+  ["Ads", "Lower bids on “mattress topper” exact ($479 for 4 orders) and cut SnowTek & Essentials branded exact (89% ACoS).", "Ads team", "This week"],
+  ["Ads", "Pause Streaming TV, audience display and competitor targeting: $584 together with no sales this week.", "Ads team", "This week"],
+  ["Ads", "Keep budget on branded keywords (9.8% ACoS) and brand defense (9.0% ACoS) through the gifting weeks.", "Ads team", "Through Dec 24"],
+  ["Marketing", "Keep coupons live on Queen and King for gifting; coupons drove 76 orders this week.", "Account team", "This week"],
+  ["Account health", "Track refunds (6.8% this week vs 2.9%) and clear the 37 critical Sellerise alerts.", "Account team", "Next week"]
+ ],
+ "position": [
+  "Revenue fell 39% to $96.0K after the Black Friday week; Cyber Monday alone was $33.5K, and ACoS held at 12.8%.",
+  "December is at $62.6K through Dec 6, 47% behind last year; the gifting weeks decide the month."
+ ],
+ "next_steps": [
+  "Confirm inbound shipments for out-of-stock lines.",
+  "Trim the no-sale and high-ACoS ad spend.",
+  "Keep gifting coupons live on Queen and King.",
+  "Watch the rise in refunds."
+ ],
+ "data_ask": [
+  "December deal and coupon plan.",
+  "Review tracking turned on in Sellerise.",
+  "Inventory sheet date on the weekly page (it shows only the week number).",
+  "Category / brand impression share (Brand Analytics)."
+ ]
+}

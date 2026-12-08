@@ -1,0 +1,432 @@
+{
+ "_source": "Sellerise MCP, account Dormeo, marketplace US, pulled 2026-12-08 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 9 – 15",
+   "revenue": 69209.99,
+   "units": 195,
+   "orders": 189,
+   "impressions": 468419,
+   "clicks": 3764,
+   "refundUnits": 32,
+   "refundRate": 16.93,
+   "spend": 5897.31,
+   "adSales": 40415.87,
+   "acos": 14.59,
+   "tacos": 8.52
+  },
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 106600.06,
+   "units": 318,
+   "orders": 304,
+   "impressions": 518480,
+   "clicks": 3871,
+   "refundUnits": 25,
+   "refundRate": 8.22,
+   "spend": 6767.23,
+   "adSales": 54619.77,
+   "acos": 12.39,
+   "tacos": 6.35
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 156861.73,
+   "units": 455,
+   "orders": 445,
+   "impressions": 768894,
+   "clicks": 4924,
+   "refundUnits": 13,
+   "refundRate": 2.92,
+   "spend": 9844.6,
+   "adSales": 80628.42,
+   "acos": 12.21,
+   "tacos": 6.28
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 96028.1,
+   "units": 268,
+   "orders": 264,
+   "impressions": 614473,
+   "clicks": 3485,
+   "refundUnits": 18,
+   "refundRate": 6.82,
+   "spend": 5790.01,
+   "adSales": 45378.57,
+   "acos": 12.76,
+   "tacos": 6.03,
+   "net": 67368.86,
+   "refunds": 4590.95,
+   "adOrders": 127,
+   "cpc": 1.66,
+   "cvr": 3.64
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-06",
+  "days": 6,
+  "revenue": 62551.86,
+  "units": 174,
+  "orders": 170,
+  "spend": 4311.18,
+  "adSales": 30906.07,
+  "acos": 13.95,
+  "tacos": 6.89,
+  "refundRate": 10
+ },
+ "mtdLY": {
+  "through": "2025-12-06",
+  "days": 6,
+  "revenue": 118664.32,
+  "units": 341,
+  "orders": 331,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 4.53
+ },
+ "daily": [
+  [
+   "2026-11-23",
+   18852.61,
+   838.72,
+   9048.38,
+   54,
+   29
+  ],
+  [
+   "2026-11-24",
+   17624.56,
+   943.61,
+   8935.97,
+   50,
+   29
+  ],
+  [
+   "2026-11-25",
+   17586.99,
+   728.03,
+   7661.39,
+   49,
+   23
+  ],
+  [
+   "2026-11-26",
+   17579.55,
+   998.98,
+   12216,
+   46,
+   33
+  ],
+  [
+   "2026-11-27",
+   37791.71,
+   2139.36,
+   20002.59,
+   107,
+   60
+  ],
+  [
+   "2026-11-28",
+   25821.33,
+   2530.87,
+   12479,
+   75,
+   41
+  ],
+  [
+   "2026-11-29",
+   21604.98,
+   1665.03,
+   10285.09,
+   64,
+   34
+  ],
+  [
+   "2026-11-30",
+   33476.24,
+   1478.83,
+   14472.5,
+   94,
+   43
+  ],
+  [
+   "2026-12-01",
+   11411.22,
+   743.69,
+   5738.8,
+   34,
+   16
+  ],
+  [
+   "2026-12-02",
+   9923.17,
+   552.39,
+   4352.39,
+   29,
+   13
+  ],
+  [
+   "2026-12-03",
+   11131.46,
+   507.21,
+   5858.59,
+   30,
+   16
+  ],
+  [
+   "2026-12-04",
+   7028.12,
+   658.98,
+   4461.25,
+   18,
+   12
+  ],
+  [
+   "2026-12-05",
+   9194.08,
+   853.06,
+   3562,
+   22,
+   8
+  ],
+  [
+   "2026-12-06",
+   13863.81,
+   995.85,
+   6933.04,
+   37,
+   19
+  ]
+ ],
+ "searchTerms": {
+  "total": 329,
+  "winners": 12,
+  "harvest": 2,
+  "negative": 22,
+  "noPurchase": 24,
+  "rows": [
+   [
+    "dormeo mattress topper queen",
+    "SP",
+    9957,
+    189,
+    21,
+    410.91,
+    7137.6
+   ],
+   [
+    "dormeo mattress topper",
+    "SP",
+    8731,
+    139,
+    8,
+    333.49,
+    2653.99
+   ],
+   [
+    "dormeo mattress topper king",
+    "SP",
+    2534,
+    60,
+    5,
+    199.49,
+    2277
+   ],
+   [
+    "dormeo mattress topper",
+    "SB",
+    2886,
+    77,
+    3,
+    195.8,
+    1339.5
+   ],
+   [
+    "dormeo mattress topper queen",
+    "SB",
+    897,
+    29,
+    4,
+    88.11,
+    1091.5
+   ],
+   [
+    "dormeo topper",
+    "SB",
+    574,
+    27,
+    3,
+    65.44,
+    810.2
+   ],
+   [
+    "dormeo",
+    "SP",
+    1198,
+    26,
+    3,
+    87.44,
+    797
+   ],
+   [
+    "dormeo mattress covers",
+    "SB",
+    7,
+    2,
+    2,
+    4.92,
+    751.1
+   ]
+  ],
+  "category": [
+   [
+    "mattress topper",
+    "SP",
+    47727,
+    182,
+    4,
+    405.64,
+    1405.1
+   ],
+   [
+    "pillow top mattress topper queen",
+    "SP",
+    11105,
+    66,
+    3,
+    88.11,
+    1157.1
+   ],
+   [
+    "domeo mattress topper",
+    "SP",
+    4106,
+    65,
+    2,
+    56.41,
+    718.2
+   ],
+   [
+    "split head king mattress topper",
+    "SB",
+    3,
+    1,
+    1,
+    0.37,
+    470.25
+   ],
+   [
+    "mattress topper domeo",
+    "SB",
+    1,
+    1,
+    1,
+    2.38,
+    399
+   ]
+  ]
+ },
+ "targets": {
+  "total": 541,
+  "winners": 27,
+  "needsAttention": 57,
+  "highAcos": 1,
+  "noSales": 17,
+  "lowCtr": 19,
+  "rows": [
+   [
+    "mattress topper",
+    "Exact",
+    "Category",
+    372.82,
+    1405.1,
+    26.53,
+    141,
+    4
+   ],
+   [
+    "dormeo",
+    "Phrase",
+    "Brand",
+    252.65,
+    1020,
+    24.77,
+    150,
+    3
+   ],
+   [
+    "mattress topper queen",
+    "Phrase",
+    "Category",
+    154.28,
+    755.1,
+    20.43,
+    108,
+    2
+   ],
+   [
+    "mattress topper",
+    "Exact",
+    "Category",
+    106.32,
+    0,
+    null,
+    93,
+    0
+   ],
+   [
+    "full mattress topper",
+    "Exact",
+    "Category",
+    90.94,
+    0,
+    null,
+    16,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false,
+  "periodReviews": 0,
+  "note": "Sellerise shows 0 reviews dated in the last 90 days for all 6 review ASINs it returned; current listing ratings below",
+  "ratings": {
+   "Premium topper (Queen/Twin listing)": 4.2,
+   "Dark King pillow": 3.8,
+   "Mattress protector (Twin XL, older)": 3.8,
+   "SnowTek topper": 3.6,
+   "Mattress protector (Twin)": 4.2,
+   "SnowTek sheets": 4.6
+  }
+ },
+ "alerts": {
+  "total": 256,
+  "actionable": 57,
+  "critical": 37,
+  "warning": 20,
+  "byType": {
+   "Listing price": 66,
+   "Listing images": 65,
+   "Inactive": 28,
+   "Buy Box gained": 27,
+   "Buy Box lost": 27,
+   "Out of stock": 14,
+   "Reimbursable units": 7,
+   "Low inventory fee": 5,
+   "Days of supply": 5,
+   "Dimensions": 3,
+   "Stranded": 1,
+   "Badge gained": 1,
+   "Title differentiation": 1,
+   "Rating star dropped": 1,
+   "Title": 1,
+   "Rating star gained": 1,
+   "Negative feedback": 1,
+   "Hijacker (liquidation)": 1,
+   "Hijacker": 1
+  }
+ }
+}
