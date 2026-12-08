@@ -1,0 +1,86 @@
+{
+  "_source": "Sellerise MCP, account Dormeo, marketplace CA, targetCurrency CAD. Totals/daily/per-ASIN via get_account_metrics+get_products. Total Sales = productSales. Pulled 2026-12-08.",
+  "week": { "start": "2026-11-30", "end": "2026-12-06" },
+  "prevWeek": { "start": "2026-11-23", "end": "2026-11-29" },
+  "current": {
+    "revenue": 55136.62,
+    "productSales": 50553.16,
+    "salesTaxes": 5879.52,
+    "units": 121,
+    "ppcSpend": 7876.54,
+    "ppcSales": 36686.83,
+    "ppcClicks": 4146,
+    "ppcImpressions": 945448,
+    "ppcOrders": 85
+  },
+  "prev": {
+    "revenue": 156178.78,
+    "productSales": 138722.15,
+    "salesTaxes": 17393.00,
+    "units": 349,
+    "ppcSpend": 10349.02,
+    "ppcSales": 102584.73,
+    "ppcClicks": 5798,
+    "ppcImpressions": 1397608,
+    "ppcOrders": 247
+  },
+  "daily": [
+    { "date": "2026-11-30", "revenue": 21354.75, "salesTaxes": 0, "productSales": 21354.75 },
+    { "date": "2026-12-01", "revenue": 6088.67, "salesTaxes": 0, "productSales": 6088.67 },
+    { "date": "2026-12-02", "revenue": 4674.92, "salesTaxes": 0, "productSales": 4674.92 },
+    { "date": "2026-12-03", "revenue": 3300.78, "salesTaxes": 0, "productSales": 3300.78 },
+    { "date": "2026-12-04", "revenue": 10167.59, "salesTaxes": 0, "productSales": 10167.59 },
+    { "date": "2026-12-05", "revenue": 4309.98, "salesTaxes": 0, "productSales": 4309.98 },
+    { "date": "2026-12-06", "revenue": 5239.93, "salesTaxes": 0, "productSales": 5239.93 }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Dormeo Canada generated CAD $55,137 in total sales on 121 units for Week 49, with Cyber Monday, Nov 30 the peak day at CAD $21,355. The King Topper led at CAD $18,801 and the Full Topper at CAD $9,786.",
+    "**Metrics to Watch —** Total sales eased 64.7% from CAD $156,179 in the Black Friday week. Ad spend remained at CAD $7,877 against CAD $36,687 in PPC sales (ROAS 4.66x), keeping TACoS at 14.3%. Refund rate rose to 13.2% from 1.2% — worth monitoring.",
+    "**Ad Spend Efficiency —** ROAS was 4.66x on a 21.5% ACoS. PPC drove 85 of 121 orders (70.3%), with organic at only CAD $18,450. Full and King toppers both show high ad dependency — we will work to build organic share in the holiday stretch.",
+    "**Actions This Week —** We will reduce spend on the Full (61% ACoS) and Twin (48% ACoS) and shift budget to the King where ROAS is strongest. We will also investigate the elevated refund rate and test gifting creative on the Queen and Twin XL sizes."
+  ],
+  "products": [
+    {
+      "asin": "B07WGH7QNP",
+      "title": "Dormeo Premium King Breathable Mattress Topper - Octaspring | 3-Zone Octaspring Springs",
+      "cur": { "revenue": 18801.07, "salesTaxes": 2104.72, "units": 31, "sessions": 1189, "productSales": 18801.07 },
+      "prev": { "revenue": 33608.46, "salesTaxes": 3645.66, "units": 58, "sessions": 1790, "productSales": 33608.46 }
+    },
+    {
+      "asin": "B07WGHV3DS",
+      "title": "Dormeo Premium Full Breathable Mattress Topper - Octaspring | 3-Zone Octaspring Springs",
+      "cur": { "revenue": 9785.67, "salesTaxes": 976.17, "units": 19, "sessions": 979, "productSales": 9785.67 },
+      "prev": { "revenue": 21770.70, "salesTaxes": 2450.70, "units": 46, "sessions": 1369, "productSales": 21770.70 }
+    },
+    {
+      "asin": "B07WFHMD2V",
+      "title": "Dormeo Premium Queen Breathable Mattress Topper - Octaspring | 3-Zone Octaspring Springs",
+      "cur": { "revenue": 8388.65, "salesTaxes": 802.17, "units": 14, "sessions": 814, "productSales": 8388.65 },
+      "prev": { "revenue": 65209.94, "salesTaxes": 7547.64, "units": 130, "sessions": 2037, "productSales": 65209.94 }
+    },
+    {
+      "asin": "B07WHHQBQX",
+      "title": "Dormeo Premium Twin XL Breathable Mattress Topper - Octaspring | 3-Zone Octaspring Springs",
+      "cur": { "revenue": 4550.51, "salesTaxes": 504.65, "units": 12, "sessions": 494, "productSales": 4550.51 },
+      "prev": { "revenue": 12697.25, "salesTaxes": 1206.05, "units": 36, "sessions": 935, "productSales": 12697.25 }
+    },
+    {
+      "asin": "B07WJMHJ2P",
+      "title": "Dormeo Premium Twin Breathable Mattress Topper - Octaspring | 3-Zone Octaspring Springs",
+      "cur": { "revenue": 2724.95, "salesTaxes": 339.70, "units": 7, "sessions": 722, "productSales": 2724.95 },
+      "prev": { "revenue": 6857.69, "salesTaxes": 808.09, "units": 19, "sessions": 958, "productSales": 6857.69 }
+    },
+    {
+      "asin": "B09KDRCK2C",
+      "title": "Dormeo Premium Split King Breathable Mattress Topper - Octaspring | 3-Zone Octaspring Springs",
+      "cur": { "revenue": 2172.24, "salesTaxes": 121.05, "units": 4, "sessions": 258, "productSales": 2172.24 },
+      "prev": { "revenue": 2270.14, "salesTaxes": 206.14, "units": 4, "sessions": 245, "productSales": 2270.14 }
+    },
+    {
+      "asin": "B08W4SLL9P",
+      "title": "Dormeo RV Short Queen Cooling Mattress Topper - Octaspring | 3-Zone Octaspring Springs",
+      "cur": { "revenue": 1572.53, "salesTaxes": 177.44, "units": 3, "sessions": 258, "productSales": 1572.53 },
+      "prev": { "revenue": 1457.28, "salesTaxes": 177.44, "units": 16, "sessions": 274, "productSales": 1457.28 }
+    }
+  ]
+}
