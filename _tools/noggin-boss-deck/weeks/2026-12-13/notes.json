@@ -1,0 +1,107 @@
+{
+  "_week": "2026-12-07 to 2026-12-13 (Week 50). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Sales doubled to $2,584 from $1,261 (+105%), 31 orders vs 17. Sunday Dec 13 alone brought $1,002 and 12 orders.",
+    "Oversized Novelty Hats led ($1,050 vs $386, +172%). Royal L/XL rose to $245 ($56); Pink L/XL, Camo L/XL and Pink S/M sold again."
+  ],
+  "refunds_title": "Two refunds this week",
+  "refunds": [
+    "2 refunds ($261.92), a 6.45% refund rate on 31 orders: $212.37 on the Black fitted cap and $49.55 on the Red L/XL party hat."
+  ],
+  "pacing_reco": "December is $3,337 through Dec 13 and pacing to about $8.0K, almost double November's $4,141. Keep the converting hat keywords funded through Christmas.",
+  "ads_context": [
+    "Spend $957 (+57%) brought $1,275 in ad sales (+116%): ACoS 75.0% vs 103.3%.",
+    "TACoS fell to 37.0% (48.3%). Thursday was the weak day: $187 spent for $75 in ad sales."
+  ],
+  "ads_strategy": [
+    "Category keywords: $673 for $900 (74.8% ACoS), 10 orders, the most of any strategy.",
+    "Branded: $154 for $225. Competitor targets: $70, no sales. Sponsored Brands Video: $65, no sales."
+  ],
+  "bid_moves": [
+    "Raise “giant hat” exact (SP): $54 for $300, 18% ACoS.",
+    "Raise “giant baseball cap” and “huge hat” exact (SB): $34 for $450.",
+    "Cut “baseball cap” phrase: $73, 59 clicks, no sales."
+  ],
+  "coupons": [
+    "This week: 6 coupon orders.",
+    "Last week: no coupon orders."
+  ],
+  "promotions": [
+    "This week: 7 promotion orders, $136 in promotional discounts.",
+    "Last week: no promotion orders. Discounts came back as Christmas shopping picked up."
+  ],
+  "events": [
+    "Christmas: this is the last full week for gift orders to arrive by Dec 25.",
+    "After Christmas, gift searches drop fast; plan to trim category spend from Dec 22.",
+    "Keep coupons on the hats that sold this week until the gifting window closes."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise found no review records, rating trend or negative reviews for the Noggin Boss products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for Noggin Boss in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Keyword clicks convert at 2.8%, so the listing page and its reviews are where most sales are won or lost."
+  ],
+  "recommendations": [
+    [
+      "Ads",
+      "Raise bids on “giant hat” exact (SP) and “giant baseball cap” / “huge hat” exact (SB), the best returns this week.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Cut “baseball cap” phrase and “big head hat” exact/broad: $169 combined, no sales.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Pause competitor product targets ($70) and the Sponsored Brands Video campaign ($65): no sales.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Review the 9 negative-keyword candidates, starting with “noggin boss giant hat” on SB ($71, 31 clicks, no sales).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Marketing",
+      "Keep coupons running on the oversized hats through Christmas; 6 coupon orders came in this week.",
+      "Account team",
+      "Through Dec 20"
+    ],
+    [
+      "Listings",
+      "Review the 150 actionable alerts (70 critical), incl. 2 suppression alerts.",
+      "Account team",
+      "This week"
+    ],
+    [
+      "Account health",
+      "Check return reasons on the Black fitted cap ($212 refunded this week).",
+      "Account team",
+      "Next week"
+    ]
+  ],
+  "position": [
+    "December is $3,337 through Dec 13 and pacing to about $8.0K, vs $4,141 in November (first year on Amazon).",
+    "This was the best week so far: sales doubled and ACoS fell to 75%, still high but moving the right way."
+  ],
+  "next_steps": [
+    "Fund the giant-hat keywords that sell.",
+    "Cut no-sale keywords and competitor targets.",
+    "Keep Christmas coupons live.",
+    "Clear critical listing alerts."
+  ],
+  "data_ask": [
+    "Inventory sheet page (none published yet).",
+    "Product costs (COGS) in Sellerise.",
+    "Review tracking turned on in Sellerise.",
+    "Post-Christmas promotion plan."
+  ]
+}
