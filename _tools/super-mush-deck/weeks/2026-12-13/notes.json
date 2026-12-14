@@ -1,0 +1,73 @@
+{
+  "_week": "2026-12-07 to 2026-12-13 (Week 50). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Revenue was $9,654, down 3.8% on last week, while ad spend fell 33.3% to $1,624.",
+    "Sunday Dec 13 was the best day at $1,807. The 60-count line held flat ($7,279); the 28/30-count fell 15.4% and the 10-count 9.4%."
+  ],
+  "refunds_title": "Refunds stayed low",
+  "refunds": [
+    "Refunds were $128 (1.96% rate, 7 units), up from $102 (1.88%) the week before. Still low; nothing to act on."
+  ],
+  "pacing_reco": "December is 13.5% ahead of the same days last year with much lower ad spend; hold the tighter budget and keep spend on branded terms into the last shipping days.",
+  "ads_context": [
+    "Ad spend dropped 33.3% to $1,624 and ad sales fell 27.0% to $1,749, so ACoS improved to 92.8% from 101.5%.",
+    "TACoS fell to 16.8% from 24.3%, the lowest of the last 8 weeks, while revenue slipped only 3.8%."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $312 spent for $753 in sales (41.5% ACoS) and 26 orders.",
+    "Category keywords: $846 spent for $604 in sales (139.9% ACoS); spend there is down 32.2% vs last week."
+  ],
+  "bid_moves": [
+    "Cut the bid on “mushroom gummies for sleep” (exact): $92 spent for $44 in sales.",
+    "Pause the gift terms “stocking stuffers for wife/husband”: $105 spent for $40 in sales.",
+    "68 campaigns spent $381 this week with no sales: review and pause."
+  ],
+  "coupons": [
+    "This week: 9 coupon orders.",
+    "Last week: 14 coupon orders.",
+    "Subscribe & Save orders: 97 this week vs 92 last week."
+  ],
+  "promotions": [
+    "This week: 70 promotion orders, $401 in promotional discounts (vs 78 orders and $217 last week).",
+    "Discounts nearly doubled while orders fell 16.2%, so the deeper deals did not lift volume."
+  ],
+  "events": [
+    "Holiday gifting is in its last stretch; Amazon's Christmas shipping cut-off is the key date.",
+    "Post-holiday: plan January New Year wellness deals with the account team.",
+    "Priority: keep the 10-count gummies in stock (about 4.7 weeks of available stock)."
+  ],
+  "reviews_title": "Review data not available",
+  "reviews_body": [
+    "Sellerise blocked the review request for SuperMush again: review insights are switched off for AI tools in this account's Sellerise settings.",
+    "So this slide has no star rating, review count or negative-review data this week."
+  ],
+  "reviews_reco": [
+    "Turn on review insights for AI tools in Sellerise (Settings → AI Integrations → Permission Control).",
+    "Sellerise logged 3 star-rating drops and 1 negative-feedback alert (Passion 60-count, Dec 11) in 30 days: check them in Seller Central."
+  ],
+  "recommendations": [
+    ["Ads", "Cut the “mushroom gummies for sleep” exact bid ($92 for $44) and pause the two stocking-stuffer terms ($105 for $40).", "Ads team", "This week"],
+    ["Ads", "Review the 68 campaigns that spent $381 with no sales and pause those with no orders over 30 days.", "Ads team", "This week"],
+    ["Ads", "Keep branded keywords funded (41.5% ACoS, 26 orders) while category keywords run at 139.9% ACoS.", "Ads team", "Ongoing"],
+    ["Ads", "Add “supermush lions mane” and the women's passion gummy searches as exact keywords; they converted from phrase match.", "Ads team", "This week"],
+    ["Promotions", "Review the deals: discounts rose to $401 from $217 while promotion orders fell to 70 from 78.", "Account team", "This week"],
+    ["Inventory", "Plan a 10-count replenishment (about 4.7 weeks of stock) and restock Dr. G Daily Greens, which is out of stock.", "Account team", "By Dec 21"],
+    ["Account health", "Work the 27 critical Sellerise alerts, starting with 18 Buy Box losses and 7 hijacker alerts.", "Account team", "This week"],
+    ["Data", "Switch on Sellerise review and Search Query Performance access for AI tools so both slides fill in.", "Account team", "Next week"]
+  ],
+  "position": [
+    "December to date is $17,394 through Dec 13, up 13.5% on the same days last year ($15,326).",
+    "At this pace December lands near $41.5K, above November's $39.3K and last December's $36.1K."
+  ],
+  "next_steps": [
+    "Cut no-sale and high-ACoS category spend.",
+    "Harvest converting searches into exact keywords.",
+    "Replenish 10-count and Dr. G Greens.",
+    "Clear the Buy Box and hijacker alerts."
+  ],
+  "data_ask": [
+    "Sellerise access for reviews and Search Query Performance (both blocked this week).",
+    "January deal and coupon plan.",
+    "Inbound plan for the 10-count gummies."
+  ]
+}
