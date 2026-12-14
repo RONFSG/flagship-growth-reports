@@ -1,0 +1,211 @@
+{
+  "_source": "Flagship MCP (brand \"Rationale Brewing\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "week": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "prevWeek": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "current": {
+    "revenue": 4282.05,
+    "productSales": 4282.05,
+    "salesTaxes": 0,
+    "units": 264,
+    "ppcSpend": 831.56,
+    "ppcSales": 1132.48,
+    "ppcClicks": 299,
+    "ppcImpressions": 73744,
+    "ppcOrders": 59
+  },
+  "prev": {
+    "revenue": 6234.96,
+    "productSales": 6234.96,
+    "salesTaxes": 0,
+    "units": 484,
+    "ppcSpend": 1088.29,
+    "ppcSales": 1798.81,
+    "ppcClicks": 401,
+    "ppcImpressions": 86440,
+    "ppcOrders": 113
+  },
+  "daily": [
+    {
+      "date": "2026-12-06",
+      "revenue": 545.17,
+      "salesTaxes": 0,
+      "productSales": 545.17
+    },
+    {
+      "date": "2026-12-07",
+      "revenue": 447.23,
+      "salesTaxes": 0,
+      "productSales": 447.23
+    },
+    {
+      "date": "2026-12-08",
+      "revenue": 391.62,
+      "salesTaxes": 0,
+      "productSales": 391.62
+    },
+    {
+      "date": "2026-12-09",
+      "revenue": 550.16,
+      "salesTaxes": 0,
+      "productSales": 550.16
+    },
+    {
+      "date": "2026-12-10",
+      "revenue": 448.47,
+      "salesTaxes": 0,
+      "productSales": 448.47
+    },
+    {
+      "date": "2026-12-11",
+      "revenue": 1060.66,
+      "salesTaxes": 0,
+      "productSales": 1060.66
+    },
+    {
+      "date": "2026-12-12",
+      "revenue": 838.74,
+      "salesTaxes": 0,
+      "productSales": 838.74
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0F9HRTK2M",
+      "title": "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans",
+      "cur": {
+        "productSales": 2029.3,
+        "revenue": 2029.3,
+        "salesTaxes": 0,
+        "units": 70,
+        "sessions": 376
+      },
+      "prev": {
+        "productSales": 3113.09,
+        "revenue": 3113.09,
+        "salesTaxes": 0,
+        "units": 151,
+        "sessions": 485
+      }
+    },
+    {
+      "asin": "B0B7P1FXTZ",
+      "title": "RationAle Non-Alcoholic Mexican Cerveza Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 939.55,
+        "revenue": 939.55,
+        "salesTaxes": 0,
+        "units": 92,
+        "sessions": 226
+      },
+      "prev": {
+        "productSales": 1370.04,
+        "revenue": 1370.04,
+        "salesTaxes": 0,
+        "units": 140,
+        "sessions": 371
+      }
+    },
+    {
+      "asin": "B0B7NWRNXF",
+      "title": "RationAle Non-Alcoholic Hazy IPA Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 492.8,
+        "revenue": 492.8,
+        "salesTaxes": 0,
+        "units": 45,
+        "sessions": 253
+      },
+      "prev": {
+        "productSales": 1280.87,
+        "revenue": 1280.87,
+        "salesTaxes": 0,
+        "units": 151,
+        "sessions": 363
+      }
+    },
+    {
+      "asin": "B0B7NX8KDR",
+      "title": "RationAle Non-Alcoholic West Coast IPA Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 304.21,
+        "revenue": 304.21,
+        "salesTaxes": 0,
+        "units": 27,
+        "sessions": 78
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0
+      }
+    },
+    {
+      "asin": "B0DQX8JHSF",
+      "title": "RationAle Non-Alcoholic Kolsch Style Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 299.8,
+        "revenue": 299.8,
+        "salesTaxes": 0,
+        "units": 20,
+        "sessions": 114
+      },
+      "prev": {
+        "productSales": 536.53,
+        "revenue": 536.53,
+        "salesTaxes": 0,
+        "units": 47,
+        "sessions": 155
+      }
+    },
+    {
+      "asin": "B0GYV1MSTY",
+      "title": "RationAle Non-Alcoholic Mexican Lager Craft Beer-12 Pack 19.2oz Tallboy Can",
+      "cur": {
+        "productSales": 209.93,
+        "revenue": 209.93,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 42
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 0
+      }
+    },
+    {
+      "asin": "B0FTBSQP28",
+      "title": "Rationale Non-Alcoholic Cherry Blossom Japanese Style - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 85.36,
+        "revenue": 85.36,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 60
+      },
+      "prev": {
+        "productSales": 82,
+        "revenue": 82,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 30
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** RationAle Brewing finished the week strong, with Fri Dec 11 the peak day at $1,060 followed by Sat Dec 12 at $838. The Mexican Cerveza 6-Pack converted at 40.7% (+7.9%), and the West Coast IPA 6-Pack added $304 on 27 units at a 34.6% CVR. Total sales were $4,282 on 264 units.",
+    "**Metrics to Watch \u2014** Total sales eased 31.3% from $6,234, primarily driven by the tough comparison against the prior week's Cyber Monday (Nov 30) surge, alongside a controlled reduction in ad spend to $831 from $1,088 that brought PPC revenue to $1,132 (-37.0%). Organic revenue held at $3,149 (-29.0%). The Variety Pack eased to $2,029 (-34.8%) as its CVR moved to 18.6% (-40.2%), and the Hazy IPA 6-Pack to $492 (-61.5%). We are focusing on the Variety Pack as a holiday gift option to restore volume.",
+    "**Ad Spend Efficiency \u2014** ROAS was 1.36x (prior 1.65x) with a 73.4% ACOS and TACoS at 19.4% (prior 17.45%). Spend was already trimmed to $831 as demand normalized after Cyber Monday, and we are continuing to rebalance it toward the best-converting terms. A 19.73% ad conversion rate and 0.41% ad CTR show the traffic we buy is still high quality.",
+    "**Actions This Week \u2014** We will launch gifting-focused campaigns for the Variety Pack to lift its 18.6% CVR and rebuild volume. We will cut bids on low-ROAS terms to bring ACOS below 73.4%. We will also shift budget to the Mexican Cerveza and West Coast IPA 6-Packs, which convert at 40.7% and 34.6%."
+  ]
+}
