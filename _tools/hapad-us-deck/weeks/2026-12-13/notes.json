@@ -1,0 +1,76 @@
+{
+ "_week": "2026-12-07 to 2026-12-13 (Week 50). Written fresh from this week's deck_data.json and extra.json.",
+ "week_story": [
+  "Revenue dipped 2.9% to $16,971; units fell 10.2% to 1,070 and orders 6.4% to 875.",
+  "Coupon orders went from 282 last week to none this week, which lines up with the drop in units.",
+  "Thursday (Dec 10) was the best day at $2,773; Saturday ($1,609) and Sunday ($2,022) were the slowest.",
+  "Metatarsal Pads held at $9,036 (53% of sales); Heel Lifts 2.5\" rose 48%, Morton's Neuroma Pads 35% and the Posting Heel Wedge 24%."
+ ],
+ "refunds_title": "Refund rate up to 9.0%",
+ "refunds": [
+  "Refund money was $1,044 vs $933 last week; the refund rate rose to 9.03% from 6.84% while orders fell."
+ ],
+ "pacing_reco": "December is $30,225 through Dec 13 ($2,325 a day), pacing to about $72.1K vs $81,766 in November. The same 13 days last year were $18,774, so December is up about 61% so far.",
+ "ads_context": [
+  "Ad spend rose 19% to $3,216 and ad sales rose 37% to $6,313, so ACoS improved to 51.0% (from 58.3%) but TACoS rose to 19.0% (from 15.4%).",
+  "Sponsored Products ran at 49.2% ACoS on $1,757; Sponsored Brands video spent $739 for $1,283 (57.6%) and Sponsored Display $118 for $119."
+ ],
+ "ads_strategy": [
+  "Branded keywords returned $3,349 on $1,360 (40.6% ACoS) and brought 149 orders.",
+  "Category keywords cost $1,069 for $1,848 (57.9%); auto ran at 69.0% on $638; competitor and remarketing both spent more than they sold."
+ ],
+ "bid_moves": [
+  "Lower the Small 6-pack SB video: $364 for $509 (71.6% ACoS).",
+  "Cut SB “metatarsal pad” exact ($144 for $110) and SB “metatarsal hapad” phrase ($85 for $20).",
+  "Scale the Morton's Neuroma SB video: $71 brought $289 (24.6% ACoS, 17 orders).",
+  "36 campaigns spent $161 with no sales; pause or negate them."
+ ],
+ "coupons": [
+  "This week: no coupon orders, down from 282 last week.",
+  "Decide whether to restart a coupon on the Metatarsal Pad 6-packs for the last holiday shopping days."
+ ],
+ "promotions": [
+  "This week: 162 promotion orders and $341 in promotional discounts (vs 107 orders and $784 last week).",
+  "More promotion orders for less than half the discount; keep the offers that are driving these."
+ ],
+ "events": [
+  "No sales event this week; December is running 61% ahead of last year to date.",
+  "Next: holiday shipping cut-offs and the post-Christmas gift-card week; keep ads funded on branded terms.",
+  "Watch Scaphoid Pads stock (about 4 weeks available, 302 inbound)."
+ ],
+ "reviews_title": "No review data in Sellerise",
+ "reviews_body": [
+  "Sellerise returned no review records, rating trend or negative reviews for the 110 Hapad US products over the last 90 days.",
+  "That means the review tracker isn't pulling for this account, not that there were no reviews."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for Hapad US in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show ratings.",
+  "With the refund rate at 9.03%, read the newest 1–3 star reviews on the top Metatarsal Pads first."
+ ],
+ "recommendations": [
+  ["Ads", "Lower the Small 6-pack SB video bid: $364 for $509 at 71.6% ACoS.", "Ads team", "This week"],
+  ["Ads", "Cut SB “metatarsal pad” exact ($144 for $110) and SB “metatarsal hapad” phrase ($85 for $20).", "Ads team", "This week"],
+  ["Ads", "Move budget to the Morton's Neuroma SB video (24.6% ACoS) and the Long. Arch exact target ($24 for $142).", "Ads team", "This week"],
+  ["Ads", "Pause or negate the 36 no-sale campaigns ($161 spent); review auto targeting at 69.0% ACoS.", "Ads team", "This week"],
+  ["Search terms", "Add exact keywords for “hapad metatarsal pads mens” ($17 for $109) and “hapad metatarsal pads women” ($12 for $97).", "Ads team", "This week"],
+  ["Promotions", "Decide on a coupon for the Metatarsal Pad 6-packs: coupon orders fell from 282 to none and units fell 10%.", "Account team", "By Dec 16"],
+  ["Refunds", "Check return reasons: the refund rate rose to 9.03% from 6.84%.", "Account team", "This week"],
+  ["Inventory", "Confirm the Scaphoid Pads inbound (302 units); about 4 weeks available.", "Account team", "By Dec 18"]
+ ],
+ "position": [
+  "December is up about 61% on last year to date and pacing to about $72.1K.",
+  "This week slipped 2.9% to $16,971 with no coupons running; ads got more efficient (ACoS 51.0%) but took a bigger share of sales (TACoS 19.0%)."
+ ],
+ "next_steps": [
+  "Trim high-ACoS SB video and exact targets.",
+  "Scale Morton's Neuroma and Long. Arch winners.",
+  "Decide on a holiday coupon.",
+  "Review the rise in refunds."
+ ],
+ "data_ask": [
+  "Coupon and promotion plan for the rest of December.",
+  "Scaphoid Pads inbound ETA.",
+  "Review tracking turned on in Sellerise.",
+  "Search Query Performance for the Medium 6-pack (none for this week)."
+ ]
+}
