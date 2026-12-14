@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"Hapad\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "_source": "Flagship MCP. Sales: amazon_get_sales_summary. Ads: amazon_get_ads_summary (SP 7d + SB/SD 14d). Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -13,10 +13,10 @@
     "productSales": 16320.91,
     "salesTaxes": 0,
     "units": 1046,
-    "ppcSpend": 3116.61,
-    "ppcSales": 5982.45,
-    "ppcClicks": 1861,
-    "ppcImpressions": 226067,
+    "ppcSpend": 3123.5,
+    "ppcSales": 6280.0,
+    "ppcClicks": 1863,
+    "ppcImpressions": 227721,
     "ppcOrders": 298
   },
   "prev": {
