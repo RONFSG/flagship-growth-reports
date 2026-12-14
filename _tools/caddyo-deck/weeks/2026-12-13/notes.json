@@ -1,0 +1,73 @@
+{
+ "_week": "2026-12-07 to 2026-12-13 (Week 50). Written fresh from this week's numbers.",
+ "week_story": [
+  "Sales dipped 2% to $3,459 on 107 units (114) and 91 orders (101).",
+  "Sunday Dec 13 was the best day at $761; Tuesday Dec 8 was the low at $252.",
+  "iCube Wrapsulator Regular nearly tripled to $289 (from $98) and Slim rose 21% to $442. Blue fell 10% to $819, Black 7% to $699, totes 17% to $440."
+ ],
+ "refunds_title": "Refunds down, payout down",
+ "refunds": [
+  "Refunds were $64 (3 units, 3.3% rate) vs $104 (5 units, 4.95%) last week.",
+  "Net payout fell 24% to $360 (10.4% margin vs 13.5%); monthly storage fees landed this week."
+ ],
+ "pacing_reco": "December is at $5,909 through Dec 13 ($455 a day), pacing to about $14.1K vs November's $11,478 and $2,589 last December. Keep spend steady and move budget to the winners.",
+ "ads_context": [
+  "Ad spend fell 10% to $849; ad sales fell only 3% to $1,706.",
+  "ACoS improved to 49.8% from 53.4%; TACoS to 24.6% from 26.7%. Ads drove 49% of sales."
+ ],
+ "ads_strategy": [
+  "Auto: $313 for $949, 24 orders (32.9% ACoS). Category keywords: $357 for $568, 18 orders (62.8%).",
+  "Branded keywords: $146 for $129 (113.6%). Competitor: $12, no sales."
+ ],
+ "bid_moves": [
+  "Lower the SB branded broad (wine totes): $123 for $100 (122.7% ACoS).",
+  "Raise the SB “freezable can coolers koozies” exact: $24 for $145, 5 orders.",
+  "Scale the Regular “can cooler” exact (“freezer koozies for cans”): $19 for $87 (22.2%).",
+  "Pause the 13 no-sale campaigns ($146), led by Black “koozies” exact ($28)."
+ ],
+ "coupons": [
+  "This week: 0 coupon orders (0 last week)."
+ ],
+ "promotions": [
+  "This week: 22 promotion orders and $121 in discounts (vs 21 orders and $124 last week)."
+ ],
+ "events": [
+  "Last full shipping week before Christmas: gift demand peaks now.",
+  "Leather wine tote has 1 unit left and the nylon tote 0, with nothing inbound.",
+  "Sellerise flagged a lost Buy Box on the nylon wine tote (Dec 12)."
+ ],
+ "reviews_title": "Few review signals",
+ "reviews_body": [
+  "Listing ratings: 4.1 (sleeve family), 3.5 (Regular family), 4.6 (nylon wine tote family).",
+  "No reviews dated in the last 90 days."
+ ],
+ "reviews_reco": [
+  "Request reviews on December orders.",
+  "Fix the Regular family listing: 3.5 stars is the lowest rating."
+ ],
+ "recommendations": [
+  ["Inventory", "Restock the leather (1 unit) and nylon (0) wine totes; fix the nylon tote's lost Buy Box.", "Account team", "This week"],
+  ["Ads", "Lower the SB branded broad bid ($123 for $100, 122.7% ACoS).", "Ads team", "Today"],
+  ["Ads", "Pause the 13 no-sale campaigns ($146).", "Ads team", "Today"],
+  ["Ads", "Raise “freezable can coolers koozies” SB exact ($24 for $145).", "Ads team", "This week"],
+  ["Ads", "Add “ice koozie” and “can cooler sleeve insulated” as exact (2 orders each).", "Ads team", "This week"],
+  ["Ads", "Trim the “wine bag” phrase ($44 for $50, 87.1% ACoS).", "Ads team", "This week"],
+  ["Inventory", "Watch Black Regular cover: 6 weeks available, 96 inbound.", "Account team", "This week"]
+ ],
+ "position": [
+  "Sales held at $3,459 (-2%); December is pacing to about $14.1K.",
+  "ACoS improved to 49.8% and TACoS to 24.6%; payout $360."
+ ],
+ "next_steps": [
+  "Restock the wine totes.",
+  "Pause no-sale campaigns.",
+  "Cut SB branded broad bids.",
+  "Harvest winning search terms."
+ ],
+ "data_ask": [
+  "Inventory sheet with a readable date.",
+  "Wine tote inbound plan.",
+  "COGS per item in Sellerise.",
+  "Review tracking for all ASINs."
+ ]
+}
