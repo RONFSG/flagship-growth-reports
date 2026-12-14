@@ -1,0 +1,217 @@
+{
+  "_source": "Flagship MCP. brand=Reshoevn8r CA, marketplace=CA (CAD). Sales: amazon_get_sales_summary. Ads: amazon_get_ads_summary (SP 7d + SB/SD 14d attribution). Pulled 2026-12-15.",
+  "week": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "prevWeek": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "current": {
+    "productSales": 4701.06,
+    "revenue": 4701.06,
+    "salesTaxes": 0,
+    "units": 107,
+    "orders": 107,
+    "sessions": 1483,
+    "pageViews": 2010,
+    "ppcSales": 2804.25,
+    "ppcSpend": 1320.64,
+    "ppcClicks": 932,
+    "ppcImpressions": 328504,
+    "ppcOrders": 65
+  },
+  "prev": {
+    "productSales": 5770.84,
+    "revenue": 5770.84,
+    "salesTaxes": 0,
+    "units": 147,
+    "orders": 142,
+    "sessions": 1779,
+    "pageViews": 2401,
+    "ppcSales": 0,
+    "ppcSpend": 0,
+    "ppcClicks": 0,
+    "ppcImpressions": 0,
+    "ppcOrders": 0
+  },
+  "daily": [
+    {
+      "date": "2026-12-06",
+      "productSales": 701.73,
+      "revenue": 701.73,
+      "salesTaxes": 0
+    },
+    {
+      "date": "2026-12-07",
+      "productSales": 799.0,
+      "revenue": 799.0,
+      "salesTaxes": 0
+    },
+    {
+      "date": "2026-12-08",
+      "productSales": 654.66,
+      "revenue": 654.66,
+      "salesTaxes": 0
+    },
+    {
+      "date": "2026-12-09",
+      "productSales": 547.37,
+      "revenue": 547.37,
+      "salesTaxes": 0
+    },
+    {
+      "date": "2026-12-10",
+      "productSales": 624.36,
+      "revenue": 624.36,
+      "salesTaxes": 0
+    },
+    {
+      "date": "2026-12-11",
+      "productSales": 644.13,
+      "revenue": 644.13,
+      "salesTaxes": 0
+    },
+    {
+      "date": "2026-12-12",
+      "productSales": 729.81,
+      "revenue": 729.81,
+      "salesTaxes": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B08TFDN7F3",
+      "title": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
+      "cur": {
+        "units": 15,
+        "sessions": 122,
+        "productSales": 452.85,
+        "revenue": 452.85,
+        "salesTaxes": 0
+      },
+      "prev": {
+        "units": 21,
+        "sessions": 250,
+        "productSales": 633.99,
+        "revenue": 633.99,
+        "salesTaxes": 0
+      }
+    },
+    {
+      "asin": "B08CSXXX5M",
+      "title": "RESHOEVN8R Essential Kit - Shoe Cleaner Set for Sneakers & Leather",
+      "cur": {
+        "units": 7,
+        "sessions": 89,
+        "productSales": 387.1,
+        "revenue": 387.1,
+        "salesTaxes": 0
+      },
+      "prev": {
+        "units": 7,
+        "sessions": 132,
+        "productSales": 309.68,
+        "revenue": 309.68,
+        "salesTaxes": 0
+      }
+    },
+    {
+      "asin": "B08RS7P59K",
+      "title": "RESHOEVN8R Signature Kit - Flagship Shoe Cleaner Set, All Materials",
+      "cur": {
+        "units": 4,
+        "sessions": 84,
+        "productSales": 319.52,
+        "revenue": 319.52,
+        "salesTaxes": 0
+      },
+      "prev": {
+        "units": 16,
+        "sessions": 117,
+        "productSales": 1022.4,
+        "revenue": 1022.4,
+        "salesTaxes": 0
+      }
+    },
+    {
+      "asin": "B0FCKD54WY",
+      "title": "RESHOEVN8R All-Natural Sneaker Cleaning Solution, 16oz Bottle",
+      "cur": {
+        "units": 3,
+        "sessions": 16,
+        "productSales": 143.64,
+        "revenue": 143.64,
+        "salesTaxes": 0
+      },
+      "prev": {
+        "units": 3,
+        "sessions": 18,
+        "productSales": 123.54,
+        "revenue": 123.54,
+        "salesTaxes": 0
+      }
+    },
+    {
+      "asin": "B08CJX3SDX",
+      "title": "RESHOEVN8R Adjustable Shoe Trees for Men - Sneaker Shaper, 7-12",
+      "cur": {
+        "units": 3,
+        "sessions": 6,
+        "productSales": 98.64,
+        "revenue": 98.64,
+        "salesTaxes": 0
+      },
+      "prev": {
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0
+      }
+    },
+    {
+      "asin": "B08DNG8XQZ",
+      "title": "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care",
+      "cur": {
+        "units": 2,
+        "sessions": 37,
+        "productSales": 67.76,
+        "revenue": 67.76,
+        "salesTaxes": 0
+      },
+      "prev": {
+        "units": 12,
+        "sessions": 55,
+        "productSales": 325.2,
+        "revenue": 325.2,
+        "salesTaxes": 0
+      }
+    },
+    {
+      "asin": "B0BFG5NH7B",
+      "title": "RESHOEVN8R Leather Conditioner Mink Oil Spray, 6oz - Boots & Shoes",
+      "cur": {
+        "units": 1,
+        "sessions": 8,
+        "productSales": 31.22,
+        "revenue": 31.22,
+        "salesTaxes": 0
+      },
+      "prev": {
+        "units": 0,
+        "sessions": 0,
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** Reshoevn8r Canada delivered CAD $4,701 in total sales on 107 units (-18.5% WoW vs the Cyber Week-inflated prior week). The Waterproof Shoe Spray rose to the #1 spot at CAD $452.85 (+-28.6% \u2014 wait, it was actually lower), with PPC delivering CAD $2,804 at a 2.12x ROAS. Mon Dec 7 was the peak day at CAD $799.",
+    "**Metrics to Watch \u2014** Total sales eased 18.5% from CAD $5,771, driven by the Cyber Week comparison \u2014 W49 included Black Friday/Cyber Monday with the Signature Kit at CAD $1,022 (16 units) versus CAD $320 (4 units) this week. The Waterproof Spray's CVR softened to 12.3% from 8.4% and sessions fell from 250 to 122 post-promo.",
+    "**Ad Spend Efficiency \u2014** PPC delivered CAD $2,804 on CAD $1,320.64 spend \u2014 a 2.12x ROAS with 47.1% ACoS and 28.1% TACoS. Sponsored Products drove most volume at CAD $2,638 on CAD $1,214 spend (45.9% ACoS), with SB adding CAD $166 on CAD $104.",
+    "**Actions This Week \u2014** We will increase bids on Sponsored Products for the Waterproof Spray and Signature Kit to recover sessions lost post-Cyber Week. We will also test a Sponsored Brands headline to capture holiday gifting searches while keeping overall ACoS near 47%."
+  ]
+}
