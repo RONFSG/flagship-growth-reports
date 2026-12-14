@@ -1,0 +1,410 @@
+{
+ "_source": "Sellerise MCP, account Heavenly Bodies Studio, marketplace US, pulled 2026-12-14 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 11908.48,
+   "units": 199,
+   "orders": 185,
+   "impressions": 200450,
+   "clicks": 705,
+   "refundUnits": 10,
+   "refundRate": 5.41,
+   "spend": 503.94,
+   "adSales": 1461.0,
+   "acos": 34.49,
+   "tacos": 4.23
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 11715.99,
+   "units": 192,
+   "orders": 180,
+   "impressions": 139691,
+   "clicks": 598,
+   "refundUnits": 5,
+   "refundRate": 2.78,
+   "spend": 412.48,
+   "adSales": 1709.2,
+   "acos": 24.13,
+   "tacos": 3.52
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 13259.66,
+   "units": 216,
+   "orders": 208,
+   "impressions": 164316,
+   "clicks": 769,
+   "refundUnits": 6,
+   "refundRate": 2.88,
+   "spend": 500.08,
+   "adSales": 1813.0,
+   "acos": 27.58,
+   "tacos": 3.77
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 14936.58,
+   "units": 249,
+   "orders": 240,
+   "impressions": 221368,
+   "clicks": 905,
+   "refundUnits": 11,
+   "refundRate": 4.58,
+   "spend": 550.59,
+   "adSales": 1898.7,
+   "acos": 29.0,
+   "tacos": 3.69,
+   "net": 8608.79,
+   "refunds": 528.57,
+   "adOrders": 29,
+   "cpc": 0.61,
+   "cvr": 3.2
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-13",
+  "days": 13,
+  "revenue": 26173.51,
+  "units": 432,
+  "orders": 416,
+  "spend": 985.57,
+  "adSales": 3620.7,
+  "acos": 27.22,
+  "tacos": 3.77,
+  "refundRate": 3.13
+ },
+ "mtdLY": {
+  "revenue": 0,
+  "units": 0,
+  "orders": 0,
+  "spend": 0
+ },
+ "daily": [
+  [
+   "2026-11-30",
+   2097.01,
+   63.23,
+   264,
+   31,
+   4
+  ],
+  [
+   "2026-12-01",
+   1701.06,
+   70.28,
+   247,
+   27,
+   4
+  ],
+  [
+   "2026-12-02",
+   1272.52,
+   69.13,
+   247,
+   18,
+   4
+  ],
+  [
+   "2026-12-03",
+   1840.9,
+   75.65,
+   272,
+   30,
+   5
+  ],
+  [
+   "2026-12-04",
+   1722.84,
+   73.66,
+   162,
+   28,
+   2
+  ],
+  [
+   "2026-12-05",
+   2569.01,
+   70.21,
+   302,
+   40,
+   5
+  ],
+  [
+   "2026-12-06",
+   2056.32,
+   77.92,
+   319,
+   34,
+   5
+  ],
+  [
+   "2026-12-07",
+   1764.11,
+   76.08,
+   237,
+   29,
+   4
+  ],
+  [
+   "2026-12-08",
+   2032.47,
+   71.93,
+   189.1,
+   33,
+   3
+  ],
+  [
+   "2026-12-09",
+   3083.5,
+   79.5,
+   265,
+   47,
+   5
+  ],
+  [
+   "2026-12-10",
+   2236.17,
+   81.13,
+   441.4,
+   36,
+   6
+  ],
+  [
+   "2026-12-11",
+   1648.32,
+   80.49,
+   205.3,
+   25,
+   3
+  ],
+  [
+   "2026-12-12",
+   1593.33,
+   77.24,
+   105.3,
+   27,
+   1
+  ],
+  [
+   "2026-12-13",
+   2578.68,
+   84.22,
+   455.6,
+   43,
+   7
+  ]
+ ],
+ "searchTerms": {
+  "total": 105,
+  "winners": 0,
+  "harvest": 0,
+  "negative": 2,
+  "noPurchase": 5,
+  "rows": [
+   [
+    "heavenly bodies tarot",
+    "SB",
+    438,
+    19,
+    1,
+    32.27,
+    105.3
+   ],
+   [
+    "heavenly bodies tarot deck",
+    "SB",
+    497,
+    6,
+    1,
+    3.7,
+    105.3
+   ],
+   [
+    "heavenly bodies book",
+    "SP",
+    891,
+    11,
+    0,
+    4.82,
+    0
+   ],
+   [
+    "heavenly bodies",
+    "SP",
+    622,
+    9,
+    0,
+    10.69,
+    0
+   ],
+   [
+    "heavenly bodies tarot",
+    "SP",
+    220,
+    5,
+    0,
+    3.73,
+    0
+   ],
+   [
+    "heavenly bodies tarot deck",
+    "SP",
+    32,
+    4,
+    0,
+    1.83,
+    0
+   ],
+   [
+    "heavenly bodies astrology deck",
+    "SB",
+    68,
+    3,
+    0,
+    0.49,
+    0
+   ]
+  ],
+  "category": [
+   [
+    "tarot cards",
+    "SP",
+    22656,
+    67,
+    1,
+    30.43,
+    55
+   ],
+   [
+    "tarot deck",
+    "SP",
+    17943,
+    50,
+    1,
+    23.23,
+    45
+   ],
+   [
+    "astrology deck",
+    "SP",
+    91,
+    5,
+    1,
+    3.91,
+    45
+   ],
+   [
+    "heavenly astrology deck",
+    "SP",
+    2,
+    1,
+    1,
+    0.06,
+    45
+   ],
+   [
+    "tarot decks",
+    "SP",
+    2074,
+    13,
+    0,
+    5.68,
+    0
+   ]
+  ]
+ },
+ "targets": {
+  "total": 93,
+  "winners": 7,
+  "needsAttention": 16,
+  "highAcos": 1,
+  "noSales": 3,
+  "lowCtr": 9,
+  "rows": [
+   [
+    "tarot cards",
+    "Exact",
+    "Category",
+    32.32,
+    55,
+    58.76,
+    73,
+    1
+   ],
+   [
+    "astrology",
+    "Phrase",
+    "Category",
+    34.78,
+    0,
+    null,
+    56,
+    0
+   ],
+   [
+    "tarot deck",
+    "Exact",
+    "Category",
+    28.63,
+    0,
+    null,
+    57,
+    0
+   ],
+   [
+    "tarot cards for beginners",
+    "Phrase",
+    "Category",
+    13.78,
+    0,
+    null,
+    11,
+    0
+   ],
+   [
+    "heavenly bodies",
+    "Exact",
+    "Brand",
+    9.94,
+    0,
+    null,
+    8,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "periodReviews": 0,
+  "negative": 0,
+  "note": "No reviews dated in the last 90 days; current listing ratings shown",
+  "ratings": [
+   [
+    "B0HB125M7H",
+    4.9
+   ],
+   [
+    "B0HB19P39M",
+    4.3
+   ],
+   [
+    "B0HB6KJXPX",
+    5
+   ]
+  ]
+ },
+ "alerts": {
+  "total": 21,
+  "actionable": 1,
+  "critical": 1,
+  "warning": 0,
+  "byType": {
+   "Listing price": 12,
+   "Title": 5,
+   "Reimbursable units": 2,
+   "Dimensions": 1,
+   "Rating star gain": 1
+  }
+ }
+}
