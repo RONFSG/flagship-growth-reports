@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"Noggin Boss\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "_source": "Sellerise (7d SP attribution). Sales: account_metrics. Ads: account_metrics ppc block. Products: get_products salesProfitSummaryByAsin. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -13,10 +13,10 @@
     "productSales": 1504.8,
     "salesTaxes": 0,
     "units": 20,
-    "ppcSpend": 928.54,
-    "ppcSales": 824.89,
-    "ppcClicks": 634,
-    "ppcImpressions": 54825,
+    "ppcSpend": 984.7,
+    "ppcSales": 899.88,
+    "ppcClicks": 671,
+    "ppcImpressions": 55867,
     "ppcOrders": 11
   },
   "prev": {
@@ -221,9 +221,9 @@
     }
   ],
   "insights": [
-    "**Weekly Highlights —** Noggin Boss grew total sales to $1,504 (+8.1% WoW), led by organic revenue rising to $679 (+20.9% WoW). The Blank Fitted Baseball Cap - Black led at $374 (+4.2%) on sessions up to 171 (+55.5%), the Red Crazy Party Hat rose to $224 (+25.0%), and the Royal Oversized Blank Hat grew to $149 (+42.9%). Wed Dec 9 was the peak day at $449.",
-    "**Metrics to Watch —** Ad spend rose to $928 (prior $517) while PPC revenue held flat at $824 (-0.6%), so the extra spend drove traffic rather than ad orders. The Blank Fitted Cap's CVR eased to 2.9% (-46.4%) even as its sessions climbed 55.5%. The good news is that organic grew 20.9%, showing the added visibility is lifting the brand overall. We are refocusing spend on converting terms to turn that traffic into orders.",
-    "**Ad Spend Efficiency —** ROAS was 0.89x (prior 1.60x) with 112.6% ACOS and TACoS at 61.7% (prior 37.18%). Spend was raised to build visibility, and ad CTR was a healthy 1.16%, but ad conversion was 1.74%. We are trimming spend on terms that drew clicks without orders while keeping the traffic that supports organic growth.",
-    "**Actions This Week —** We will bring ad spend back toward the prior $517 level and pause non-converting search terms to get ACOS below 112.6%. We will shift budget to the Pink Oversized Hat (14.3% CVR) and the Red Crazy Party Hat ($224, +25.0%). We will also target the Blank Fitted Cap's CVR back above 2.9% by focusing its ads on exact-match team and blank-cap terms."
+    "**Weekly Highlights \u2014** Noggin Boss grew total sales to $1,504 (+8.1% WoW), led by organic revenue rising to $679 (+20.9% WoW). The Blank Fitted Baseball Cap - Black led at $374 (+4.2%) on sessions up to 171 (+55.5%), the Red Crazy Party Hat rose to $224 (+25.0%), and the Royal Oversized Blank Hat grew to $149 (+42.9%). Wed Dec 9 was the peak day at $449.",
+    "**Metrics to Watch \u2014** Ad spend rose to $928 (prior $517) while PPC revenue held flat at $824 (-0.6%), so the extra spend drove traffic rather than ad orders. The Blank Fitted Cap's CVR eased to 2.9% (-46.4%) even as its sessions climbed 55.5%. The good news is that organic grew 20.9%, showing the added visibility is lifting the brand overall. We are refocusing spend on converting terms to turn that traffic into orders.",
+    "**Ad Spend Efficiency \u2014** ROAS was 0.89x (prior 1.60x) with 112.6% ACOS and TACoS at 61.7% (prior 37.18%). Spend was raised to build visibility, and ad CTR was a healthy 1.16%, but ad conversion was 1.74%. We are trimming spend on terms that drew clicks without orders while keeping the traffic that supports organic growth.",
+    "**Actions This Week \u2014** We will bring ad spend back toward the prior $517 level and pause non-converting search terms to get ACOS below 112.6%. We will shift budget to the Pink Oversized Hat (14.3% CVR) and the Red Crazy Party Hat ($224, +25.0%). We will also target the Blank Fitted Cap's CVR back above 2.9% by focusing its ads on exact-match team and blank-cap terms."
   ]
 }

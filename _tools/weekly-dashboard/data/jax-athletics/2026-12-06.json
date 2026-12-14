@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"Jax Athletics\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "_source": "Sellerise (7d SP attribution). Sales: account_metrics. Ads: account_metrics ppc block. Products: get_products salesProfitSummaryByAsin. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -13,10 +13,10 @@
     "productSales": 9102.42,
     "salesTaxes": 0,
     "units": 211,
-    "ppcSpend": 1895.55,
-    "ppcSales": 4067.26,
-    "ppcClicks": 1943,
-    "ppcImpressions": 317306,
+    "ppcSpend": 1898.3,
+    "ppcSales": 4732.26,
+    "ppcClicks": 1946,
+    "ppcImpressions": 316517,
     "ppcOrders": 92
   },
   "prev": {

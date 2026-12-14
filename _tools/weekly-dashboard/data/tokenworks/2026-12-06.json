@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"TokenWorks\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "_source": "Sellerise (7d SP attribution). Sales: account_metrics. Ads: account_metrics ppc block. Products: get_products salesProfitSummaryByAsin. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -16,7 +16,7 @@
     "ppcSpend": 438.59,
     "ppcSales": 3910.25,
     "ppcClicks": 91,
-    "ppcImpressions": 20729,
+    "ppcImpressions": 20692,
     "ppcOrders": 4
   },
   "prev": {
@@ -77,7 +77,7 @@
   "products": [
     {
       "asin": "B01N1373F6",
-      "title": "AgeVisor Mini Countertop ID Scanner � Fast & Reliable Age Verification, Compact Design, for Bars, Retail, Nightclubs, and Liquor Stores � Scans Driver�s Licenses, State IDs, & Optional Passports",
+      "title": "AgeVisor Mini Countertop ID Scanner \ufffd Fast & Reliable Age Verification, Compact Design, for Bars, Retail, Nightclubs, and Liquor Stores \ufffd Scans Driver\ufffds Licenses, State IDs, & Optional Passports",
       "cur": {
         "productSales": 6135,
         "revenue": 6135,
@@ -95,7 +95,7 @@
     },
     {
       "asin": "B01N21V0IA",
-      "title": "IDVisor Smart V2 ID Scanner - Drivers License and Passport Age Verification & Customer Management + Charger Cradle, Hand Strap & More.…",
+      "title": "IDVisor Smart V2 ID Scanner - Drivers License and Passport Age Verification & Customer Management + Charger Cradle, Hand Strap & More.\u2026",
       "cur": {
         "productSales": 3930.25,
         "revenue": 3930.25,
@@ -203,9 +203,9 @@
     }
   ],
   "insights": [
-    "**Weekly Highlights —** The AgeVisor Mini Countertop ID Scanner nearly doubled to $6,135 (+82.9%) on 9 units and a 14.3% CVR. The IDVisor Smart Plus grew to $2,965 (+50.5%). Ads stayed highly efficient at 8.92x ROAS, 11.2% ACOS and 3.1% TACoS, and Fri Dec 11 was the peak day at $3,905.",
-    "**Metrics to Watch —** Total sales eased 33.1% to $14,320 from $21,390, a tough comparison against a prior week that included Cyber Monday (Nov 30). The primary driver was the IDVisor Smart V2, which eased to $3,930 (-72.0%) as sessions fell to 126 (-31.9%); organic was $10,410 (-37.5% WoW) and PPC revenue $3,910 (-17.3%). High-ticket scanner orders are naturally lumpy, and gains on the AgeVisor Mini and Smart Plus offset part of the gap. We are rebuilding Smart V2 traffic to bring volume back.",
-    "**Ad Spend Efficiency —** ROAS remained strong at 8.92x (prior 15.20x) with 11.2% ACOS and TACoS at 3.1% (prior 1.45%). Spend was increased to $438 from $310 to rebuild ad coverage, producing $3,910 in PPC revenue at a 4.40% ad conversion rate and 0.44% ad CTR. That efficiency still leaves room to scale.",
-    "**Actions This Week —** We will direct added spend to IDVisor Smart V2 keywords to recover sessions from 126, while keeping ACOS near 11.2%. We will scale the AgeVisor Mini on its 14.3% CVR and +82.9% growth. We will also test new Sponsored Brands creative for the Smart Plus and Smart V3 to lift ad CTR above 0.44%."
+    "**Weekly Highlights \u2014** The AgeVisor Mini Countertop ID Scanner nearly doubled to $6,135 (+82.9%) on 9 units and a 14.3% CVR. The IDVisor Smart Plus grew to $2,965 (+50.5%). Ads stayed highly efficient at 8.92x ROAS, 11.2% ACOS and 3.1% TACoS, and Fri Dec 11 was the peak day at $3,905.",
+    "**Metrics to Watch \u2014** Total sales eased 33.1% to $14,320 from $21,390, a tough comparison against a prior week that included Cyber Monday (Nov 30). The primary driver was the IDVisor Smart V2, which eased to $3,930 (-72.0%) as sessions fell to 126 (-31.9%); organic was $10,410 (-37.5% WoW) and PPC revenue $3,910 (-17.3%). High-ticket scanner orders are naturally lumpy, and gains on the AgeVisor Mini and Smart Plus offset part of the gap. We are rebuilding Smart V2 traffic to bring volume back.",
+    "**Ad Spend Efficiency \u2014** ROAS remained strong at 8.92x (prior 15.20x) with 11.2% ACOS and TACoS at 3.1% (prior 1.45%). Spend was increased to $438 from $310 to rebuild ad coverage, producing $3,910 in PPC revenue at a 4.40% ad conversion rate and 0.44% ad CTR. That efficiency still leaves room to scale.",
+    "**Actions This Week \u2014** We will direct added spend to IDVisor Smart V2 keywords to recover sessions from 126, while keeping ACOS near 11.2%. We will scale the AgeVisor Mini on its 14.3% CVR and +82.9% growth. We will also test new Sponsored Brands creative for the Smart Plus and Smart V3 to lift ad CTR above 0.44%."
   ]
 }
