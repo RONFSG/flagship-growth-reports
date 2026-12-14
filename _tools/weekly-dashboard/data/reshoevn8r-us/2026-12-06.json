@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"Reshoevn8r US\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "_source": "Flagship MCP. brand=Reshoevn8r US, marketplace=US. Sales: amazon_get_sales_summary. Ads: amazon_get_ads_summary (SP 7d + SB/SD 14d attribution). Pulled 2026-12-15. PPC updated from $22,059.74\u2192$24,357.70.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -13,11 +13,11 @@
     "productSales": 49422.86,
     "salesTaxes": 0,
     "units": 1706,
-    "ppcSpend": 4816.38,
-    "ppcSales": 22059.74,
-    "ppcClicks": 5188,
-    "ppcImpressions": 1008980,
-    "ppcOrders": 736
+    "ppcSpend": 4820.38,
+    "ppcSales": 24357.7,
+    "ppcClicks": 5193,
+    "ppcImpressions": 1065129,
+    "ppcOrders": 812
   },
   "prev": {
     "revenue": 51397.03,
