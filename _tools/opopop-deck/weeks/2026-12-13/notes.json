@@ -1,0 +1,111 @@
+{
+ "_week": "2026-12-07 to 2026-12-13 (Week 50). Written from this week's numbers.",
+ "week_story": [
+  "Revenue rose 73% to $185,109, the best week in the 8-week trend; Sunday Dec 13 was the top day at $32,677.",
+  "The Silicone Popcorn Popper tripled to $37,164 (1,470 units, +201%); Butter Luxe rose 293% to $13,296 and Super Butter 180% to $30,083.",
+  "The Flavor-Wrapped Kit grew 23% to $79,076; Pop Cups 6-Packs fell 73% to $493 with no stock available."
+ ],
+ "refunds_title": "Refund rate down to 1.3%",
+ "refunds": [
+  "Refund money was $1,029 vs $1,031 last week while sales rose 73%, so the rate fell to 1.3% from 2.3%.",
+  "Butter Pop bags carried most of it: 43 refunded units ($477), an 8.3% refund rate on that item."
+ ],
+ "pacing_reco": "December is $276,416 through Dec 13 vs $597,475 for the same days last year (54% behind); at $21,263 a day it paces to about $659.1K vs $1.10M last December.",
+ "ads_context": [
+  "Ad spend rose 15% to $13,545 while ad sales rose 45% to $68,324, so ACoS fell to 19.8% from 24.9%.",
+  "TACoS fell to 7.3% from 11.0% because organic sales grew much faster; ROAS was 5.0."
+ ],
+ "ads_strategy": [
+  "Brand defense: $4,259 (+3%) at 14.3% ACoS, 813 orders. Branded keywords: $5,227 (+27%) at 20.8%, 759 orders.",
+  "Category keywords: $2,785 (+36%) at 29.1% ACoS, 292 orders. Auto: $448 (−40%) at 27.6%.",
+  "Competitor targeting: $304 for $749 (40.6% ACoS)."
+ ],
+ "bid_moves": [
+  "Scale Kit bowl defense ($2,919 for $16,141) and Popper defense ($357 for $6,122, 5.8% ACoS).",
+  "Lower SB “opopop” exact in Butter Luxe ($149 for $80) and “microwave popcorn kit” phrase ($104 for $80).",
+  "Cut 26 no-sale campaigns ($292 this week)."
+ ],
+ "coupons": [
+  "This week: no coupon redemptions.",
+  "Last week: 1 coupon redemption.",
+  "December to date: 1 coupon redemption."
+ ],
+ "promotions": [
+  "This week: 274 promotion orders and $565 in promotional discounts (vs 100 orders and $189 last week).",
+  "31 Subscribe & Save orders this week."
+ ],
+ "events": [
+  "Christmas: Dec 25. This week and next are the last full gifting weeks.",
+  "Amazon's last-ship dates for holiday delivery: to confirm with the account team.",
+  "Priority: keep the Kit and Popper available at FBA through Christmas."
+ ],
+ "reviews_title": "No new reviews in 90 days",
+ "reviews_body": [
+  "Sellerise found no reviews dated in the last 90 days for the 5 review ASINs it tracks.",
+  "Current ratings: Flavor-Wrapped 4.6, Popper 4.3, Pop Cups 4.3, Popcorn bags 4.2, Gift Set 3.9."
+ ],
+ "reviews_reco": [
+  "Check that review requests are running for the Flavor-Wrapped line, which sold 3,721 units this week.",
+  "Read the newest low-star reviews on the Gift Set (3.9) before it is restocked."
+ ],
+ "recommendations": [
+  [
+   "Inventory",
+   "Inventory sheet shows 0 available for the Popper (1,934 inbound) and Kit (1,265 inbound): confirm check-in at FBA.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Restock Pop Cups 6-Packs, Variety 4-Pack Kit and Gift Set, all at 0 units with nothing inbound.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Raise budgets on Kit bowl defense and Popper defense (18.1% and 5.8% ACoS) while gift demand lasts.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Lower bids on SB “opopop” exact (Butter Luxe), “microwave popcorn kit” phrase and SP “popcorn” exact (50.4% ACoS).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Pause the 26 no-sale campaigns; add the 20 harvestable search terms as exact keywords.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Account health",
+   "Check the hijacker alerts (4 in 30 days; latest on Salty Caramel Flavor-Wrapped, Dec 13).",
+   "Account team",
+   "Today"
+  ],
+  [
+   "Account health",
+   "Look into Butter Pop refunds (43 units, 8.3% refund rate).",
+   "Account team",
+   "Next week"
+  ]
+ ],
+ "position": [
+  "December is $276.4K through Dec 13, already above all of November ($261.5K), but 54% behind last year.",
+  "This week hit $185.1K with ACoS down to 19.8% and TACoS to 7.3%."
+ ],
+ "next_steps": [
+  "Confirm Kit and Popper stock at FBA.",
+  "Scale defense campaigns through Christmas.",
+  "Trim high-ACoS and no-sale targets.",
+  "Clear the Salty Caramel hijacker alerts."
+ ],
+ "data_ask": [
+  "Kit and Popper inbound ETAs.",
+  "Pop Cups 6-Pack and Gift Set restock plan.",
+  "Holiday deal and coupon plan.",
+  "Inventory sheet update date."
+ ]
+}

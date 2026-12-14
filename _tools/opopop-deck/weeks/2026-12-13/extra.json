@@ -1,0 +1,432 @@
+{
+ "_source": "Sellerise MCP, account Opopop, marketplace US, pulled 2026-12-14 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 64567.64,
+   "units": 2588,
+   "orders": 2301,
+   "impressions": 518443,
+   "clicks": 5115,
+   "refundUnits": 42,
+   "refundRate": 1.83,
+   "spend": 7618.88,
+   "adSales": 32246.1,
+   "acos": 23.63,
+   "tacos": 11.8
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 75627.63,
+   "units": 3062,
+   "orders": 2647,
+   "impressions": 809015,
+   "clicks": 8405,
+   "refundUnits": 64,
+   "refundRate": 2.42,
+   "spend": 10809.57,
+   "adSales": 41199.94,
+   "acos": 26.24,
+   "tacos": 14.29
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 106787.58,
+   "units": 3408,
+   "orders": 3121,
+   "impressions": 941032,
+   "clicks": 9150,
+   "refundUnits": 72,
+   "refundRate": 2.31,
+   "spend": 11737.49,
+   "adSales": 47143.13,
+   "acos": 24.9,
+   "tacos": 10.99
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 185109.09,
+   "units": 5802,
+   "orders": 5236,
+   "impressions": 870684,
+   "clicks": 10605,
+   "refundUnits": 67,
+   "refundRate": 1.28,
+   "spend": 13544.73,
+   "adSales": 68324.25,
+   "acos": 19.82,
+   "tacos": 7.32,
+   "net": 98113.25,
+   "refunds": 1029.12,
+   "adOrders": 1987,
+   "cpc": 1.28,
+   "cvr": 18.74
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-13",
+  "days": 13,
+  "revenue": 276415.73,
+  "units": 8621,
+  "orders": 7828,
+  "spend": 23449.35,
+  "adSales": 112217.22,
+  "acos": 20.9,
+  "tacos": 8.48,
+  "refundRate": 1.6
+ },
+ "mtdLY": {
+  "through": "2025-12-13",
+  "days": 13,
+  "revenue": 597474.68,
+  "units": 18389,
+  "orders": 16165,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 0.99
+ },
+ "daily": [
+  [
+   "2026-11-30",
+   14853.05,
+   1833.5,
+   8095.89,
+   486,
+   251
+  ],
+  [
+   "2026-12-01",
+   9506.46,
+   1366.09,
+   4904.76,
+   273,
+   131
+  ],
+  [
+   "2026-12-02",
+   11156.78,
+   1420.96,
+   5529.64,
+   331,
+   170
+  ],
+  [
+   "2026-12-03",
+   10826,
+   1672.92,
+   5040.97,
+   322,
+   152
+  ],
+  [
+   "2026-12-04",
+   16063.05,
+   1696.31,
+   8550.69,
+   451,
+   238
+  ],
+  [
+   "2026-12-05",
+   21027.96,
+   1894.5,
+   7802.86,
+   580,
+   213
+  ],
+  [
+   "2026-12-06",
+   23354.28,
+   1853.21,
+   7218.32,
+   678,
+   216
+  ],
+  [
+   "2026-12-07",
+   20379.95,
+   1796.25,
+   10701.16,
+   560,
+   291
+  ],
+  [
+   "2026-12-08",
+   21582.46,
+   1873.72,
+   8590.93,
+   579,
+   242
+  ],
+  [
+   "2026-12-09",
+   24515.35,
+   1926.45,
+   11383.27,
+   710,
+   343
+  ],
+  [
+   "2026-12-10",
+   27295.58,
+   1953.28,
+   10491.91,
+   791,
+   321
+  ],
+  [
+   "2026-12-11",
+   26402.31,
+   1965.57,
+   8972.23,
+   789,
+   273
+  ],
+  [
+   "2026-12-12",
+   32256.94,
+   1982.67,
+   9315.23,
+   909,
+   265
+  ],
+  [
+   "2026-12-13",
+   32676.5,
+   2046.79,
+   8869.52,
+   898,
+   252
+  ]
+ ],
+ "searchTerms": {
+  "total": 1064,
+  "winners": 61,
+  "harvest": 20,
+  "negative": 8,
+  "noPurchase": 10,
+  "rows": [
+   [
+    "opopop popcorn",
+    "SB",
+    20205,
+    915,
+    252,
+    2358.01,
+    9207.13
+   ],
+   [
+    "opopop popcorn",
+    "SP",
+    21867,
+    834,
+    187,
+    800.03,
+    5263.49
+   ],
+   [
+    "opopop",
+    "SB",
+    6371,
+    329,
+    72,
+    916.66,
+    3042.6
+   ],
+   [
+    "opopop",
+    "SP",
+    18739,
+    358,
+    80,
+    243.65,
+    2149.79
+   ],
+   [
+    "opopop popcorn kit with bowl",
+    "SB",
+    3945,
+    126,
+    44,
+    214.45,
+    1726.51
+   ],
+   [
+    "opopop popcorn kit with bowl",
+    "SP",
+    2490,
+    105,
+    30,
+    66.97,
+    701.76
+   ]
+  ],
+  "category": [
+   [
+    "popcorn",
+    "SP",
+    52769,
+    297,
+    25,
+    341.39,
+    979.56
+   ],
+   [
+    "popcorn microwave",
+    "SP",
+    7790,
+    121,
+    24,
+    100.15,
+    636.56
+   ],
+   [
+    "microwave popcorn",
+    "SB",
+    10630,
+    140,
+    18,
+    195.46,
+    578.66
+   ],
+   [
+    "popcorn kit",
+    "SB",
+    4371,
+    72,
+    14,
+    103.51,
+    481.8
+   ],
+   [
+    "popcorn butter",
+    "SP",
+    340,
+    4,
+    10,
+    3.05,
+    443.57
+   ]
+  ]
+ },
+ "targets": {
+  "total": 1686,
+  "winners": 145,
+  "needsAttention": 87,
+  "highAcos": 25,
+  "noSales": 12,
+  "lowCtr": 34,
+  "rows": [
+   [
+    "popcorn making kit (SB)",
+    "Exact",
+    "Category",
+    363.86,
+    825.98,
+    44.05,
+    193,
+    23
+   ],
+   [
+    "popcorn",
+    "Exact",
+    "Category",
+    287.09,
+    569.67,
+    50.4,
+    233,
+    16
+   ],
+   [
+    "opopop (SB)",
+    "Exact",
+    "Brand",
+    250.43,
+    350.85,
+    71.38,
+    58,
+    9
+   ],
+   [
+    "opopop popcorn (SB)",
+    "Phrase",
+    "Brand",
+    244.02,
+    687.7,
+    35.48,
+    70,
+    19
+   ],
+   [
+    "microwave popcorn (SB)",
+    "Phrase",
+    "Category",
+    191.69,
+    504.74,
+    37.98,
+    118,
+    15
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "periodReviews": 0,
+  "note": "No new reviews dated in the last 90 days for the 5 review ASINs Sellerise tracks; current listing ratings shown",
+  "ratings": [
+   [
+    "B0B75YMMZJ",
+    4.3
+   ],
+   [
+    "B09W453CR8",
+    4.3
+   ],
+   [
+    "B0B6YZ6L56",
+    3.9
+   ],
+   [
+    "B0DMBNGWVL",
+    4.2
+   ],
+   [
+    "B0HCQ4ZY5Y",
+    4.6
+   ]
+  ]
+ },
+ "alerts": {
+  "total": 806,
+  "actionable": 264,
+  "critical": 221,
+  "warning": 43,
+  "byType": {
+   "Listing images": 228,
+   "Buy Box lost": 210,
+   "Buy Box gained": 206,
+   "Listing price": 36,
+   "Inactive": 33,
+   "Out of stock": 11,
+   "Rating drop": 11,
+   "Rating star drop": 11,
+   "Category": 8,
+   "Rating star gain": 8,
+   "Reimbursable units": 8,
+   "Days of supply": 6,
+   "Low inventory fee": 5,
+   "Negative feedback": 5,
+   "Hijacker": 4,
+   "Hijacker (liquidation)": 3,
+   "Parent ASIN changed": 3,
+   "Low stock": 3,
+   "Child ASINs changed": 2,
+   "Large order": 2,
+   "Stranded": 1,
+   "Bullets": 1,
+   "Dimensions": 1
+  }
+ }
+}
