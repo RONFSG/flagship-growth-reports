@@ -1,0 +1,175 @@
+{
+  "_source": "Flagship MCP (brand \"Addasound\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "week": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "prevWeek": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "current": {
+    "revenue": 194.35,
+    "productSales": 194.35,
+    "salesTaxes": 0,
+    "units": 3,
+    "ppcSpend": 487.14,
+    "ppcSales": 142.8,
+    "ppcClicks": 188,
+    "ppcImpressions": 93955,
+    "ppcOrders": 2
+  },
+  "prev": {
+    "revenue": 490.07,
+    "productSales": 490.07,
+    "salesTaxes": 0,
+    "units": 7,
+    "ppcSpend": 243.7,
+    "ppcSales": 282.29,
+    "ppcClicks": 179,
+    "ppcImpressions": 75881,
+    "ppcOrders": 4
+  },
+  "daily": [
+    {
+      "date": "2026-12-06",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-07",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-08",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-09",
+      "revenue": 142.8,
+      "salesTaxes": 0,
+      "productSales": 142.8
+    },
+    {
+      "date": "2026-12-10",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-11",
+      "revenue": 51.55,
+      "salesTaxes": 0,
+      "productSales": 51.55
+    },
+    {
+      "date": "2026-12-12",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0BSV6XGGT",
+      "title": "ADDASOUND Epic 512 USB Headset with Dual Noise Cancelling Mics, Stereo",
+      "cur": {
+        "productSales": 82.88,
+        "revenue": 82.88,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 30
+      },
+      "prev": {
+        "productSales": 165.76,
+        "revenue": 165.76,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 27
+      }
+    },
+    {
+      "asin": "B07WNKL6PB",
+      "title": "ADDASOUND Crystal 2732 QD Call Center Headset, Dual-Ear, Noise Cancelling",
+      "cur": {
+        "productSales": 59.92,
+        "revenue": 59.92,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 21
+      },
+      "prev": {
+        "productSales": 59.92,
+        "revenue": 59.92,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 17
+      }
+    },
+    {
+      "asin": "B0BSV7V95M",
+      "title": "ADDASOUND Epic 302 USB Headset with Noise Cancelling Mic and DSP, Stereo",
+      "cur": {
+        "productSales": 51.55,
+        "revenue": 51.55,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 29
+      },
+      "prev": {
+        "productSales": 51.55,
+        "revenue": 51.55,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 32
+      }
+    },
+    {
+      "asin": "B0HCRD1RXJ",
+      "title": "ADDASOUND Epic 501 USB and 3.5mm Headset, Noise Cancelling Mic, Mono",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 13
+      },
+      "prev": {
+        "productSales": 64.98,
+        "revenue": 64.98,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 22
+      }
+    },
+    {
+      "asin": "B0HCRG1ZQJ",
+      "title": "ADDASOUND Epic 511 USB Headset with Dual Noise Cancelling Mics, Mono",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 18
+      },
+      "prev": {
+        "productSales": 147.86,
+        "revenue": 147.86,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 13
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Wed Dec 9 was the peak day at $142, driven by ad-attributed orders. The Crystal 2732 QD Call Center Headset held steady at $59 with sessions up to 21 (+23.5%), and the Epic 302 USB Headset held at $51 with CVR improving to 3.4% (+10.3%). The Epic 512 USB Headset remained the top seller at $82.",
+    "**Metrics to Watch —** Total sales were $194 (prior week $490, -60.3% WoW) on 3 units, against a prior week that included Cyber Monday (Nov 30). The primary driver was ad conversion: ad spend rose to $487 (prior $243) but PPC revenue eased to $142 (-49.4%), and organic was $51 (-75.2% WoW). The Epic 511 and Epic 501 had no sales this week, although Epic 511 sessions rose to 18 (+38.5%). We are tightening campaigns around the headsets that are converting to restore volume.",
+    "**Ad Spend Efficiency —** ROAS was 0.29x (prior 1.16x) with 341.1% ACOS and TACoS at 250.7% (prior 49.73%). Spend was raised to widen coverage, but the extra clicks did not convert, with ad CTR at 0.20% and ad conversion at 1.06%. We are correcting this by pulling spend back and concentrating it on proven terms.",
+    "**Actions This Week —** We will bring ad spend back toward the prior $243 level and pause search terms that drew clicks without orders, targeting ACOS well below 341.1%. We will concentrate budget on the Epic 512 and Crystal 2732, our steadiest sellers. We will also test new ad creative to lift ad CTR above 0.20% and review Epic 511 pricing to convert its growing sessions."
+  ]
+}
