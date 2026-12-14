@@ -1,0 +1,108 @@
+{
+  "_week": "2026-12-07 to 2026-12-13 (Week 50). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Revenue was $92.4K, down 17.2% from $111.6K; last week included Cyber Monday (Nov 30, $39.0K). Against Dec 1–6 ($59.9K) this week was higher.",
+    "Sales built through the week: $10.8K on Monday to $16.5K on Sunday. The Variety Pack grew 6.0% to $41.2K; Proper Punch, Green Apple and Orange Creamsicle each fell 34–39%."
+  ],
+  "refunds_title": "Refund rate up as orders fell",
+  "refunds": [
+    "Refunds were $2,775 (6.45% rate) vs $3,217 (4.96%) last week. Dollars fell but the rate rose because orders dropped 32.3%; holiday returns are still coming back."
+  ],
+  "pacing_reco": "December is pacing to about $363.2K, roughly half of November's $672.1K, with $141.3K of ad spend already used (92.8% TACoS). Spend needs to come down faster than sales.",
+  "ads_context": [
+    "Ad spend fell 24.2% to $75.2K and ad sales fell 14.2% to $39.4K.",
+    "ACoS improved to 190.7% from 215.9% and TACoS to 81.4% from 88.9%, but spend still ran $10.2K–$11.4K every day."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $3,102 spent for $5,562 in sales (55.8% ACoS) and 177 orders, still the only strategy returning more than it costs.",
+    "Audience/category display ($22.3K for $8.1K), competitor targeting ($21.1K for $8.3K) and category keywords ($16.3K for $6.0K) all ran at 254–277% ACoS."
+  ],
+  "bid_moves": [
+    "Cut the “energy drink” exact campaign for Proper Punch: $16,143 spent for $5,728 in sales (281.8% ACoS) on a $2,500/day budget.",
+    "Lower the Macberry Lychee “energy drinks” exact target on the $2,000/day campaign: $1,070 for $150 (713.9% ACoS).",
+    "51 campaigns spent $1,251 with no sales: pause them."
+  ],
+  "coupons": [
+    "This week: 337 coupon orders.",
+    "Subscribe & Save orders: 1,227 this week.",
+    "December to date: 574 coupon orders and 1,908 Subscribe & Save orders."
+  ],
+  "promotions": [
+    "This week: 822 promotion orders and $7.2K in promotional discounts (vs $11.2K last week).",
+    "Discounting keeps stepping down after the holiday deals, in line with fewer units."
+  ],
+  "events": [
+    "Amazon's last Christmas shipping cut-offs are close; gifting demand fades after that.",
+    "Late-December and January deal and coupon set-up: to confirm with the account team.",
+    "Priority: confirm the 7,022 inbound Variety Pack units are checked in (latest sheet: 384 available)."
+  ],
+  "reviews_title": "4.4 stars, no new reviews",
+  "reviews_body": [
+    "The rating is 4.4 stars, shared across all flavors through the Variety Pack listing.",
+    "Sellerise shows no new reviews dated in the last 90 days and no negative reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review requests for the holiday buyers so the new orders turn into ratings.",
+    "Check return reasons behind the 6.45% refund rate for any flavor or packaging issue."
+  ],
+  "recommendations": [
+    [
+      "Ads",
+      "Cut daily budgets and bids on the Proper Punch “energy drink” exact campaign ($16.1K spend, 281.8% ACoS).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Pause the 51 campaigns with spend and no sales ($1,251) and lower the Macberry “energy drinks” exact target (713.9% ACoS).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Shift budget from display, competitor and category targeting (254–277% ACoS) to branded keywords (55.8% ACoS).",
+      "Ads team",
+      "Ongoing"
+    ],
+    [
+      "Ads",
+      "Add the 6 converting searches as exact keywords, starting with “mac energy drink green apple”; review the 4 negative candidates.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Inventory",
+      "Confirm check-in of the 7,022 inbound Variety Pack units; it is 44.6% of revenue.",
+      "Account team",
+      "This week"
+    ],
+    [
+      "Inventory",
+      "Plan Green Apple replenishment: about 3.1 weeks available and nothing inbound on the latest sheet.",
+      "Account team",
+      "By Dec 21"
+    ],
+    [
+      "Account health",
+      "Resolve the 2 critical dimension alerts on the Variety Pack and check the 2 hijacker alerts (4 critical alerts in total).",
+      "Account team",
+      "This week"
+    ]
+  ],
+  "position": [
+    "December to date is $152.3K through Dec 13, with no sales last year to compare against.",
+    "At the current daily pace December lands near $363.2K; net payout was -$112.7K this week, including $38.8K of FBA storage fees."
+  ],
+  "next_steps": [
+    "Bring ad spend down to post-holiday demand.",
+    "Shift budget toward branded keywords.",
+    "Get the Variety Pack inbound checked in.",
+    "Clear the dimension and hijacker alerts."
+  ],
+  "data_ask": [
+    "Search Query Performance for Dec 6–12 (not yet loaded in Sellerise).",
+    "Updated inventory sheet and Variety Pack inbound status.",
+    "COGS in Sellerise so net payout reflects true profit.",
+    "January promotion plan."
+  ]
+}
