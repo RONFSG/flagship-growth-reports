@@ -1,0 +1,229 @@
+{
+  "_source": "Flagship MCP (brand \"CaddyO\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "week": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "prevWeek": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "current": {
+    "revenue": 3072.1,
+    "productSales": 3072.1,
+    "salesTaxes": 0,
+    "units": 98,
+    "ppcSpend": 864.72,
+    "ppcSales": 1438.75,
+    "ppcClicks": 636,
+    "ppcImpressions": 196543,
+    "ppcOrders": 42
+  },
+  "prev": {
+    "revenue": 3333.03,
+    "productSales": 3333.03,
+    "salesTaxes": 0,
+    "units": 115,
+    "ppcSpend": 916.08,
+    "ppcSales": 1421.22,
+    "ppcClicks": 604,
+    "ppcImpressions": 173820,
+    "ppcOrders": 46
+  },
+  "daily": [
+    {
+      "date": "2026-12-06",
+      "revenue": 426.3,
+      "salesTaxes": 0,
+      "productSales": 426.3
+    },
+    {
+      "date": "2026-12-07",
+      "revenue": 452.3,
+      "salesTaxes": 0,
+      "productSales": 452.3
+    },
+    {
+      "date": "2026-12-08",
+      "revenue": 252.6,
+      "salesTaxes": 0,
+      "productSales": 252.6
+    },
+    {
+      "date": "2026-12-09",
+      "revenue": 505.2,
+      "salesTaxes": 0,
+      "productSales": 505.2
+    },
+    {
+      "date": "2026-12-10",
+      "revenue": 515.2,
+      "salesTaxes": 0,
+      "productSales": 515.2
+    },
+    {
+      "date": "2026-12-11",
+      "revenue": 571.05,
+      "salesTaxes": 0,
+      "productSales": 571.05
+    },
+    {
+      "date": "2026-12-12",
+      "revenue": 349.45,
+      "salesTaxes": 0,
+      "productSales": 349.45
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0G3T7LL5V",
+      "title": "iCube Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Blue",
+      "cur": {
+        "productSales": 897.45,
+        "revenue": 897.45,
+        "salesTaxes": 0,
+        "units": 31,
+        "sessions": 293
+      },
+      "prev": {
+        "productSales": 810.55,
+        "revenue": 810.55,
+        "salesTaxes": 0,
+        "units": 33,
+        "sessions": 326
+      }
+    },
+    {
+      "asin": "B0DSGQV1T5",
+      "title": "iCube Wrapsulator Insulated Can Cooler for Regular 12 &16oz Cans - Black",
+      "cur": {
+        "productSales": 607.95,
+        "revenue": 607.95,
+        "salesTaxes": 0,
+        "units": 21,
+        "sessions": 212
+      },
+      "prev": {
+        "productSales": 774.39,
+        "revenue": 774.39,
+        "salesTaxes": 0,
+        "units": 29,
+        "sessions": 204
+      }
+    },
+    {
+      "asin": "B0FY3ZJHM8",
+      "title": "CaddyO Black Dual Travel Tote Bag",
+      "cur": {
+        "productSales": 299.7,
+        "revenue": 299.7,
+        "salesTaxes": 0,
+        "units": 6,
+        "sessions": 143
+      },
+      "prev": {
+        "productSales": 424.57,
+        "revenue": 424.57,
+        "salesTaxes": 0,
+        "units": 9,
+        "sessions": 128
+      }
+    },
+    {
+      "asin": "B0G3T5N7YB",
+      "title": "iCube Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans",
+      "cur": {
+        "productSales": 289.5,
+        "revenue": 289.5,
+        "salesTaxes": 0,
+        "units": 10,
+        "sessions": 102
+      },
+      "prev": {
+        "productSales": 217.12,
+        "revenue": 217.12,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 115
+      }
+    },
+    {
+      "asin": "B0DSGRTT4G",
+      "title": "iCube Wrapsulator Insulated Can Cooler for Regular 12oz & 16oz Cans - Camo",
+      "cur": {
+        "productSales": 202.65,
+        "revenue": 202.65,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 41
+      },
+      "prev": {
+        "productSales": 144.75,
+        "revenue": 144.75,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 43
+      }
+    },
+    {
+      "asin": "B0GS3N2NM3",
+      "title": "iCube Wrapsulator Insulated Can Cooler Sleeve for 12 & 16 oz Cans, Regular",
+      "cur": {
+        "productSales": 164.85,
+        "revenue": 164.85,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 29
+      },
+      "prev": {
+        "productSales": 241.78,
+        "revenue": 241.78,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 37
+      }
+    },
+    {
+      "asin": "B0H95FVH51",
+      "title": "iCube Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
+      "cur": {
+        "productSales": 115.8,
+        "revenue": 115.8,
+        "salesTaxes": 0,
+        "units": 4,
+        "sessions": 25
+      },
+      "prev": {
+        "productSales": 21.71,
+        "revenue": 21.71,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 30
+      }
+    },
+    {
+      "asin": "B0DQM48GQ7",
+      "title": "iCube Wrapsulator Insulated Slim Can Cooler for 12oz Cans & Bottles, Slim",
+      "cur": {
+        "productSales": 115.8,
+        "revenue": 115.8,
+        "salesTaxes": 0,
+        "units": 4,
+        "sessions": 66
+      },
+      "prev": {
+        "productSales": 180.92,
+        "revenue": 180.92,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 141
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** CaddyO's paid channel grew, with PPC revenue up to $1,438 (+1.2%) and ROAS improving to 1.66x from 1.55x. The Regular iCube Wrapsulator rose to $289 (+33.3%) on a 9.8% CVR, the Camo Wrapsulator to $202 (+40.0%) on a 17.1% CVR, and the Blue Wrapsulator led at $897 (+10.7%). Fri Dec 11 was the peak day at $571, and the week delivered 98 units.",
+    "**Metrics to Watch —** Total sales eased 7.8% to $3,072 from $3,333, a tough comparison against a prior week that included Cyber Monday (Nov 30). Organic was $1,633 (-14.6% WoW), while PPC revenue held up and grew. The Black Wrapsulator eased to $607 (-21.5%) and the Dual Travel Tote to $299 (-29.4%), even though Tote sessions rose to 143 (+11.7%), so the traffic is there. We are focusing on converting that Tote and Black Wrapsulator traffic to bring volume back.",
+    "**Ad Spend Efficiency —** ROAS improved to 1.66x from 1.55x as ad spend came down to $864 from $916 while PPC revenue grew to $1,438. ACOS was 60.1% and TACoS 28.1% (prior 27.48%). Ad CTR was 0.32% with a 6.60% ad conversion rate, so spend is working harder than last week.",
+    "**Actions This Week —** We will shift budget toward the Camo Wrapsulator (17.1% CVR) and Regular Wrapsulator (9.8% CVR), our best converters. We will test new gift-angle ad creative for the Dual Travel Tote and Black Wrapsulator to turn rising sessions into orders and lift ad CTR above 0.32%. We will also pause non-converting search terms to bring ACOS below 60.1%."
+  ]
+}
