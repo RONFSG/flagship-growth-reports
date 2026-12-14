@@ -1,0 +1,175 @@
+{
+  "_source": "Flagship MCP (brand \"Be You Tiful Athletics\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Pulled 2026-12-14.",
+  "week": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "prevWeek": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "current": {
+    "revenue": 415,
+    "productSales": 415,
+    "salesTaxes": 0,
+    "units": 14,
+    "ppcSpend": 343.65,
+    "ppcSales": 222,
+    "ppcClicks": 216,
+    "ppcImpressions": 40806,
+    "ppcOrders": 9
+  },
+  "prev": {
+    "revenue": 405.2,
+    "productSales": 405.2,
+    "salesTaxes": 0,
+    "units": 22,
+    "ppcSpend": 462.82,
+    "ppcSales": 206,
+    "ppcClicks": 258,
+    "ppcImpressions": 74533,
+    "ppcOrders": 13
+  },
+  "daily": [
+    {
+      "date": "2026-12-06",
+      "revenue": 52,
+      "salesTaxes": 0,
+      "productSales": 52
+    },
+    {
+      "date": "2026-12-07",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-08",
+      "revenue": 66,
+      "salesTaxes": 0,
+      "productSales": 66
+    },
+    {
+      "date": "2026-12-09",
+      "revenue": 66,
+      "salesTaxes": 0,
+      "productSales": 66
+    },
+    {
+      "date": "2026-12-10",
+      "revenue": 179,
+      "salesTaxes": 0,
+      "productSales": 179
+    },
+    {
+      "date": "2026-12-11",
+      "revenue": 52,
+      "salesTaxes": 0,
+      "productSales": 52
+    },
+    {
+      "date": "2026-12-12",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0G8NK61XB",
+      "title": "BEYOUTIFUL ATHLETICS, BE SECURE Hot Yoga Towel, Moisture Grip, Dark Gray",
+      "cur": {
+        "productSales": 190,
+        "revenue": 190,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 56
+      },
+      "prev": {
+        "productSales": 167.2,
+        "revenue": 167.2,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 58
+      }
+    },
+    {
+      "asin": "B0HDR6CKDS",
+      "title": "BEYOUTIFUL ATHLETICS, BE YOU Sling & Stretch Strap, Adjustable Mat Carrier",
+      "cur": {
+        "productSales": 98,
+        "revenue": 98,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 113
+      },
+      "prev": {
+        "productSales": 238,
+        "revenue": 238,
+        "salesTaxes": 0,
+        "units": 17,
+        "sessions": 147
+      }
+    },
+    {
+      "asin": "B0G8R8HK3L",
+      "title": "BEYOUTIFUL ATHLETICS, BE YOU Yoga Mat, 6mm Premium Cushion, Non-Slip, Blue",
+      "cur": {
+        "productSales": 89,
+        "revenue": 89,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 9
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 9
+      }
+    },
+    {
+      "asin": "B0G8MDNNNY",
+      "title": "BEYOUTIFUL ATHLETICS, BE SECURE Hot Yoga Towel, Moisture Grip, Blue",
+      "cur": {
+        "productSales": 38,
+        "revenue": 38,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 17
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 35
+      }
+    },
+    {
+      "asin": "B0G8NBHVG2",
+      "title": "BEYOUTIFUL ATHLETICS, BE YOU Yoga Mat, 6mm Premium Cushion, Purple",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 7
+      },
+      "prev": {
+        "productSales": 89,
+        "revenue": 89,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 8
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Be-You-Tiful Athletics grew total sales to $415 (+2.4% WoW) while improving ad efficiency: ROAS rose to 0.65x from 0.45x and TACoS fell to 82.8% from 114.22%. The BE SECURE Hot Yoga Towel - Dark Gray grew to $190 (+13.6%) on an 8.9% CVR, and PPC revenue rose to $222 (+7.8%) on lower spend. Thu Dec 10 was the peak day at $179.",
+    "**Metrics to Watch —** The Sling & Stretch Strap eased to $98 (-58.8%) on 7 units, as sessions fell to 113 (-23.1%) against a prior week that included Cyber Monday (Nov 30). Organic held close to flat at $193 (-3.1% WoW), and ad spend came down to $343 from $462 as a deliberate efficiency move. We are rebuilding ad coverage on the Strap to bring its volume back.",
+    "**Ad Spend Efficiency —** ROAS improved to 0.65x from 0.45x and TACoS dropped to 82.8% from 114.22%, as $343 in spend (prior $462) produced more PPC revenue at $222. ACOS was 154.8%, ad CTR 0.53% and ad conversion 4.17%. We will keep cutting wasted clicks to push ACOS lower.",
+    "**Actions This Week —** We will increase budget on the BE SECURE Hot Yoga Towel - Dark Gray, which converts at 8.9% and grew 13.6%. We will rebuild Sling & Stretch Strap campaigns to recover sessions from 113 and lift its 6.2% CVR. We will also pause non-converting terms to bring ACOS below 154.8% and test new ad creative to lift ad CTR above 0.53%."
+  ]
+}
