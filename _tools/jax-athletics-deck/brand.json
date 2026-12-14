@@ -29,7 +29,13 @@
   "B0HKTX66CL": "Big League Berry Pro Cuff (YM)",
   "B0HLBST2FZ": "Cotton Candy Strap Cuff (AL)",
   "B0BZGXFC79": "Graphite Grey Strap Cuff (AL, LH)",
-  "B0DNJHSDGH": "Cherry Red Strap Cuff (AM, LH)"
+  "B0DNJHSDGH": "Cherry Red Strap Cuff (AM, LH)",
+  "B0BZH5RBP1": "Platinum White Strap Cuff (YM)",
+  "B0DNJDDR8N": "Cherry Red Strap Cuff (AL)",
+  "B0BZGQX3Q5": "Platinum White Strap Cuff (YS)",
+  "B0HKY8C5LN": "Big League Berry Strap Cuff (AS)",
+  "B0HKYF7G8P": "Big League Berry Strap Cuff (AM)",
+  "B0BZGRML3C": "Cool Grey Strap Cuff (YM)"
  },
  "_about": "Brand settings for the shared weekly deck (see _tools/BRAND_DECK_RUNBOOK.md). invPage/recPage empty = no sheet page published yet. brandTerms = words that make a search 'branded'. sqpAsin is filled by deck.py init. names = short product names by ASIN."
 }
