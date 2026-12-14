@@ -1,0 +1,106 @@
+{
+  "_week": "2026-12-07 to 2026-12-13 (Week 50). Written from this week's numbers; rewrite every key each Monday.",
+  "week_story": [
+    "Monday (£517) and Sunday (£455) were the strong days; Thursday was the low at £140.",
+    "The two big kits drove the drop: Essential Kit fell 32% to £606 and Shoe Cleaner Kit 41% to £507. The 8oz Cleaning Solution went the other way, up from £160 to £398 on 21 units."
+  ],
+  "refunds_title": "Refunds up",
+  "refunds": [
+    "Refunds were £98 vs £68 last week. Half the units were the Essential Kit (3 units, £54), plus 2 on the 16oz Solution (£33)."
+  ],
+  "pacing_reco": "December is £4,106 through Dec 13 (£316 a day), 9% ahead of the same days last year (£3,766, when no ads ran). At this pace December lands near £9.8K, below November's £11,711 and close to last December's £9,637.",
+  "ads_context": [
+    "Ad spend fell 21.7% to £579 but ad sales fell 42.7% to £792, so ACoS rose to 73.0% (53.4%) and TACoS to 27.2% (26.8%).",
+    "Wednesday and Saturday ads cost more than they returned (£66 for £53; £89 for £70)."
+  ],
+  "ads_strategy": [
+    "Branded keywords: £72 for £290 in sales, 15 orders (24.7% ACoS).",
+    "Category keywords: £336 for £324, 15 orders (103.9% ACoS). 43 campaigns spent £223 with no sales."
+  ],
+  "bid_moves": [
+    "Lower the bid on “shoe cleaning kit” exact (Shoe Cleaner Kit): £55 for £38, 1 order from 33 clicks.",
+    "Pause the misspelling targets with clicks and no sales: “resoven8” Sponsored Brands phrase (£33, 21 clicks) and “shoe vn8r” broad (£26, 19 clicks).",
+    "Pause “shoe cleaner kit” exact (£30, no sales) and the Essential Kit video “shoe cleaner” phrase campaign (£29, no sales).",
+    "Add budget to “trainer cleaning kit” exact: £12 for £106, 4 orders (11.7% ACoS)."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders.",
+    "No coupon has run in December so far."
+  ],
+  "promotions": [
+    "This week: 10 promotion orders, £16 in promotional discounts (£24 on 14 orders last week).",
+    "2 Subscribe & Save orders this week."
+  ],
+  "events": [
+    "Next: last Christmas delivery days and Boxing Day (Dec 26); deal dates to confirm with the account team.",
+    "Priority: get Waterproof Spray (144 inbound) and Shoe Trees checked in; both show 0 available."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for the Reshoevn8r UK products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for the UK account in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Sellerise shows 5 critical alerts in the last 30 days; open alerts include 2 Buy Box, 1 out of stock and 1 suppression. Check them, and read recent Essential Kit reviews given its 3 refunds."
+  ],
+  "recommendations": [
+    [
+      "Inventory",
+      "Waterproof Spray (144 inbound) and Shoe Trees show 0 available: confirm check-in dates before Christmas.",
+      "Account team",
+      "Today"
+    ],
+    [
+      "Ads",
+      "Pause “resoven8” (SB, £33) and “shoe vn8r” (£26): clicks with no sales.",
+      "Ads team",
+      "Today"
+    ],
+    [
+      "Ads",
+      "Lower “shoe cleaning kit” exact (£55 for £38) and pause “shoe cleaner kit” exact (£30, no sales).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Review the 43 no-sale campaigns (£223) and move budget to branded keywords (24.7% ACoS).",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Ads",
+      "Raise budget on “trainer cleaning kit” exact (£12 for £106) and the 8oz Solution, which grew to £398.",
+      "Ads team",
+      "This week"
+    ],
+    [
+      "Promotions",
+      "Run a Christmas coupon on the Essential and Shoe Cleaner Kits, both down 30%+ this week.",
+      "Account team",
+      "This week"
+    ],
+    [
+      "Account health",
+      "Clear the 5 critical alerts, check Essential Kit return reasons, turn on review tracking.",
+      "Account team",
+      "This week"
+    ]
+  ],
+  "position": [
+    "December is £4,106 through Dec 13, 9% ahead of the same days last year.",
+    "Sales fell 23.1% to £2,124; ACoS rose to 73.0% as ad sales fell faster than spend."
+  ],
+  "next_steps": [
+    "Check in Waterproof Spray and Shoe Trees.",
+    "Pause no-sale misspelling targets.",
+    "Cut high-ACoS category spend.",
+    "Launch a Christmas coupon on the kits."
+  ],
+  "data_ask": [
+    "Waterproof Spray and Shoe Trees check-in dates.",
+    "Christmas delivery cut-off and Boxing Day deal plan.",
+    "Review tracking turned on in Sellerise."
+  ]
+}
