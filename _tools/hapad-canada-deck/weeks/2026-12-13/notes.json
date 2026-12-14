@@ -1,0 +1,104 @@
+{
+ "_week": "2026-12-07 to 2026-12-13 (Week 50). Written fresh from this week's deck_data.json and extra.json.",
+ "week_story": [
+  "No sales this week: $0 revenue and 0 orders, down from $68.93 on 5 orders the week before.",
+  "The 2\" Heel Wedges, last week's only seller (5 units), sold nothing; no other product sold either.",
+  "All seven days were zero, Monday to Sunday.",
+  "Sellerise lists both products as nearly out of stock, which most likely explains the stop."
+ ],
+ "refunds_title": "No refunds this week",
+ "refunds": [
+  "Refund money was $0, the same as last week."
+ ],
+ "pacing_reco": "December is $71.27 through Dec 13 (about $5.48 a day), pacing to about $170 vs $267 in November. The account had no sales on these days last year.",
+ "ads_context": [
+  "Ad spend fell 23% to $125.08 (from $161.63) but brought $0 in ad sales, down from $51.92.",
+  "With no sales, ACoS and TACoS can't be worked out; net payout was -$125.08 before product costs."
+ ],
+ "ads_strategy": [
+  "Category keywords spent $94.17, auto targeting $29.06 and product targets $1.85; none made a sale.",
+  "93 clicks and 22,097 impressions produced no orders."
+ ],
+ "bid_moves": [
+  "All 9 campaigns spent with no sales: $125.08 in total.",
+  "Heel Wedge broad: $35.76, 20 clicks, no sales. Heel Lifts broad: $33.69, no sales.",
+  "Negate “breathable shoe heel inserts” ($25.44, 12 clicks) and “dancers pads for feet” ($17.76, 9 clicks).",
+  "Pause ads on any product that is out of stock."
+ ],
+ "coupons": [
+  "This week: no coupon orders.",
+  "No coupons ran in Canada this month."
+ ],
+ "promotions": [
+  "This week: no promotion orders or promotional discounts.",
+  "No promotions until stock is back."
+ ],
+ "events": [
+  "No sales events are set for Canada this month.",
+  "Holiday shopping is now; restocked items need to land fast to catch it.",
+  "Restock the 2\" Heel Wedges first: it made every sale last week."
+ ],
+ "reviews_title": "No review data in Sellerise",
+ "reviews_body": [
+  "Sellerise returned no review records, rating trend or negative reviews for Hapad Canada over the last 90 days.",
+  "That means review tracking isn't pulling for this account, not that there were no reviews."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for Hapad Canada in Sellerise (or pull Amazon's Customer Reviews report).",
+  "Check the review count on both listings once stock is back."
+ ],
+ "recommendations": [
+  [
+   "Inventory",
+   "Send stock of the 2\" Heel Wedges now: it made all 5 sales last week and sold none this week.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Pause campaigns for any out-of-stock product; $125.08 went out this week for $0 in sales.",
+   "Ads team",
+   "Today"
+  ],
+  [
+   "Ads",
+   "Negate “breathable shoe heel inserts” ($25.44) and “dancers pads for feet” ($17.76): 21 clicks, no sales.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "When stock lands, restart with a capped budget on the Heel Wedge exact and phrase campaigns only.",
+   "Ads team",
+   "After restock"
+  ],
+  [
+   "Listings",
+   "Review the 6 critical Sellerise alerts, incl. the Dec 13 dimensions alert.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Data",
+   "Add Canada product costs in Sellerise; profit is shown before product costs.",
+   "Account team",
+   "By Dec 21"
+  ]
+ ],
+ "position": [
+  "December is $71.27 so far and pacing to about $170, behind November's $267.",
+  "No sales this week while $125.08 went to ads; stock is the first fix."
+ ],
+ "next_steps": [
+  "Restock the 2\" Heel Wedges.",
+  "Pause ads on out-of-stock items.",
+  "Negate the two no-sale keywords.",
+  "Check the critical alerts."
+ ],
+ "data_ask": [
+  "Inbound plan and date for the 2\" Heel Wedges.",
+  "Product costs for Canada in Sellerise.",
+  "Inventory sheet page for Hapad Canada.",
+  "Review tracking turned on in Sellerise."
+ ]
+}
