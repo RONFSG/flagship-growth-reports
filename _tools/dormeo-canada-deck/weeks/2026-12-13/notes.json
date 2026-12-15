@@ -1,0 +1,71 @@
+{
+"_week": "2026-12-07 to 2026-12-13 (Week 50, Monday–Sunday), Dormeo Canada, CAD. Written from that week's numbers.",
+"week_story": [
+"Revenue held near flat at $53.7K (-3%) on 102 units (from $55.1K, 121 units). Sunday Dec 13 was the best day at $11.5K; Monday was the low at $4.9K.",
+"Queen came back: $25.3K on 41 units vs $8.4K on 14. King fell 50% to $9.3K (13 units) and Twin & XL fell 63% to $2.7K; Full held at $10.1K."
+],
+"refunds_title": "Refunds rose again",
+"refunds": [
+"Refunds were $5,796 on 18 units (17.6% refund rate), up from $4,335 on 16 units (13.2%). Net payout fell 15% to $21.9K."
+],
+"pacing_reco": "December is at $87.2K through Dec 13, 40% behind the same days last year ($145.2K). Last December totalled $299.0K; Queen's recovery and Boxing Week are the levers left.",
+"ads_context": [
+"Ad spend fell 39% to $4,802 while ad sales fell only 11% to $32,643.",
+"ACoS improved to 14.7% (from 21.5%) and TACoS to 8.9% (from 14.3%)."
+],
+"ads_strategy": [
+"Branded keywords brought $16,604 on $1,950 (11.7% ACoS, 37 orders); brand defense added $5,019 at 9.7% ACoS.",
+"Category keywords spent $819 for $3,411 (24.0% ACoS). Streaming TV spent $344 with no sales."
+],
+"bid_moves": [
+"Pause “mattress topper king” (exact): $140 for 58 clicks and no sales.",
+"Pause “twin bed mattress topper” (phrase, $121) and “mattress topper full size” (phrase, $94): no orders.",
+"Raise budget on “dormeo mattress toppers queen” (exact): $177 brought $4,986 (9 orders, 3.5% ACoS)."
+],
+"coupons": [
+"This week: no coupon orders (31 the week before).",
+"December to date: 31 coupon orders."
+],
+"promotions": [
+"This week: 14 promotion orders and $85 in promotional discounts (vs 13 orders and $1,547 last week).",
+"December to date: 25 promotion orders and $1,600 in promotional discounts."
+],
+"events": [
+"Last gifting week: Dec 14 – Dec 24.",
+"Boxing Day / Boxing Week: Dec 26.",
+"Priority: Boxing Day deals live on Queen and King."
+],
+"reviews_title": "No review data in Sellerise",
+"reviews_body": [
+"Sellerise returned no review records for Dormeo Canada over the last 90 days.",
+"That means review tracking isn't pulling for this marketplace, not that there were no reviews."
+],
+"reviews_reco": [
+"Turn on review tracking for Dormeo Canada in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show star rating and review count per line.",
+"Refunds rose to 17.6% this week; read the return reasons on the Queen and King toppers."
+],
+"recommendations": [
+["Inventory", "The inventory sheet still shows Queen at 0 available and 253 inbound, yet Queen sold 41 units; get the updated sheet.", "Account team", "This week"],
+["Inventory", "King has 59 available (~3.3 weeks) and Twin & XL 82 (~3.6 weeks) on the sheet; confirm their inbound check-in.", "Account team", "By Dec 18"],
+["Ads", "Pause “mattress topper king” exact, “twin bed mattress topper” and “mattress topper full size” phrase ($354 together, no sales).", "Ads team", "This week"],
+["Ads", "Pause Streaming TV ($344, no sales) and move that budget to the Queen branded exact target (3.5% ACoS).", "Ads team", "This week"],
+["Marketing", "Set Boxing Day deals or coupons on Queen and King: coupon orders went from 31 to 0 this week.", "Account team", "By Dec 18"],
+["Account health", "Check return reasons (17.6% refund rate, 18 units) and the 22 critical Sellerise alerts, incl. a hijacker on the Dark King pillow.", "Account team", "This week"]
+],
+"position": [
+"Revenue held at $53.7K as Queen came back, and ACoS fell to 14.7% on 39% less ad spend.",
+"December is at $87.2K through Dec 13, 40% behind last year; Boxing Week decides the month."
+],
+"next_steps": [
+"Lock Boxing Day deals on Queen and King.",
+"Pause no-sale category targets and Streaming TV.",
+"Get the updated inventory sheet.",
+"Find the cause of the refund rise."
+],
+"data_ask": [
+"Boxing Day deal plan.",
+"Updated inventory sheet (Queen still shows 0 available).",
+"Review tracking turned on in Sellerise.",
+"Category / brand impression share (Brand Analytics)."
+]
+}
