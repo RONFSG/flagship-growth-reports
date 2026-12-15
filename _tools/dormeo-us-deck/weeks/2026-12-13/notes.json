@@ -1,0 +1,72 @@
+{
+"_week": "2026-12-07 to 2026-12-13 (Week 50). Written from that week's numbers.",
+"week_story": [
+"Revenue fell 18% to $78.9K on 206 units (from $96.0K, 268 units). Sunday Dec 13 was the best day at $17.7K and 46 orders; Tuesday was the low at $7.5K.",
+"King drove most of the drop: $9.0K on 17 units vs $23.3K on 52. Queen eased 16% to $38.5K (91 units); Full (+28%), Twin & XL (+16%) and pillows (+67%) grew."
+],
+"refunds_title": "Refunds rose again",
+"refunds": [
+"Refunds were $6,113 on 21 units (10.2% refund rate), up from $4,591 (6.8%) the week before. Net payout fell 26% to $49.6K. Check return reasons on Queen and King toppers."
+],
+"pacing_reco": "December is at $141.4K through Dec 13, 38% behind the same days last year ($228.3K). Last December closed at $449.9K, so the last gifting week and the Dec 26 sales need to carry the month.",
+"ads_context": [
+"Ad spend held at $5,660 (-2%) while ad sales fell 18% to $37,210.",
+"ACoS rose to 15.2% (from 12.8%) and TACoS to 7.2% (from 6.0%)."
+],
+"ads_strategy": [
+"Branded keywords returned $24,186 on $3,215 (13.3% ACoS, 66 orders); brand defense added $6,928 at 7.1% ACoS.",
+"Category keywords spent $1,152 for $3,418 (33.7% ACoS). Audience display ran at 56.9% ACoS and Streaming TV ($138) had no sales."
+],
+"bid_moves": [
+"Lower bids on “mattress topper” (exact): $393 across two campaigns for $1,322 in sales (4 orders).",
+"Pause “queen size mattress topper memory foam” (exact): $130 for 7 clicks and no sales.",
+"Cut SnowTek “dormeo” (exact) and “+dormeo +topper +king” (broad): $267 together, no sales."
+],
+"coupons": [
+"This week: no coupon orders (76 the week before).",
+"December to date: 76 coupon orders."
+],
+"promotions": [
+"This week: 6 promotion orders and $30 in promotional discounts (vs 1 order and $2,649 last week).",
+"December to date: 7 promotion orders and $2,772 in promotional discounts."
+],
+"events": [
+"Last gifting week: Dec 14 – Dec 24, ending with Amazon's last-day delivery cutoffs.",
+"Post-holiday and New Year sleep sales start Dec 26.",
+"Priority: keep Queen and King live with a coupon for the last gifting days."
+],
+"reviews_title": "No new reviews in Sellerise",
+"reviews_body": [
+"Sellerise shows 0 reviews dated in the last 90 days for the Dormeo US products, so there is no rating trend to show.",
+"Current listing ratings: Premium topper 4.2, Essentials topper 4.4, SnowTek sheets 4.6, Dark King pillow 3.7, SnowTek topper 3.6."
+],
+"reviews_reco": [
+"Turn on review tracking for Dormeo US in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show new reviews per line.",
+"The Dark King pillow listing slipped to 3.7; read its newest 1–3 star reviews while pillow sales are growing."
+],
+"recommendations": [
+["Inventory", "The sheet shows 0 available and nothing inbound for SnowTek & Essentials and pillows; confirm the next shipments.", "Account team", "This week"],
+["Inventory", "King has 476 available (~4.8 weeks) and Queen 406 (~6.4 weeks) at the sheet's pace; plan January stock now.", "Account team", "By Dec 18"],
+["Ads", "Lower bids on “mattress topper” exact and pause “queen size mattress topper memory foam” exact ($130, no sales).", "Ads team", "This week"],
+["Ads", "Cut the SnowTek branded exact and King broad targets that spent $267 with no sales; pause Streaming TV ($138, no sales).", "Ads team", "This week"],
+["Ads", "Add “dormeo 3 premium mattress topper” as exact in the Queen campaign: $137 in spend brought $1,895 (5 orders).", "Ads team", "This week"],
+["Marketing", "Relaunch a coupon on Queen and King for the last gifting days: coupon orders went from 76 to 0 this week.", "Account team", "By Dec 16"],
+["Account health", "Look into refunds (10.2% vs 6.8%) and clear the 32 critical Sellerise alerts.", "Account team", "Next week"]
+],
+"position": [
+"Revenue fell 18% to $78.9K as King slowed; ACoS rose to 15.2% while spend held flat.",
+"December is at $141.4K through Dec 13, 38% behind last year; the last gifting days decide the month."
+],
+"next_steps": [
+"Bring back a gifting coupon on Queen and King.",
+"Confirm inbound for out-of-stock lines.",
+"Trim no-sale category and SnowTek ad spend.",
+"Look into the rise in refunds."
+],
+"data_ask": [
+"December deal and coupon plan.",
+"Review tracking turned on in Sellerise.",
+"Inventory sheet date on the weekly page (it shows only the week number).",
+"Category / brand impression share (Brand Analytics)."
+]
+}

@@ -1,0 +1,430 @@
+{
+ "_source": "Sellerise MCP, account Dormeo, marketplace US, pulled 2026-12-15 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 16 – 22",
+   "revenue": 106600.06,
+   "units": 318,
+   "orders": 304,
+   "impressions": 518480,
+   "clicks": 3871,
+   "refundUnits": 25,
+   "refundRate": 8.22,
+   "spend": 6767.23,
+   "adSales": 54619.77,
+   "acos": 12.39,
+   "tacos": 6.35
+  },
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 156861.73,
+   "units": 455,
+   "orders": 445,
+   "impressions": 768894,
+   "clicks": 4924,
+   "refundUnits": 13,
+   "refundRate": 2.92,
+   "spend": 9844.6,
+   "adSales": 80628.42,
+   "acos": 12.21,
+   "tacos": 6.28
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 96028.1,
+   "units": 268,
+   "orders": 264,
+   "impressions": 614473,
+   "clicks": 3485,
+   "refundUnits": 18,
+   "refundRate": 6.82,
+   "spend": 5790.01,
+   "adSales": 45378.57,
+   "acos": 12.76,
+   "tacos": 6.03
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 78926.77,
+   "units": 206,
+   "orders": 206,
+   "impressions": 599750,
+   "clicks": 3313,
+   "refundUnits": 21,
+   "refundRate": 10.19,
+   "spend": 5660.43,
+   "adSales": 37210.04,
+   "acos": 15.21,
+   "tacos": 7.17,
+   "net": 49579.66,
+   "refunds": 6112.98,
+   "adOrders": 104,
+   "cpc": 1.71,
+   "cvr": 3.14
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-13",
+  "days": 13,
+  "revenue": 141365.07,
+  "units": 379,
+  "orders": 375,
+  "spend": 9965.71,
+  "adSales": 70426.91,
+  "acos": 14.15,
+  "tacos": 7.05,
+  "refundRate": 10.13
+ },
+ "mtdLY": {
+  "through": "2025-12-13",
+  "days": 13,
+  "revenue": 228284.7,
+  "units": 631,
+  "orders": 607,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 6.26
+ },
+ "daily": [
+  [
+   "2026-11-30",
+   33476.24,
+   1478.83,
+   14472.5,
+   94,
+   43
+  ],
+  [
+   "2026-12-01",
+   11411.22,
+   743.69,
+   5738.8,
+   34,
+   16
+  ],
+  [
+   "2026-12-02",
+   9923.17,
+   552.39,
+   4352.39,
+   29,
+   13
+  ],
+  [
+   "2026-12-03",
+   11131.46,
+   507.21,
+   5858.59,
+   30,
+   16
+  ],
+  [
+   "2026-12-04",
+   7028.12,
+   658.98,
+   4461.25,
+   18,
+   12
+  ],
+  [
+   "2026-12-05",
+   9194.08,
+   853.06,
+   3562,
+   22,
+   8
+  ],
+  [
+   "2026-12-06",
+   13863.81,
+   995.85,
+   6933.04,
+   37,
+   19
+  ],
+  [
+   "2026-12-07",
+   12185.32,
+   645.12,
+   6217,
+   34,
+   17
+  ],
+  [
+   "2026-12-08",
+   7482.6,
+   626.58,
+   3706.04,
+   23,
+   11
+  ],
+  [
+   "2026-12-09",
+   10142.62,
+   629.58,
+   6344.03,
+   26,
+   17
+  ],
+  [
+   "2026-12-10",
+   8739.78,
+   711.85,
+   4175,
+   20,
+   10
+  ],
+  [
+   "2026-12-11",
+   12298.22,
+   840.21,
+   6147.99,
+   30,
+   17
+  ],
+  [
+   "2026-12-12",
+   10334.45,
+   1171.6,
+   3907.99,
+   27,
+   12
+  ],
+  [
+   "2026-12-13",
+   17743.78,
+   1035.49,
+   6711.99,
+   46,
+   20
+  ]
+ ],
+ "searchTerms": {
+  "total": 342,
+  "winners": 8,
+  "harvest": 3,
+  "negative": 16,
+  "noPurchase": 22,
+  "rows": [
+   [
+    "dormeo mattress topper",
+    "SP",
+    9469,
+    248,
+    15,
+    519.98,
+    5344.05
+   ],
+   [
+    "dormeo mattress topper queen",
+    "SP",
+    6439,
+    146,
+    8,
+    432.17,
+    3288
+   ],
+   [
+    "dormeo 3\" premium mattress topper",
+    "SP",
+    412,
+    55,
+    5,
+    136.52,
+    1895
+   ],
+   [
+    "dormeo mattress topper king",
+    "SP",
+    16279,
+    106,
+    4,
+    329.56,
+    1422.99
+   ],
+   [
+    "dormeo mattress toppers",
+    "SP",
+    9356,
+    139,
+    4,
+    108.74,
+    1422
+   ],
+   [
+    "dormeo mattress topper full size",
+    "SP",
+    1567,
+    20,
+    3,
+    44.03,
+    1190
+   ],
+   [
+    "dormeo mattress pads",
+    "SP",
+    1,
+    1,
+    2,
+    1.63,
+    798
+   ],
+   [
+    "dormeo mattress topper",
+    "SB",
+    3720,
+    78,
+    2,
+    220.77,
+    598
+   ]
+  ],
+  "category": [
+   [
+    "mattress topper",
+    "SP",
+    79943,
+    197,
+    3,
+    360.21,
+    1023
+   ],
+   [
+    "viscosoft mattress topper",
+    "SP",
+    17126,
+    49,
+    1,
+    121.02,
+    495
+   ],
+   [
+    "split king mattress topper",
+    "SP",
+    887,
+    10,
+    1,
+    15.89,
+    495
+   ],
+   [
+    "tempur topper",
+    "SP",
+    337,
+    2,
+    1,
+    2.95,
+    495
+   ],
+   [
+    "saatva micro-coil mattress topper",
+    "SB",
+    0,
+    0,
+    1,
+    0,
+    495
+   ]
+  ]
+ },
+ "targets": {
+  "total": 550,
+  "winners": 32,
+  "needsAttention": 70,
+  "highAcos": 0,
+  "noSales": 22,
+  "lowCtr": 32,
+  "rows": [
+   [
+    "mattress topper",
+    "Exact",
+    "Category",
+    236.83,
+    698,
+    33.93,
+    155,
+    2
+   ],
+   [
+    "dormeo",
+    "Phrase",
+    "Brand",
+    164.96,
+    777.05,
+    21.23,
+    141,
+    3
+   ],
+   [
+    "dormeo",
+    "Exact",
+    "Brand",
+    159.04,
+    0,
+    null,
+    47,
+    0
+   ],
+   [
+    "queen size mattress topper memory foam",
+    "Exact",
+    "Category",
+    129.97,
+    0,
+    null,
+    7,
+    0
+   ],
+   [
+    "+dormeo +topper +king",
+    "Broad",
+    "Brand",
+    108.09,
+    0,
+    null,
+    51,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false,
+  "periodReviews": 0,
+  "note": "Sellerise shows 0 reviews dated in the last 90 days for all 7 review ASINs it returned; current listing ratings below",
+  "ratings": {
+   "Premium topper (Queen/Twin listing)": 4.2,
+   "Dark King pillow": 3.7,
+   "Mattress protector (Twin XL, older)": 3.8,
+   "Essentials topper": 4.4,
+   "SnowTek topper": 3.6,
+   "Mattress protector (Twin)": 4.2,
+   "SnowTek sheets": 4.6
+  }
+ },
+ "alerts": {
+  "total": 229,
+  "actionable": 53,
+  "critical": 32,
+  "warning": 21,
+  "byType": {
+   "Listing price": 60,
+   "Listing images": 35,
+   "Buy Box gained": 24,
+   "Buy Box lost": 24,
+   "Inactive": 21,
+   "Title": 16,
+   "Out of stock": 15,
+   "Title differentiation": 12,
+   "Days of supply": 6,
+   "Low inventory fee": 5,
+   "Reimbursable units": 5,
+   "Dimensions": 2,
+   "Stranded": 1,
+   "Badge gained": 1,
+   "Description": 1,
+   "Rating star dropped": 1
+  }
+ }
+}
