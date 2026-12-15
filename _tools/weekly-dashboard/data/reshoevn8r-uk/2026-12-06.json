@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP. W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
+  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP. productSales used (matches Seller Central). W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -9,8 +9,8 @@
     "end": "2026-12-05"
   },
   "current": {
-    "revenue": 2171.03,
-    "productSales": 2171.03,
+    "revenue": 1817.31,
+    "productSales": 1817.31,
     "salesTaxes": 344.92,
     "units": 79,
     "ppcSpend": 560.33,

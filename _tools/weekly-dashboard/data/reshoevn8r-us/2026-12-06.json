@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Reshoevn8r, marketplace US. W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
+  "_source": "Sellerise MCP, account Reshoevn8r, marketplace US. productSales used (matches Seller Central). W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -9,8 +9,8 @@
     "end": "2026-12-05"
   },
   "current": {
-    "revenue": 52330.31,
-    "productSales": 52330.31,
+    "revenue": 49281.34,
+    "productSales": 49281.34,
     "salesTaxes": 0,
     "units": 1700,
     "ppcSpend": 4819.17,

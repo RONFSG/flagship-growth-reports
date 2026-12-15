@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Reshoevn8r, marketplace CA, targetCurrency CAD. W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
+  "_source": "Sellerise MCP, account Reshoevn8r, marketplace CA, targetCurrency CAD. productSales used (matches Seller Central). W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -9,8 +9,8 @@
     "end": "2026-12-05"
   },
   "current": {
-    "productSales": 5219.93,
-    "revenue": 5219.93,
+    "productSales": 4701.06,
+    "revenue": 4701.06,
     "salesTaxes": 0,
     "units": 107,
     "orders": 107,
