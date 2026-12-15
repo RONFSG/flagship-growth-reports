@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP, brand 'Dormeo US'. Totals/daily via amazon_get_sales_summary (Ordered Product Sales; no tax split, salesTaxes=0), ads via amazon_get_ads_summary (SP+SB+SD), per-ASIN via amazon_get_sales_by_asin. Total Sales = productSales. Dec 13 sales and all Dec ad days not yet final (attribution still rising). Pulled 2026-12-15.",
+  "_source": "Sellerise MCP, account Dormeo, marketplace US, targetCurrency USD. Totals/daily via get_account_metrics (groupBy none, per day), per-ASIN units/sessions/revenue via get_products, per-ASIN productSales via get_account_metrics asin=. Total Sales = productSales. Dec 13 and recent ad attribution not final. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-07",
     "end": "2026-12-13"
@@ -9,109 +9,109 @@
     "end": "2026-12-06"
   },
   "current": {
-    "revenue": 74039.05,
+    "revenue": 78926.77,
     "productSales": 74039.05,
-    "salesTaxes": 0,
+    "salesTaxes": 4873.57,
     "units": 206,
-    "ppcSpend": 5335.8,
-    "ppcSales": 34106.04,
-    "ppcClicks": 3196,
-    "ppcImpressions": 591149,
-    "ppcOrders": 96
+    "ppcSpend": 5660.43,
+    "ppcSales": 37210.04,
+    "ppcClicks": 3313,
+    "ppcImpressions": 599724,
+    "ppcOrders": 104
   },
   "prev": {
-    "revenue": 92391.78,
+    "revenue": 96044.13,
     "productSales": 92391.78,
-    "salesTaxes": 0,
+    "salesTaxes": 6356.71,
     "units": 267,
-    "ppcSpend": 5402.53,
-    "ppcSales": 45011.87,
-    "ppcClicks": 3322,
-    "ppcImpressions": 600530,
-    "ppcOrders": 125
+    "ppcSpend": 5782.5,
+    "ppcSales": 47689.37,
+    "ppcClicks": 3478,
+    "ppcImpressions": 619585,
+    "ppcOrders": 133
   },
   "daily": [
     {
       "date": "2026-12-07",
-      "revenue": 11464.98,
-      "salesTaxes": 0,
+      "revenue": 12185.32,
+      "salesTaxes": 720.34,
       "productSales": 11464.98
     },
     {
       "date": "2026-12-08",
-      "revenue": 7035.99,
-      "salesTaxes": 0,
+      "revenue": 7482.6,
+      "salesTaxes": 446.61,
       "productSales": 7035.99
     },
     {
       "date": "2026-12-09",
-      "revenue": 9486.03,
-      "salesTaxes": 0,
+      "revenue": 10142.62,
+      "salesTaxes": 656.59,
       "productSales": 9486.03
     },
     {
       "date": "2026-12-10",
-      "revenue": 8178.05,
-      "salesTaxes": 0,
+      "revenue": 8739.78,
+      "salesTaxes": 561.73,
       "productSales": 8178.05
     },
     {
       "date": "2026-12-11",
-      "revenue": 11420.99,
-      "salesTaxes": 0,
+      "revenue": 12298.22,
+      "salesTaxes": 877.23,
       "productSales": 11420.99
     },
     {
       "date": "2026-12-12",
-      "revenue": 9707.99,
-      "salesTaxes": 0,
+      "revenue": 10334.45,
+      "salesTaxes": 626.46,
       "productSales": 9707.99
     },
     {
       "date": "2026-12-13",
-      "revenue": 16745.02,
-      "salesTaxes": 0,
+      "revenue": 17743.78,
+      "salesTaxes": 984.61,
       "productSales": 16745.02
     }
   ],
   "insights": [
-    "**Weekly Highlights \u2014** Dormeo US generated $74,039 in total sales on 206 units for Week 50, closing strong with Sun Dec 13 the peak day at $16,745. The Full topper grew 24.3% to $9,016 and the Twin XL rose 21.7% to $4,550 on a 6.6% CVR, while the Queen led at $36,648.",
-    "**Metrics to Watch \u2014** The 19.9% easing from $92,391 was primarily driven by the prior week including Cyber Monday, a natural post-event normalization, with ad spend held steady at $5,335 vs $5,402. The King topper was the main SKU drag at $8,415 (-63.0%) as its CVR slipped to 1.7% while sessions held at 990. Organic revenue held at $39,933, and we are focusing on King conversion to restore volume.",
-    "**Ad Spend Efficiency \u2014** ROAS was 6.39x on a 15.6% ACOS, with PPC revenue of $34,106 on flat spend; TACoS rose to 7.2% from 5.85% as Cyber Monday ad sales rolled off. Ad CTR was 0.54% with a 3.00% ad CVR \u2014 we are trimming low-converting King targets to bring ROAS back toward the 8.33x prior-week level.",
-    "**Actions This Week \u2014** We will cut bids on non-converting King topper search terms and shift that budget to the Full and Twin XL toppers, which grew 24.3% and 21.7% WoW. We will also test gift-focused ad creative on the Queen topper to lift ad CTR above 0.54% heading into the final holiday shipping window, building on the Sun Dec 13 $16,745 peak."
+    "**Weekly Highlights \u2014** Dormeo US generated $74,039 in total sales on 206 units for Week 50, closing strong with Sun Dec 13 the peak day at $16,745. The Full topper grew 24.3% to $9,016 and the Twin XL rose 21.7% to $4,550 on a 6.6% CVR, while the Queen led at $36,249.",
+    "**Metrics to Watch \u2014** The 19.9% easing from $92,391 was primarily driven by the prior week including Cyber Monday, a natural post-event normalization, with ad spend held steady at $5,660 vs $5,782. The King topper was the main SKU drag at $8,415 (-63.0%) as its CVR slipped to 1.7% while sessions held at 990. Organic revenue held at $36,829, and we are focusing on King conversion to restore volume.",
+    "**Ad Spend Efficiency \u2014** ROAS was 6.57x on a 15.2% ACOS, with PPC revenue of $37,210 on near-flat spend; TACoS rose to 7.6% from 6.26% as Cyber Monday ad sales rolled off. Ad CTR was 0.55% with a 3.14% ad CVR \u2014 we are trimming low-converting King targets to bring ROAS back toward the 8.25x prior-week level.",
+    "**Actions This Week \u2014** We will cut bids on non-converting King topper search terms and shift that budget to the Full and Twin XL toppers, which grew 24.3% and 21.7% WoW. We will also test gift-focused ad creative on the Queen topper to lift ad CTR above 0.55% heading into the final holiday shipping window, building on the Sun Dec 13 $16,745 peak."
   ],
   "products": [
     {
       "asin": "B07WFHMD2V",
       "title": "Dormeo Premium Queen Breathable Mattress Topper - Octaspring",
       "cur": {
-        "revenue": 36648.15,
-        "salesTaxes": 0,
-        "units": 92,
+        "revenue": 38456.71,
+        "salesTaxes": 2207.56,
+        "units": 91,
         "sessions": 2484,
-        "productSales": 36648.15
+        "productSales": 36249.15
       },
       "prev": {
-        "revenue": 44229.15,
-        "salesTaxes": 0,
-        "units": 125,
+        "revenue": 45387.55,
+        "salesTaxes": 2995.2,
+        "units": 123,
         "sessions": 3026,
-        "productSales": 44229.15
+        "productSales": 43510.95
       }
     },
     {
       "asin": "B07WGHV3DS",
       "title": "Dormeo Premium Full Breathable Mattress Topper - Octaspring",
       "cur": {
-        "revenue": 9016,
-        "salesTaxes": 0,
+        "revenue": 9723.65,
+        "salesTaxes": 707.65,
         "units": 23,
         "sessions": 624,
         "productSales": 9016
       },
       "prev": {
-        "revenue": 7252,
-        "salesTaxes": 0,
+        "revenue": 7619.83,
+        "salesTaxes": 552.07,
         "units": 19,
         "sessions": 537,
         "productSales": 7252
@@ -121,15 +121,15 @@
       "asin": "B07WGH7QNP",
       "title": "Dormeo Premium King Breathable Mattress Topper - Octaspring",
       "cur": {
-        "revenue": 8415,
-        "salesTaxes": 0,
+        "revenue": 8999.39,
+        "salesTaxes": 584.39,
         "units": 17,
         "sessions": 990,
         "productSales": 8415
       },
       "prev": {
-        "revenue": 22745.25,
-        "salesTaxes": 0,
+        "revenue": 23471.16,
+        "salesTaxes": 1488.21,
         "units": 52,
         "sessions": 1137,
         "productSales": 22745.25
@@ -139,15 +139,15 @@
       "asin": "B07WJMHJ2P",
       "title": "Dormeo Premium Twin Breathable Mattress Topper - Octaspring",
       "cur": {
-        "revenue": 5980,
-        "salesTaxes": 0,
+        "revenue": 6402.88,
+        "salesTaxes": 422.88,
         "units": 20,
         "sessions": 431,
         "productSales": 5980
       },
       "prev": {
-        "revenue": 5770.7,
-        "salesTaxes": 0,
+        "revenue": 5833.68,
+        "salesTaxes": 370.95,
         "units": 20,
         "sessions": 381,
         "productSales": 5770.7
@@ -157,15 +157,15 @@
       "asin": "B07WHHQBQX",
       "title": "Dormeo Premium Twin XL Breathable Mattress Topper - Octaspring",
       "cur": {
-        "revenue": 4550,
-        "salesTaxes": 0,
+        "revenue": 4813.65,
+        "salesTaxes": 263.65,
         "units": 14,
         "sessions": 213,
         "productSales": 4550
       },
       "prev": {
-        "revenue": 3737.5,
-        "salesTaxes": 0,
+        "revenue": 3861.77,
+        "salesTaxes": 273.77,
         "units": 12,
         "sessions": 250,
         "productSales": 3737.5
@@ -175,15 +175,15 @@
       "asin": "B07WGHBD5W",
       "title": "Dormeo Premium California King Breathable Mattress Topper - Octaspring",
       "cur": {
-        "revenue": 4455,
-        "salesTaxes": 0,
-        "units": 9,
+        "revenue": 4267.77,
+        "salesTaxes": 307.77,
+        "units": 8,
         "sessions": 269,
-        "productSales": 4455
+        "productSales": 3960
       },
       "prev": {
-        "revenue": 3910.5,
-        "salesTaxes": 0,
+        "revenue": 4114.14,
+        "salesTaxes": 292.74,
         "units": 9,
         "sessions": 371,
         "productSales": 3910.5
@@ -193,15 +193,15 @@
       "asin": "B09KDRCK2C",
       "title": "Dormeo Premium Split King Breathable Mattress Topper - Octaspring",
       "cur": {
-        "revenue": 1980,
-        "salesTaxes": 0,
+        "revenue": 2142.12,
+        "salesTaxes": 162.12,
         "units": 4,
         "sessions": 114,
         "productSales": 1980
       },
       "prev": {
-        "revenue": 2796.75,
-        "salesTaxes": 0,
+        "revenue": 2959.79,
+        "salesTaxes": 207.59,
         "units": 6,
         "sessions": 168,
         "productSales": 2796.75
@@ -211,15 +211,15 @@
       "asin": "B09HQX677X",
       "title": "Dormeo Dark King Bed Pillow - Octaspring Gel & Memory Foam",
       "cur": {
-        "revenue": 1299.9,
-        "salesTaxes": 0,
+        "revenue": 1378.62,
+        "salesTaxes": 64.57,
         "units": 11,
         "sessions": 167,
         "productSales": 1299.9
       },
       "prev": {
-        "revenue": 844.93,
-        "salesTaxes": 0,
+        "revenue": 829.89,
+        "salesTaxes": 33.06,
         "units": 7,
         "sessions": 178,
         "productSales": 844.93
