@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP. Totals/daily/per-ASIN revenue via get_account_metrics; products via get_products salesProfitSummaryByAsin. Total Sales = revenue (gross incl. VAT) to match Seller Central. Pulled 2026-12-14.",
+  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP. W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -9,14 +9,14 @@
     "end": "2026-12-05"
   },
   "current": {
-    "revenue": 2208.79,
-    "productSales": 2208.79,
+    "revenue": 2171.03,
+    "productSales": 2171.03,
     "salesTaxes": 344.92,
-    "units": 81,
+    "units": 79,
     "ppcSpend": 560.33,
     "ppcSales": 903.86,
     "ppcClicks": 475,
-    "ppcImpressions": 411113,
+    "ppcImpressions": 410853,
     "ppcOrders": 40
   },
   "prev": {
@@ -221,9 +221,9 @@
     }
   ],
   "insights": [
-    "**Weekly Highlights —** The 8oz All-Natural Shoe Cleaning Solution more than doubled to $341 (+119.1%) on 18 units, with CVR up to 14.2%, and the Original Kit jumped to $132 (+288.9%). Organic revenue held firm at $1,304 (-3.2% WoW), and Sun Dec 6 led the week at $539, followed by Mon Dec 7 at $517.",
-    "**Metrics to Watch —** The easing in total sales to $2,208 (-20.6% from $2,783) was primarily driven by a planned pullback in ad spend to $560 (prior $810), which brought PPC revenue to $903 (-37.0%), set against a prior week that included Cyber Monday. Organic held at $1,304 (-3.2%), so the core demand base stayed intact. The Essential Kit eased to $669 (-26.7%) on sessions of 186 (-26.2%) and the Shoe Cleaner Kit to $552 (-35.2%), while the 16oz Solution kept a strong 19.3% CVR. We are redirecting ad support to the two hero kits to restore their traffic.",
-    "**Ad Spend Efficiency —** TACoS improved to 25.4% from 29.11% as spend was trimmed to $560, so a larger share of sales now comes without paid support. ROAS came in at 1.61x (prior 1.77x) with ACOS at 62.0%, and ad CVR held at 8.42% on a 0.12% ad CTR. Spend was pared back after the Cyber Monday push to protect margin, and we are now tightening placements so each pound works harder.",
-    "**Actions This Week —** We will shift budget from low-converting placements into Essential Kit and Shoe Cleaner Kit exact-match keywords to win back sessions above 186 and 169 respectively. We will scale the 8oz Cleaning Solution, now converting at 14.2%, with added Sponsored Products bids to build on its +119.1% lift. We will also cut bids on terms running above the 62.0% ACOS and test fresh Sponsored Brands creative to lift ad CTR above 0.12%."
+    "**Weekly Highlights \u2014** The 8oz All-Natural Shoe Cleaning Solution more than doubled to $341 (+119.1%) on 18 units, with CVR up to 14.2%, and the Original Kit jumped to $132 (+288.9%). Organic revenue held firm at $1,304 (-3.2% WoW), and Sun Dec 6 led the week at $539, followed by Mon Dec 7 at $517.",
+    "**Metrics to Watch \u2014** The easing in total sales to $2,208 (-20.6% from $2,783) was primarily driven by a planned pullback in ad spend to $560 (prior $810), which brought PPC revenue to $903 (-37.0%), set against a prior week that included Cyber Monday. Organic held at $1,304 (-3.2%), so the core demand base stayed intact. The Essential Kit eased to $669 (-26.7%) on sessions of 186 (-26.2%) and the Shoe Cleaner Kit to $552 (-35.2%), while the 16oz Solution kept a strong 19.3% CVR. We are redirecting ad support to the two hero kits to restore their traffic.",
+    "**Ad Spend Efficiency \u2014** TACoS improved to 25.4% from 29.11% as spend was trimmed to $560, so a larger share of sales now comes without paid support. ROAS came in at 1.61x (prior 1.77x) with ACOS at 62.0%, and ad CVR held at 8.42% on a 0.12% ad CTR. Spend was pared back after the Cyber Monday push to protect margin, and we are now tightening placements so each pound works harder.",
+    "**Actions This Week \u2014** We will shift budget from low-converting placements into Essential Kit and Shoe Cleaner Kit exact-match keywords to win back sessions above 186 and 169 respectively. We will scale the 8oz Cleaning Solution, now converting at 14.2%, with added Sponsored Products bids to build on its +119.1% lift. We will also cut bids on terms running above the 62.0% ACOS and test fresh Sponsored Brands creative to lift ad CTR above 0.12%."
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP. brand=Reshoevn8r CA, marketplace=CA (CAD). Sales: amazon_get_sales_summary. Ads: amazon_get_ads_summary (SP 7d + SB/SD 14d attribution). Pulled 2026-12-15.",
+  "_source": "Sellerise MCP, account Reshoevn8r, marketplace CA, targetCurrency CAD. W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -9,18 +9,18 @@
     "end": "2026-12-05"
   },
   "current": {
-    "productSales": 4701.06,
-    "revenue": 4701.06,
+    "productSales": 5219.93,
+    "revenue": 5219.93,
     "salesTaxes": 0,
     "units": 107,
     "orders": 107,
     "sessions": 1483,
     "pageViews": 2010,
-    "ppcSales": 2804.25,
+    "ppcSales": 2864.01,
     "ppcSpend": 1320.64,
     "ppcClicks": 932,
-    "ppcImpressions": 328504,
-    "ppcOrders": 65
+    "ppcImpressions": 328605,
+    "ppcOrders": 67
   },
   "prev": {
     "productSales": 5770.84,

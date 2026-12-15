@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP. brand=Reshoevn8r US, marketplace=US. Sales: amazon_get_sales_summary. Ads: amazon_get_ads_summary (SP 7d + SB/SD 14d attribution). Pulled 2026-12-15. PPC updated from $22,059.74\u2192$24,357.70.",
+  "_source": "Sellerise MCP, account Reshoevn8r, marketplace US. W50 2026-12-06 to 2026-12-12. Pulled 2026-12-15.",
   "week": {
     "start": "2026-12-06",
     "end": "2026-12-12"
@@ -9,15 +9,15 @@
     "end": "2026-12-05"
   },
   "current": {
-    "revenue": 49422.86,
-    "productSales": 49422.86,
+    "revenue": 52330.31,
+    "productSales": 52330.31,
     "salesTaxes": 0,
-    "units": 1706,
-    "ppcSpend": 4820.38,
-    "ppcSales": 24357.7,
-    "ppcClicks": 5193,
-    "ppcImpressions": 1065129,
-    "ppcOrders": 812
+    "units": 1700,
+    "ppcSpend": 4819.17,
+    "ppcSales": 25254.18,
+    "ppcClicks": 5192,
+    "ppcImpressions": 1065020,
+    "ppcOrders": 845
   },
   "prev": {
     "revenue": 51397.03,
