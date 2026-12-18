@@ -143,5 +143,19 @@
     "currency": "CAD",
     "currencySymbol": "$",
     "weekStart": "monday"
+  },
+  "sophies-organics": {
+    "brand": "Sophie's Organics",
+    "account": "Sophie's Organics",
+    "marketplace": "US",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "weekStart": "sunday",
+    "email": {
+      "to": [
+        "jared@sophiesorganics.com"
+      ],
+      "am": "asad@flagshipgrowth.com"
+    }
   }
 }
