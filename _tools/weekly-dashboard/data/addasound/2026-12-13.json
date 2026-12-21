@@ -1,0 +1,157 @@
+{
+  "_source": "Flagship MCP (brand \"Addasound\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 274.3,
+    "productSales": 274.3,
+    "salesTaxes": 0,
+    "units": 5,
+    "ppcSpend": 610.51,
+    "ppcSales": 222.75,
+    "ppcClicks": 279,
+    "ppcImpressions": 90126,
+    "ppcOrders": 4
+  },
+  "prev": {
+    "revenue": 194.35,
+    "productSales": 194.35,
+    "salesTaxes": 0,
+    "units": 3,
+    "ppcSpend": 485.56,
+    "ppcSales": 142.8,
+    "ppcClicks": 187,
+    "ppcImpressions": 93621,
+    "ppcOrders": 2
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 111.47,
+      "salesTaxes": 0,
+      "productSales": 111.47
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 162.83,
+      "salesTaxes": 0,
+      "productSales": 162.83
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0HCRH3V8J",
+      "title": "ADDASOUND Crystal SR2731 USB Headset with Noise Cancelling Mic, Mono",
+      "cur": {
+        "productSales": 111.28,
+        "revenue": 111.28,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 14
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 16
+      }
+    },
+    {
+      "asin": "B0BSV7V95M",
+      "title": "ADDASOUND Epic 302 USB Headset with Noise Cancelling Mic and DSP, Stereo",
+      "cur": {
+        "productSales": 103.1,
+        "revenue": 103.1,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 43
+      },
+      "prev": {
+        "productSales": 51.55,
+        "revenue": 51.55,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 29
+      }
+    },
+    {
+      "asin": "B07WNKL6PB",
+      "title": "ADDASOUND Crystal 2732 QD Call Center Headset, Dual-Ear, Noise Cancelling",
+      "cur": {
+        "productSales": 59.92,
+        "revenue": 59.92,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 18
+      },
+      "prev": {
+        "productSales": 59.92,
+        "revenue": 59.92,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 21
+      }
+    },
+    {
+      "asin": "B0BSV6XGGT",
+      "title": "ADDASOUND Epic 512 USB Headset with Dual Noise Cancelling Mics, Stereo",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 20
+      },
+      "prev": {
+        "productSales": 82.88,
+        "revenue": 82.88,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 30
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Addasound grew total sales 41.1% to $274 on 5 units. The Epic 302 USB Headset doubled to $103 (+100.0%), and the Crystal SR2731 USB Headset added $111 on a 14.3% CVR. Tuesday, Dec 15 was the peak day at $162.",
+    "**Metrics to Watch —** Sales landed on only two days, and the Epic 512 USB Headset recorded $0 on 20 sessions. Organic revenue was $51, so ads are carrying most of the volume. We are reviewing pricing and offer on the Epic 512 so its traffic converts.",
+    "**Ad Spend Efficiency —** ROAS improved to 0.36x from 0.29x and TACoS eased to 222.6% from 249.84% as PPC revenue rose 56.0% to $222. Ad spend of $610 (prior $485) is running at a 274.1% ACOS with a 1.43% ad CVR, so we are tightening targeting to the terms that actually convert.",
+    "**Actions This Week —** We will pause search terms with clicks and no orders and concentrate budget on the Crystal SR2731 and Epic 302 USB Headsets, which converted this week. We will also lower bids to bring ACOS down from 274.1%."
+  ]
+}
