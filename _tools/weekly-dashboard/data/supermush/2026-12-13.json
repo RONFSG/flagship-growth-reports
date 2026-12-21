@@ -1,0 +1,229 @@
+{
+  "_source": "Flagship MCP (brand \"SuperMush\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 11920.27,
+    "productSales": 11920.27,
+    "salesTaxes": 0,
+    "units": 475,
+    "ppcSpend": 3597.28,
+    "ppcSales": 3786.46,
+    "ppcClicks": 1372,
+    "ppcImpressions": 233425,
+    "ppcOrders": 139
+  },
+  "prev": {
+    "revenue": 9306.47,
+    "productSales": 9306.47,
+    "salesTaxes": 0,
+    "units": 393,
+    "ppcSpend": 1541.69,
+    "ppcSales": 1955.46,
+    "ppcClicks": 694,
+    "ppcImpressions": 115866,
+    "ppcOrders": 82
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 1418.46,
+      "salesTaxes": 0,
+      "productSales": 1418.46
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 1861.5,
+      "salesTaxes": 0,
+      "productSales": 1861.5
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 1586.53,
+      "salesTaxes": 0,
+      "productSales": 1586.53
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 1259.31,
+      "salesTaxes": 0,
+      "productSales": 1259.31
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 2045.57,
+      "salesTaxes": 0,
+      "productSales": 2045.57
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 1585.54,
+      "salesTaxes": 0,
+      "productSales": 1585.54
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 2163.36,
+      "salesTaxes": 0,
+      "productSales": 2163.36
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0CLN1NQJ3",
+      "title": "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 60 Count",
+      "cur": {
+        "productSales": 4883.64,
+        "revenue": 4883.64,
+        "salesTaxes": 0,
+        "units": 136,
+        "sessions": 290
+      },
+      "prev": {
+        "productSales": 3347.07,
+        "revenue": 3347.07,
+        "salesTaxes": 0,
+        "units": 93,
+        "sessions": 227
+      }
+    },
+    {
+      "asin": "B0CLN17M2D",
+      "title": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 60 Count",
+      "cur": {
+        "productSales": 2627.27,
+        "revenue": 2627.27,
+        "salesTaxes": 0,
+        "units": 73,
+        "sessions": 503
+      },
+      "prev": {
+        "productSales": 2585.36,
+        "revenue": 2585.36,
+        "salesTaxes": 0,
+        "units": 72,
+        "sessions": 289
+      }
+    },
+    {
+      "asin": "B0CLN3LQF6",
+      "title": "SuperMush Daily Energy Gummies - Lion's Mane & Cordyceps - 60 Count",
+      "cur": {
+        "productSales": 1331.63,
+        "revenue": 1331.63,
+        "salesTaxes": 0,
+        "units": 37,
+        "sessions": 116
+      },
+      "prev": {
+        "productSales": 1115.69,
+        "revenue": 1115.69,
+        "salesTaxes": 0,
+        "units": 31,
+        "sessions": 79
+      }
+    },
+    {
+      "asin": "B0G6HMFPMZ",
+      "title": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 28 Count",
+      "cur": {
+        "productSales": 809.13,
+        "revenue": 809.13,
+        "salesTaxes": 0,
+        "units": 45,
+        "sessions": 249
+      },
+      "prev": {
+        "productSales": 446.79,
+        "revenue": 446.79,
+        "salesTaxes": 0,
+        "units": 25,
+        "sessions": 126
+      }
+    },
+    {
+      "asin": "B0F1B3ST2V",
+      "title": "SuperMush Daily Creatine Gummies - Strength & Recovery - 60 Count",
+      "cur": {
+        "productSales": 724.71,
+        "revenue": 724.71,
+        "salesTaxes": 0,
+        "units": 29,
+        "sessions": 174
+      },
+      "prev": {
+        "productSales": 649.74,
+        "revenue": 649.74,
+        "salesTaxes": 0,
+        "units": 26,
+        "sessions": 76
+      }
+    },
+    {
+      "asin": "B0G6J12SZ8",
+      "title": "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 28 Count",
+      "cur": {
+        "productSales": 484.89,
+        "revenue": 484.89,
+        "salesTaxes": 0,
+        "units": 27,
+        "sessions": 112
+      },
+      "prev": {
+        "productSales": 539.7,
+        "revenue": 539.7,
+        "salesTaxes": 0,
+        "units": 30,
+        "sessions": 71
+      }
+    },
+    {
+      "asin": "B0G6HZ5Y7V",
+      "title": "SuperMush Daily Energy Gummies - Lion's Mane & Cordyceps - 28 Count",
+      "cur": {
+        "productSales": 435.8,
+        "revenue": 435.8,
+        "salesTaxes": 0,
+        "units": 28,
+        "sessions": 95
+      },
+      "prev": {
+        "productSales": 296.21,
+        "revenue": 296.21,
+        "salesTaxes": 0,
+        "units": 19,
+        "sessions": 65
+      }
+    },
+    {
+      "asin": "B0GLHZKB9Q",
+      "title": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 10 Count",
+      "cur": {
+        "productSales": 383.52,
+        "revenue": 383.52,
+        "salesTaxes": 0,
+        "units": 48,
+        "sessions": 438
+      },
+      "prev": {
+        "productSales": 589.94,
+        "revenue": 589.94,
+        "salesTaxes": 0,
+        "units": 74,
+        "sessions": 565
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** SuperMush grew total sales 28.1% to $11,920 on 475 units. The Daily Sleep Gummies 60 Count led the way at $4,883 (+45.9%) with a 46.9% CVR, the Passion 28 Count jumped to $809 (+81.1%), and organic revenue rose 10.6% to $8,133. Saturday, Dec 19 was the peak day at $2,163.",
+    "**Metrics to Watch —** Several 60-count SKUs drew much more traffic but converted at lower rates — Passion 60 Count sessions rose 74.0% while CVR moved to 14.5%, and Creatine 60 Count sessions rose 128.9% with CVR at 16.7%. Revenue still grew on both ($2,627 and $724). We are refining targeting so this new traffic converts closer to the Sleep line's levels.",
+    "**Ad Spend Efficiency —** Ad spend was deliberately scaled from $1,541 to $3,597 to capture demand, lifting PPC revenue 93.6% to $3,786. ROAS is 1.05x (prior 1.27x) with a 95.0% ACOS and 30.2% TACoS, so the next step is efficiency: ad CVR is 10.13% on a 0.59% ad CTR, and we are pruning non-converting search terms to bring ACOS down.",
+    "**Actions This Week —** We will move budget toward the Daily Sleep Gummies 60 Count, where CVR is 46.9%, and pause search terms that drove Passion and Creatine 60 Count clicks without orders. We will also add negative keywords and lower bids on terms above the 95.0% ACOS to bring ROAS back above 1.27x."
+  ]
+}
