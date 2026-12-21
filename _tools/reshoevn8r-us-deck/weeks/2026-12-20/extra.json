@@ -1,0 +1,434 @@
+{
+ "_source": "Sellerise MCP, account Reshoevn8r, marketplace US, pulled 2026-12-21 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 59359.58,
+   "units": 2259,
+   "orders": 2147,
+   "impressions": 1259640,
+   "clicks": 4900,
+   "refundUnits": 41,
+   "refundRate": 1.91,
+   "spend": 7047.8,
+   "adSales": 23692.52,
+   "acos": 29.75,
+   "tacos": 11.87
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 51826.25,
+   "units": 1789,
+   "orders": 1716,
+   "impressions": 1119202,
+   "clicks": 5255,
+   "refundUnits": 38,
+   "refundRate": 2.21,
+   "spend": 5629.79,
+   "adSales": 22651.12,
+   "acos": 24.85,
+   "tacos": 10.86
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 52689.7,
+   "units": 1730,
+   "orders": 1671,
+   "impressions": 1034651,
+   "clicks": 5114,
+   "refundUnits": 47,
+   "refundRate": 2.81,
+   "spend": 4734.67,
+   "adSales": 23289.2,
+   "acos": 20.33,
+   "tacos": 8.99
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 62039.87,
+   "units": 2005,
+   "orders": 1936,
+   "impressions": 932080,
+   "clicks": 4574,
+   "refundUnits": 33,
+   "refundRate": 1.7,
+   "spend": 4134.85,
+   "adSales": 26421.08,
+   "acos": 15.65,
+   "tacos": 6.66,
+   "net": 22902.19,
+   "refunds": 838.43,
+   "adOrders": 864,
+   "cpc": 0.9,
+   "cvr": 18.89
+  }
+ ],
+ "mtd": {
+  "revenue": 153210.87,
+  "units": 4960,
+  "orders": 4782,
+  "spend": 13388.85,
+  "adSales": 74473.33,
+  "acos": 17.98,
+  "tacos": 8.74,
+  "refundRate": 2.38,
+  "through": "2026-12-20",
+  "days": 20
+ },
+ "mtdLY": {
+  "revenue": 222636.24,
+  "units": 7410,
+  "orders": 7117,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 1.81
+ },
+ "daily": [
+  [
+   "2026-12-07",
+   7329.16,
+   711.14,
+   3246.27,
+   226,
+   116
+  ],
+  [
+   "2026-12-08",
+   7241.58,
+   661.8,
+   3125.63,
+   223,
+   105
+  ],
+  [
+   "2026-12-09",
+   7499.17,
+   672.17,
+   3324.07,
+   230,
+   114
+  ],
+  [
+   "2026-12-10",
+   6726.82,
+   564.55,
+   3101.78,
+   221,
+   103
+  ],
+  [
+   "2026-12-11",
+   7463.31,
+   586.14,
+   3097.42,
+   243,
+   108
+  ],
+  [
+   "2026-12-12",
+   7154.58,
+   759.37,
+   3650.84,
+   228,
+   115
+  ],
+  [
+   "2026-12-13",
+   9275.08,
+   779.5,
+   3743.19,
+   300,
+   118
+  ],
+  [
+   "2026-12-14",
+   8236.15,
+   726.03,
+   3919.63,
+   263,
+   133
+  ],
+  [
+   "2026-12-15",
+   8364.61,
+   605.46,
+   4150.78,
+   256,
+   129
+  ],
+  [
+   "2026-12-16",
+   9252.52,
+   572.98,
+   3636.97,
+   295,
+   124
+  ],
+  [
+   "2026-12-17",
+   8491.4,
+   498.17,
+   3675.64,
+   258,
+   116
+  ],
+  [
+   "2026-12-18",
+   9268.36,
+   478.27,
+   3745.28,
+   270,
+   114
+  ],
+  [
+   "2026-12-19",
+   8968.51,
+   605.69,
+   3638.9,
+   271,
+   116
+  ],
+  [
+   "2026-12-20",
+   9458.32,
+   648.25,
+   3653.88,
+   323,
+   132
+  ]
+ ],
+ "searchTerms": {
+  "total": 651,
+  "winners": 58,
+  "harvest": 19,
+  "negative": 0,
+  "noPurchase": 4,
+  "rows": [
+   [
+    "reshoev8r",
+    "SB",
+    3431,
+    227,
+    67,
+    170.91,
+    2916.98
+   ],
+   [
+    "reshoevn8r shoe cleaner kit",
+    "SB",
+    864,
+    79,
+    24,
+    35.69,
+    1048.12
+   ],
+   [
+    "reshoevn8r essential shoe cleaning kit",
+    "SB",
+    669,
+    42,
+    14,
+    30.03,
+    679.44
+   ],
+   [
+    "reshoevn8r",
+    "SP",
+    15752,
+    68,
+    17,
+    62.89,
+    508.69
+   ],
+   [
+    "reshoev8r",
+    "SP",
+    3357,
+    61,
+    12,
+    43.72,
+    311.24
+   ],
+   [
+    "reshoevn8r cleaning solution",
+    "SP",
+    1738,
+    26,
+    8,
+    32.3,
+    254.04
+   ],
+   [
+    "reshoevn8r",
+    "SB",
+    697,
+    33,
+    7,
+    31,
+    233.27
+   ],
+   [
+    "reshoevn8r signature shoe cleaning kit",
+    "SB",
+    106,
+    17,
+    5,
+    9.34,
+    211.4
+   ]
+  ],
+  "category": [
+   [
+    "shoe cleaner",
+    "SP",
+    17367,
+    107,
+    20,
+    163.37,
+    711.16
+   ],
+   [
+    "sneaker cleaner",
+    "SP",
+    16984,
+    76,
+    16,
+    144.77,
+    432.88
+   ],
+   [
+    "sneaker cleaner white shoes",
+    "SP",
+    4661,
+    53,
+    13,
+    48.11,
+    345.44
+   ],
+   [
+    "shoe cleaning kit",
+    "SB",
+    4943,
+    56,
+    7,
+    82.36,
+    337.16
+   ],
+   [
+    "shoe cleaner kit",
+    "SB",
+    2779,
+    27,
+    6,
+    31.98,
+    265.28
+   ]
+  ]
+ },
+ "targets": {
+  "total": 782,
+  "winners": 100,
+  "needsAttention": 82,
+  "highAcos": 20,
+  "noSales": 1,
+  "lowCtr": 45,
+  "rows": [
+   [
+    "shoe cleaning kit",
+    "Exact",
+    "Category",
+    109.03,
+    134.2,
+    81.24,
+    41,
+    4
+   ],
+   [
+    "sneaker wipe",
+    "Exact",
+    "Category",
+    97.01,
+    172.28,
+    56.31,
+    29,
+    6
+   ],
+   [
+    "sneaker cleaner",
+    "Exact",
+    "Category",
+    74.72,
+    146.64,
+    50.95,
+    20,
+    4
+   ],
+   [
+    "shoe spray protectant",
+    "Exact",
+    "Category",
+    41.81,
+    22.88,
+    182.74,
+    108,
+    1
+   ],
+   [
+    "shoe cleaner",
+    "Phrase",
+    "Category",
+    46.41,
+    150.4,
+    30.86,
+    36,
+    5
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false,
+  "note": "Sellerise shows 0 reviews dated in the last 90 days for the top 10 products it returned; current listing ratings on those products are 4.1 to 4.8 stars",
+  "currentRatings": {
+   "B08HSH7VHV": 4.7,
+   "B0BFG5NH7B": 4.8,
+   "B08TFDN7F3": 4.5,
+   "B08B5HQXJ5": 4.6,
+   "B0BWL4NB9H": 4.5,
+   "B08CJX3SDX": 4.5,
+   "B0FCKD54WY": 4.7,
+   "B0DJ4BSQ3D": 4.4,
+   "B0CKDN5WVQ": 4.7,
+   "B0FS38VB88": 4.1
+  }
+ },
+ "alerts": {
+  "total": 157,
+  "actionable": 21,
+  "critical": 8,
+  "warning": 13,
+  "byType": {
+   "Badge lost": 52,
+   "Badge gained": 49,
+   "Listing price": 7,
+   "Buy Box gained": 7,
+   "Parent ASIN changed": 6,
+   "Buy Box lost": 6,
+   "New reimbursable units": 5,
+   "Title": 4,
+   "Category": 3,
+   "Inactive": 3,
+   "Low stock": 3,
+   "Historical days of supply": 2,
+   "Title differentiation": 2,
+   "Out of stock": 2,
+   "Listing images": 1,
+   "Bullets": 1,
+   "Rating star gain": 1,
+   "Dimensions": 1,
+   "Description": 1,
+   "Low inventory fee": 1
+  }
+ }
+}

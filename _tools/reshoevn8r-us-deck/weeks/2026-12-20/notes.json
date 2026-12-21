@@ -1,0 +1,73 @@
+{
+  "_week": "2026-12-14 to 2026-12-20 (Week 51). Written from this week's numbers.",
+  "week_story": [
+    "Revenue rose 17.7% to $62,040 and orders rose 15.9% to 1,936, the best week since late October.",
+    "Sunday (Dec 20) was the best day at $9,458; Mon–Sat ran $8,236–$9,268 a day.",
+    "Signature Kit grew 59.7% to $18,467 and Refresh Kit 60.0% to $5,605. Essential Kit fell 39.9% to $5,305 (134 units vs 220)."
+  ],
+  "refunds_title": "Refunds down",
+  "refunds": [
+    "Refunds were $838 (1.70% refund rate) vs $907 (2.81%) last week. Expect more after Christmas as gifts come back."
+  ],
+  "pacing_reco": "December is 31.2% behind last year after 20 days ($153,211 vs $222,636) and pacing to about $237.5K. Essential Kit is the stock risk: 367 available, nothing inbound, about 2 weeks left.",
+  "ads_context": [
+    "Spend fell 12.7% to $4,135 while ad sales rose 13.4% to $26,421, so ACoS improved from 20.3% to 15.7%.",
+    "TACoS was 6.7% (9.0% last week). Net payout rose 73.5% to $22,902."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $1,558 spent (down 33.1%) for $16,119 in sales (9.7% ACoS) and 513 orders.",
+    "Category keywords held at $2,002 for $7,737 (25.9% ACoS). Auto targeting: $191 for $705."
+  ],
+  "bid_moves": [
+    "Lower SP “shoe cleaning kit” exact: $109 spent for $134 (81% ACoS).",
+    "Lower SP “sneaker wipe” exact ($97 for $172, 56% ACoS) and “shoe spray protectant” exact ($42 for $23, 108 clicks, 1 order).",
+    "Review the 77 campaigns that spent $272 with no sales."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders.",
+    "Last week: 0 coupon orders."
+  ],
+  "promotions": [
+    "This week: 287 promotion orders and $702 in promotional discounts (vs 231 orders and $671 last week).",
+    "Subscribe & Save orders: 64 (vs 60)."
+  ],
+  "events": [
+    "Christmas: Dec 25. Gift orders now depend on Amazon's last delivery dates.",
+    "After Christmas: gift-card spending and returns; keep branded ads open.",
+    "Priority: get Essential Kit replenished (367 available, 0 inbound)."
+  ],
+  "reviews_title": "No new reviews in Sellerise",
+  "reviews_body": [
+    "Sellerise shows no reviews dated in the last 90 days for the top 10 Reshoevn8r US products, so there is no review trend to chart.",
+    "Current listing ratings on those products are 4.1 to 4.8 stars."
+  ],
+  "reviews_reco": [
+    "Check review tracking for Reshoevn8r US in Sellerise (or pull Amazon's Customer Reviews report) so ratings show per product.",
+    "Sellerise shows 21 actionable alerts (8 critical), incl. 6 Buy Box losses, 3 low stock and 2 out of stock: review them this week."
+  ],
+  "recommendations": [
+    ["Inventory", "Send Essential Kit replenishment now: 367 available, 0 inbound, about 2 weeks left; its sales fell 39.9% this week.", "Account team", "This week"],
+    ["Ads", "Lower bids on SP “shoe cleaning kit” exact (81% ACoS), “sneaker wipe” exact (56%) and “shoe spray protectant” exact (1 order from 108 clicks).", "Ads team", "This week"],
+    ["Ads", "Review the 19 harvest search terms and add the converting branded ones as exact keywords.", "Ads team", "This week"],
+    ["Ads", "Pause or trim the 77 no-sale campaigns ($272 this week).", "Ads team", "This week"],
+    ["Ads", "Keep Signature Kit and branded budgets open through Christmas: branded ran at 9.7% ACoS for 513 orders.", "Ads team", "Through Dec 31"],
+    ["Marketing", "Decide on a post-Christmas coupon; there were 0 coupon orders for two weeks.", "Account team", "By Dec 26"],
+    ["Account health", "Work through the 21 actionable Sellerise alerts (Buy Box lost, low stock, out of stock, inactive).", "Account team", "This week"]
+  ],
+  "position": [
+    "Week 51 came in at $62,040, up 17.7%, with ACoS down to 15.7% and TACoS at 6.7%.",
+    "December is 31.2% behind last year to date and pacing to about $237.5K."
+  ],
+  "next_steps": [
+    "Restock Essential Kit.",
+    "Trim high-ACoS category and no-sale spend.",
+    "Harvest converting search terms.",
+    "Plan a post-Christmas promotion."
+  ],
+  "data_ask": [
+    "Essential Kit inbound ETA and PO dates.",
+    "Post-Christmas deal and coupon plan.",
+    "Review tracking turned on in Sellerise.",
+    "Search Query Performance data for Essential Kit (none returned this week)."
+  ]
+}
