@@ -1,0 +1,110 @@
+{
+ "_week": "2026-12-14 to 2026-12-20 (Week 51). Written fresh from this week's deck_data.json and extra.json.",
+ "week_story": [
+  "Orders fell 4.3% to 837.",
+  "Most of the drop is the top seller, Metatarsal Pad 5/16\" (B008DW1DS0): $2,975 vs $4,134 (-28%).",
+  "Saturday (Dec 19) was the best day at $2,449; Wednesday (Dec 16) was the slowest at $1,847.",
+  "Morton's Neuroma Pads grew 28% to $892 and Long. Arch Pads 10% to $968; Metatarsal Bars fell 23% to $835."
+ ],
+ "refunds_title": "Refunds eased to 8.7%",
+ "refunds": [
+  "Refund money was $960 vs $1,044 last week."
+ ],
+ "pacing_reco": "December is $45,802 through Dec 20 ($2,290 a day), pacing to about $71.0K vs $81,766 in November. The same 20 days last year were $28,517, so December is up about 61% so far.",
+ "ads_context": [
+  "Ad spend held at $3,169 (-1.5%) but ad sales fell 9.9% to $5,690, so ACoS rose to 55.7% (from 51.0%) and TACoS to 20.5% (from 19.0%).",
+  "Sponsored Products ran at 47.4% ACoS on $1,747; Sponsored Brands video spent $674 for $1,122 (60.1%) and Sponsored Display $147 for $15."
+ ],
+ "ads_strategy": [
+  "Branded keywords returned $2,893 on $1,159 (40.1% ACoS) and brought 134 orders.",
+  "Category keywords cost $1,015 for $1,285 (79.0%); auto ran at 55.8% on $724; remarketing spent $117 for $15."
+ ],
+ "bid_moves": [
+  "Lower the Metatarsal Pads branded SB video: $382 for $412 (92.7% ACoS).",
+  "Cut SB “hapad metatarsal bars” broad ($214 for $111) and SB “metatarsal pad” exact ($142 for $125).",
+  "Scale the Metatarsal Pads branded phrase campaign: $135 brought $866 (15.6% ACoS, 30 orders).",
+  "31 campaigns spent $201 with no sales, mostly display remarketing; pause them."
+ ],
+ "coupons": [
+  "This week: no coupon orders, the same as last week.",
+  "With the 5/16\" pad down 28%, a short coupon on it could help the last holiday days."
+ ],
+ "promotions": [
+  "This week: 142 promotion orders and $272 in promotional discounts (vs 162 orders and $341 last week).",
+  "Promotions are steady at low cost; keep the current offers running."
+ ],
+ "events": [
+  "No sales event this week; December is running 61% ahead of last year to date.",
+  "Next: Christmas week and the post-holiday gift-card shoppers; keep branded terms funded.",
+  "Watch Scaphoid Pads stock (about 4 weeks available, 302 inbound)."
+ ],
+ "reviews_title": "No review data in Sellerise",
+ "reviews_body": [
+  "Sellerise returned no review records, rating trend or negative reviews for the 110 Hapad US products over the last 90 days.",
+  "That means the review tracker isn't pulling for this account, not that there were no reviews."
+ ],
+ "reviews_reco": [
+  "Turn on review tracking for Hapad US in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show ratings.",
+  "Read the newest 1–3 star reviews on the Metatarsal Pad 5/16\" to see whether anything explains its 28% drop."
+ ],
+ "recommendations": [
+  [
+   "Ads",
+   "Lower the Metatarsal Pads branded SB video bid: $382 for $412 at 92.7% ACoS.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Cut SB “hapad metatarsal bars” broad ($214 for $111) and SB “metatarsal pad” exact ($142 for $125).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Move budget to the Metatarsal Pads branded phrase campaign (15.6% ACoS, $866 in sales).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Pause the 31 no-sale campaigns ($201), mostly Sponsored Display remarketing ($147 for $15).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Search terms",
+   "Add the 9 harvest candidates as exact keywords, starting with SB “metatarsal pads mens” ($79 for $275).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Product",
+   "Look into the Metatarsal Pad 5/16\" (B008DW1DS0) drop: $2,975 vs $4,134 (-28%).",
+   "Account team",
+   "By Dec 23"
+  ],
+  [
+   "Inventory",
+   "Confirm the Scaphoid Pads inbound (302 units); about 4 weeks available.",
+   "Account team",
+   "By Dec 23"
+  ]
+ ],
+ "position": [
+  "December is up about 61% on last year to date and pacing to about $71.0K.",
+  "This week slipped 8.7% to $15,495, led by the 5/16\" Metatarsal Pad; ACoS rose to 55.7% and TACoS to 20.5%."
+ ],
+ "next_steps": [
+  "Trim high-ACoS SB video and SB keyword targets.",
+  "Scale the branded phrase winner.",
+  "Find the cause of the 5/16\" pad drop.",
+  "Pause no-sale display remarketing."
+ ],
+ "data_ask": [
+  "Coupon and promotion plan for the holiday weeks.",
+  "Scaphoid Pads inbound ETA.",
+  "Review tracking turned on in Sellerise.",
+  "Search Query Performance for the 5/16\" pad (none loaded for this week)."
+ ]
+}
