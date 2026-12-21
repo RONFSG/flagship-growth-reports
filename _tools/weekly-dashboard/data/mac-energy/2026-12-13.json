@@ -1,0 +1,175 @@
+{
+  "_source": "Flagship MCP (brand \"MAC Energy\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 125818.8,
+    "productSales": 125818.8,
+    "salesTaxes": 0,
+    "units": 4785,
+    "ppcSpend": 76112.38,
+    "ppcSales": 52172.73,
+    "ppcClicks": 9805,
+    "ppcImpressions": 7076138,
+    "ppcOrders": 1881
+  },
+  "prev": {
+    "revenue": 79057.61,
+    "productSales": 79057.61,
+    "salesTaxes": 0,
+    "units": 2710,
+    "ppcSpend": 72263.18,
+    "ppcSales": 39905.63,
+    "ppcClicks": 9584,
+    "ppcImpressions": 7843313,
+    "ppcOrders": 1355
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 13774.31,
+      "salesTaxes": 0,
+      "productSales": 13774.31
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 16595.97,
+      "salesTaxes": 0,
+      "productSales": 16595.97
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 15039.67,
+      "salesTaxes": 0,
+      "productSales": 15039.67
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 15305.04,
+      "salesTaxes": 0,
+      "productSales": 15305.04
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 14423.36,
+      "salesTaxes": 0,
+      "productSales": 14423.36
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 20112.47,
+      "salesTaxes": 0,
+      "productSales": 20112.47
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 30567.98,
+      "salesTaxes": 0,
+      "productSales": 30567.98
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0H4SCZBHY",
+      "title": "MAC Energy by Conor McGregor 4-in-1 Variety Pack Sugar Free Energy Drink",
+      "cur": {
+        "productSales": 56456.16,
+        "revenue": 56456.16,
+        "salesTaxes": 0,
+        "units": 1890,
+        "sessions": 6510
+      },
+      "prev": {
+        "productSales": 41510.65,
+        "revenue": 41510.65,
+        "salesTaxes": 0,
+        "units": 1392,
+        "sessions": 4525
+      }
+    },
+    {
+      "asin": "B0H4XHB9NM",
+      "title": "MAC Energy by Conor McGregor Orange Creamsicle Sugar Free Energy Drink",
+      "cur": {
+        "productSales": 26785,
+        "revenue": 26785,
+        "salesTaxes": 0,
+        "units": 1102,
+        "sessions": 4039
+      },
+      "prev": {
+        "productSales": 10934.26,
+        "revenue": 10934.26,
+        "salesTaxes": 0,
+        "units": 377,
+        "sessions": 2802
+      }
+    },
+    {
+      "asin": "B0H4X94TKY",
+      "title": "MAC Energy by Conor McGregor Proper Punch Sugar Free Energy Drink",
+      "cur": {
+        "productSales": 26185.19,
+        "revenue": 26185.19,
+        "salesTaxes": 0,
+        "units": 1251,
+        "sessions": 3457
+      },
+      "prev": {
+        "productSales": 16050.5,
+        "revenue": 16050.5,
+        "salesTaxes": 0,
+        "units": 557,
+        "sessions": 2706
+      }
+    },
+    {
+      "asin": "B0H4XJ5G4X",
+      "title": "MAC Energy by Conor McGregor Macberry Lychee Sugar Free Energy Drink",
+      "cur": {
+        "productSales": 13914.08,
+        "revenue": 13914.08,
+        "salesTaxes": 0,
+        "units": 477,
+        "sessions": 3146
+      },
+      "prev": {
+        "productSales": 16176.46,
+        "revenue": 16176.46,
+        "salesTaxes": 0,
+        "units": 558,
+        "sessions": 3572
+      }
+    },
+    {
+      "asin": "B0H4WZBN85",
+      "title": "MAC Energy by Conor McGregor Forbidden Green Apple Sugar Free Energy Drink",
+      "cur": {
+        "productSales": 12128.83,
+        "revenue": 12128.83,
+        "salesTaxes": 0,
+        "units": 420,
+        "sessions": 2712
+      },
+      "prev": {
+        "productSales": 12361.76,
+        "revenue": 12361.76,
+        "salesTaxes": 0,
+        "units": 429,
+        "sessions": 3186
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** MAC Energy grew total sales 59.1% to $125,818 on 4,785 units. Orange Creamsicle more than doubled to $26,785 (+145.0%), Proper Punch rose to $26,185 (+63.1%), and the 4-in-1 Variety Pack led at $56,456 (+36.0%). Organic revenue jumped 88.1% to $73,646, and Saturday, Dec 19 was the peak day at $30,567.",
+    "**Metrics to Watch —** Macberry Lychee eased to $13,914 (-14.0%) and Forbidden Green Apple to $12,128 (-1.9%) as sessions on both dipped (-11.9% and -14.9%), with traffic concentrating on Orange Creamsicle and Proper Punch. Ad CTR is 0.14%, so visibility is the lever. We are rebalancing ad coverage to lift sessions on those two flavors.",
+    "**Ad Spend Efficiency —** Efficiency improved sharply: TACoS fell to 60.5% from 91.41% and ROAS rose to 0.69x from 0.55x as PPC revenue grew 30.7% to $52,172 on $76,112 of spend. ACOS is still 145.9%, reflecting the launch-stage investment in awareness; ad CVR is a strong 19.18%, and we are trimming low-CTR placements to keep ACOS falling.",
+    "**Actions This Week —** We will reallocate budget toward Orange Creamsicle and Proper Punch, where CVR is 27.3% and 36.2%, and add targeted campaigns to rebuild Macberry Lychee and Green Apple sessions. We will also cut placements with the weakest CTR and test new creative to lift the 0.14% ad CTR."
+  ]
+}
