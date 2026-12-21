@@ -1,0 +1,175 @@
+{
+  "_source": "Flagship MCP (brand \"Heavenly Bodies\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 17846.3,
+    "productSales": 17846.3,
+    "salesTaxes": 0,
+    "units": 309,
+    "ppcSpend": 597,
+    "ppcSales": 3612.7,
+    "ppcClicks": 1022,
+    "ppcImpressions": 229179,
+    "ppcOrders": 55
+  },
+  "prev": {
+    "revenue": 13617.1,
+    "productSales": 13617.1,
+    "salesTaxes": 0,
+    "units": 240,
+    "ppcSpend": 542.82,
+    "ppcSales": 2254.1,
+    "ppcClicks": 865,
+    "ppcImpressions": 202306,
+    "ppcOrders": 36
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 2431.6,
+      "salesTaxes": 0,
+      "productSales": 2431.6
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 3164.2,
+      "salesTaxes": 0,
+      "productSales": 3164.2
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 1897.3,
+      "salesTaxes": 0,
+      "productSales": 1897.3
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 2661.6,
+      "salesTaxes": 0,
+      "productSales": 2661.6
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 2399,
+      "salesTaxes": 0,
+      "productSales": 2399
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 2109.3,
+      "salesTaxes": 0,
+      "productSales": 2109.3
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 3183.3,
+      "salesTaxes": 0,
+      "productSales": 3183.3
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0HB125M7H",
+      "title": "Heavenly Bodies Tarot: Deck and Hardback Guidebook (Deluxe Boxset)",
+      "cur": {
+        "productSales": 13200,
+        "revenue": 13200,
+        "salesTaxes": 0,
+        "units": 240,
+        "sessions": 2301
+      },
+      "prev": {
+        "productSales": 11220,
+        "revenue": 11220,
+        "salesTaxes": 0,
+        "units": 204,
+        "sessions": 2014
+      }
+    },
+    {
+      "asin": "B0HB6KJXPX",
+      "title": "Heavenly Bodies Tarot & Astrology: Deck and Hardback Guidebook (Deluxe Boxset) - 2 pack",
+      "cur": {
+        "productSales": 1968,
+        "revenue": 1968,
+        "salesTaxes": 0,
+        "units": 24,
+        "sessions": 238
+      },
+      "prev": {
+        "productSales": 1230,
+        "revenue": 1230,
+        "salesTaxes": 0,
+        "units": 15,
+        "sessions": 187
+      }
+    },
+    {
+      "asin": "B0HB19P39M",
+      "title": "Heavenly Bodies Astrology: Deck and Hardback Guidebook (Deluxe Boxset)",
+      "cur": {
+        "productSales": 1575,
+        "revenue": 1575,
+        "salesTaxes": 0,
+        "units": 35,
+        "sessions": 405
+      },
+      "prev": {
+        "productSales": 810,
+        "revenue": 810,
+        "salesTaxes": 0,
+        "units": 18,
+        "sessions": 544
+      }
+    },
+    {
+      "asin": "B0HB783R1K",
+      "title": "Heavenly Bodies Tarot: Deck and Hardback Guidebook (Deluxe Boxset) - 3 pack",
+      "cur": {
+        "productSales": 1158.3,
+        "revenue": 1158.3,
+        "salesTaxes": 0,
+        "units": 11,
+        "sessions": 518
+      },
+      "prev": {
+        "productSales": 315.9,
+        "revenue": 315.9,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 49
+      }
+    },
+    {
+      "asin": "B0HB73ZMDP",
+      "title": "Heavenly Bodies Astrology: Deck and Hardback Guidebook (Deluxe Boxset) - 3 pack",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 86
+      },
+      "prev": {
+        "productSales": 178.2,
+        "revenue": 178.2,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 31
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Heavenly Bodies grew total sales 31.1% to $17,846 on 309 units. The Tarot Deluxe Boxset led at $13,200 (+17.6%), the Astrology Deluxe Boxset nearly doubled to $1,575 (+94.4%), and the Tarot & Astrology 2-pack rose to $1,968 (+60.0%). Organic revenue grew 25.3% to $14,233, and Saturday, Dec 19 was the peak day at $3,183.",
+    "**Metrics to Watch —** The Astrology 3-pack recorded $0 this week on 86 sessions, and the Tarot 3-pack converted at 2.1% despite sessions up 957.1% (still delivering $1,158, +266.7%). The core boxsets carried the growth. We are reviewing the 3-pack offers so the new traffic converts better.",
+    "**Ad Spend Efficiency —** ROAS improved to 6.05x from 4.15x as PPC revenue rose 60.3% to $3,612 on $597 of spend, with ACOS at 16.5% and TACoS down to 3.3% from 3.99%. With ad CVR at 5.38% on a 0.45% ad CTR, there is clear room to scale profitably.",
+    "**Actions This Week —** We will increase budget on the Tarot and Astrology Deluxe Boxset campaigns while ROAS is 6.05x, and review 3-pack targeting to lift the Tarot 3-pack's 2.1% CVR. We will also test new ad creative to push ad CTR above 0.45%."
+  ]
+}
