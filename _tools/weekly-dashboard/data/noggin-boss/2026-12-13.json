@@ -1,0 +1,229 @@
+{
+  "_source": "Flagship MCP (brand \"Noggin Boss\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 2859.62,
+    "productSales": 2859.62,
+    "salesTaxes": 0,
+    "units": 38,
+    "ppcSpend": 762.14,
+    "ppcSales": 1724.77,
+    "ppcClicks": 640,
+    "ppcImpressions": 73401,
+    "ppcOrders": 21
+  },
+  "prev": {
+    "revenue": 1504.8,
+    "productSales": 1504.8,
+    "salesTaxes": 0,
+    "units": 20,
+    "ppcSpend": 983.84,
+    "ppcSales": 1279.83,
+    "ppcClicks": 671,
+    "ppcImpressions": 55904,
+    "ppcOrders": 17
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 1054.86,
+      "salesTaxes": 0,
+      "productSales": 1054.86
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 599.92,
+      "salesTaxes": 0,
+      "productSales": 599.92
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 529.93,
+      "salesTaxes": 0,
+      "productSales": 529.93
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 149.98,
+      "salesTaxes": 0,
+      "productSales": 149.98
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 299.96,
+      "salesTaxes": 0,
+      "productSales": 299.96
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 74.99,
+      "salesTaxes": 0,
+      "productSales": 74.99
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 149.98,
+      "salesTaxes": 0,
+      "productSales": 149.98
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0FSPQMVVY",
+      "title": "Noggin Boss Blank Fitted Baseball Cap - Black, Structured for Teams",
+      "cur": {
+        "productSales": 599.92,
+        "revenue": 599.92,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 194
+      },
+      "prev": {
+        "productSales": 374.95,
+        "revenue": 374.95,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 171
+      }
+    },
+    {
+      "asin": "B0HNM61VLB",
+      "title": "Noggin Boss Plain Navy Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "productSales": 374.95,
+        "revenue": 374.95,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 66
+      },
+      "prev": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 56
+      }
+    },
+    {
+      "asin": "B0HNMC1VNZ",
+      "title": "Noggin Boss Plain Red Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "productSales": 299.96,
+        "revenue": 299.96,
+        "salesTaxes": 0,
+        "units": 4,
+        "sessions": 48
+      },
+      "prev": {
+        "productSales": 224.97,
+        "revenue": 224.97,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 62
+      }
+    },
+    {
+      "asin": "B0HNMRXFNG",
+      "title": "Noggin Boss Blank Oversized Hat, Pink, Funny Giant Cap for Game Day",
+      "cur": {
+        "productSales": 224.97,
+        "revenue": 224.97,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 14
+      },
+      "prev": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 17
+      }
+    },
+    {
+      "asin": "B0HNL7FHCM",
+      "title": "Noggin Boss Plain Navy Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "productSales": 224.97,
+        "revenue": 224.97,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 21
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 23
+      }
+    },
+    {
+      "asin": "B0HNL9G87H",
+      "title": "Noggin Boss Oversized Blank Hat, Royal, Giant Baseball Cap for Men",
+      "cur": {
+        "productSales": 149.98,
+        "revenue": 149.98,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 48
+      },
+      "prev": {
+        "productSales": 149.98,
+        "revenue": 149.98,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 62
+      }
+    },
+    {
+      "asin": "B0HNL7HDJM",
+      "title": "Noggin Boss Plain Orange Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "productSales": 149.98,
+        "revenue": 149.98,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 20
+      },
+      "prev": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 18
+      }
+    },
+    {
+      "asin": "B0HNM81KDP",
+      "title": "Noggin Boss Plain Orange Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "productSales": 79.99,
+        "revenue": 79.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 17
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 6
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** Noggin Boss grew total sales 90.0% to $2,859 on 38 units. The Blank Fitted Baseball Cap - Black led at $599 (+60.0%), the Navy Crazy Party Hat (B0HNM61VLB) jumped to $374 (+400.0%), and organic revenue rose 404.4% to $1,134. Sunday, Dec 13 was the peak day at $1,054.",
+    "**Metrics to Watch —** Daily sales tapered through the week to $149 on Saturday, Dec 19, and ad CVR is 3.28%. The early-week momentum shows strong demand. We are adding budget support late in the week to sustain it.",
+    "**Ad Spend Efficiency —** ROAS improved to 2.26x from 1.30x and TACoS fell to 26.7% from 65.38% as PPC revenue grew 34.8% to $1,724 while ad spend was cut to $762 (prior $983). ACOS is 44.2% on a 0.87% ad CTR — a big efficiency step forward.",
+    "**Actions This Week —** We will scale the Blank Fitted Black Cap and Navy Crazy Party Hat campaigns behind their growth, and add dayparting to keep visibility through the back half of the week. We will also prune low-converting terms to lift ad CVR above 3.28%."
+  ]
+}
