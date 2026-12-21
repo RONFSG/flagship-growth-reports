@@ -1,0 +1,211 @@
+{
+  "_source": "Flagship MCP (brand \"TokenWorks\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 15585.5,
+    "productSales": 15585.5,
+    "salesTaxes": 0,
+    "units": 21,
+    "ppcSpend": 584.34,
+    "ppcSales": 6595.25,
+    "ppcClicks": 99,
+    "ppcImpressions": 17709,
+    "ppcOrders": 6
+  },
+  "prev": {
+    "revenue": 13625.25,
+    "productSales": 13625.25,
+    "salesTaxes": 0,
+    "units": 19,
+    "ppcSpend": 438.59,
+    "ppcSales": 3910.25,
+    "ppcClicks": 91,
+    "ppcImpressions": 20874,
+    "ppcOrders": 4
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 65,
+      "salesTaxes": 0,
+      "productSales": 65
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 2090,
+      "salesTaxes": 0,
+      "productSales": 2090
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 995,
+      "salesTaxes": 0,
+      "productSales": 995
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 825,
+      "salesTaxes": 0,
+      "productSales": 825
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 2865.5,
+      "salesTaxes": 0,
+      "productSales": 2865.5
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 5930,
+      "salesTaxes": 0,
+      "productSales": 5930
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 2815,
+      "salesTaxes": 0,
+      "productSales": 2815
+    }
+  ],
+  "products": [
+    {
+      "asin": "B078SFGLDL",
+      "title": "IDVisor Smart Plus ID Scanner - Drivers License and Passport Age Verification & Customer Management - Extra Large 5\" LCD Screen, Charger Cradle, Hand Strap & More",
+      "cur": {
+        "productSales": 7900,
+        "revenue": 7900,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 52
+      },
+      "prev": {
+        "productSales": 2965,
+        "revenue": 2965,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 42
+      }
+    },
+    {
+      "asin": "B01N21V0IA",
+      "title": "IDVisor Smart V2 ID Scanner - Drivers License and Passport Age Verification & Customer Management + Charger Cradle, Hand Strap & More.…",
+      "cur": {
+        "productSales": 4875.5,
+        "revenue": 4875.5,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 126
+      },
+      "prev": {
+        "productSales": 3930.25,
+        "revenue": 3930.25,
+        "salesTaxes": 0,
+        "units": 4,
+        "sessions": 126
+      }
+    },
+    {
+      "asin": "B01N1373F6",
+      "title": "AgeVisor Mini Countertop ID Scanner ' Fast & Reliable Age Verification, Compact Design, for Bars, Retail, Nightclubs, and Liquor Stores ' Scans Driver's Licenses, State IDs, & Optional Passports",
+      "cur": {
+        "productSales": 1390,
+        "revenue": 1390,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 47
+      },
+      "prev": {
+        "productSales": 6135,
+        "revenue": 6135,
+        "salesTaxes": 0,
+        "units": 9,
+        "sessions": 63
+      }
+    },
+    {
+      "asin": "B0HP28RG49",
+      "title": "IDVisor Smart V3 Drivers License and Passport Age Verification ID Scanner",
+      "cur": {
+        "productSales": 1095,
+        "revenue": 1095,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 10
+      },
+      "prev": {
+        "productSales": 1095,
+        "revenue": 1095,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 10
+      }
+    },
+    {
+      "asin": "B0B1QVDHYL",
+      "title": "IDVisor Smart V2 ID Scanner Charging Cradle",
+      "cur": {
+        "productSales": 195,
+        "revenue": 195,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 6
+      },
+      "prev": {
+        "productSales": 130,
+        "revenue": 130,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 8
+      }
+    },
+    {
+      "asin": "B0B1NY6KS5",
+      "title": "TokenWorks IDVisor Smart Plus ID Scanner Battery",
+      "cur": {
+        "productSales": 65,
+        "revenue": 65,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 4
+      },
+      "prev": {
+        "productSales": 65,
+        "revenue": 65,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 3
+      }
+    },
+    {
+      "asin": "B0B1PBQ1CT",
+      "title": "TokenWorks IDVisor Smart V2 ID Scanner Battery",
+      "cur": {
+        "productSales": 65,
+        "revenue": 65,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 4
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 5
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** TokenWorks grew total sales 14.4% to $15,585 on 21 units. The IDVisor Smart Plus surged to $7,900 (+166.4%) with CVR up to 15.4%, and the IDVisor Smart V2 rose to $4,875 (+24.1%). Friday, Dec 18 was the peak day at $5,930.",
+    "**Metrics to Watch —** The AgeVisor Mini eased to $1,390 (-77.3%) on 25.4% fewer sessions, and organic revenue came in at $8,990 (-7.5%) as ads captured more of the demand. We are restoring AgeVisor Mini visibility to rebalance the mix.",
+    "**Ad Spend Efficiency —** ROAS improved to 11.29x from 8.92x as PPC revenue grew 68.7% to $6,595 on $584 of spend, with ACOS at just 8.9% and TACoS at 3.7%. With ad CVR at 6.06% on a 0.56% ad CTR, there is room to scale profitably.",
+    "**Actions This Week —** We will increase budget on IDVisor Smart Plus and Smart V2 campaigns while ROAS is 11.29x, and add dedicated campaigns to rebuild AgeVisor Mini sessions. We will also test new ad creative to lift ad CTR above 0.56%."
+  ]
+}
