@@ -1,6 +1,28 @@
 {
- "weekStart": "2026-12-07",
+ "weekStart": "2026-12-14",
  "cur": {
+  "revenue": 13717.41,
+  "orders": 302,
+  "units": 309,
+  "net": 7954.21,
+  "margin": 57.99,
+  "refunds": 380.52,
+  "refundRate": 2.98,
+  "promos": 350.64,
+  "coupons": 0,
+  "promo": 58,
+  "sns": 0,
+  "spend": 2227.77,
+  "adSales": 8242.09,
+  "acos": 27.03,
+  "tacos": 16.24,
+  "clicks": 2717,
+  "impr": 355388,
+  "adOrders": 189,
+  "cpc": 0.82,
+  "refundUnits": 9
+ },
+ "prev": {
   "revenue": 11086.62,
   "orders": 254,
   "units": 259,
@@ -22,29 +44,24 @@
   "cpc": 0.99,
   "refundUnits": 13
  },
- "prev": {
-  "revenue": 8076.21,
-  "orders": 140,
-  "units": 140,
-  "net": 4533.1,
-  "margin": 56.13,
-  "refunds": 357.58,
-  "refundRate": 5.71,
-  "promos": 100.69,
-  "coupons": 0,
-  "promo": 16,
-  "sns": 0,
-  "spend": 1353.3,
-  "adSales": 3157.11,
-  "acos": 42.87,
-  "tacos": 16.76,
-  "clicks": 1502,
-  "impr": 305508,
-  "adOrders": 57,
-  "cpc": 0.9,
-  "refundUnits": 8
- },
  "CAMP": [
+  {
+   "id": "231697919729066",
+   "name": "All Gloves / SB / Headline / Product Collection / Exact / Brand / FSG",
+   "label": "Brand / multi · Branded · Exact",
+   "type": "SB",
+   "strat": "Branded",
+   "prod": "Brand / multi",
+   "s": 269.96,
+   "r": 2120.17,
+   "i": 19824,
+   "c": 173,
+   "o": 37,
+   "ps": 227.87,
+   "pr": 657.45,
+   "pc": 143,
+   "pi": 7697
+  },
   {
    "id": "249066456980117",
    "name": "Batting Glove / SP / KW / glove / Category / Phrase / B0DNJCGGS5 / FSG",
@@ -52,15 +69,15 @@
    "type": "SP",
    "strat": "Category",
    "prod": "Strap Cuff Gloves",
-   "s": 524.38,
-   "r": 584.99,
-   "i": 72910,
-   "c": 429,
-   "o": 15,
-   "ps": 188.6,
-   "pr": 154.99,
-   "pc": 175,
-   "pi": 81590
+   "s": 268.54,
+   "r": 227.5,
+   "i": 32651,
+   "c": 219,
+   "o": 6,
+   "ps": 524.38,
+   "pr": 584.99,
+   "pc": 429,
+   "pi": 72910
   },
   {
    "id": "211707252145927",
@@ -69,66 +86,15 @@
    "type": "SP",
    "strat": "Branded",
    "prod": "Strap Cuff Gloves",
-   "s": 260.28,
-   "r": 1314.98,
-   "i": 23429,
-   "c": 311,
-   "o": 34,
-   "ps": 230.91,
-   "pr": 477.45,
-   "pc": 193,
-   "pi": 21653
-  },
-  {
-   "id": "231697919729066",
-   "name": "All Gloves / SB / Headline / Product Collection / Exact / Brand / FSG",
-   "label": "Brand / multi · Branded · Exact",
-   "type": "SB",
-   "strat": "Branded",
-   "prod": "Brand / multi",
-   "s": 227.87,
-   "r": 657.45,
-   "i": 7697,
-   "c": 143,
-   "o": 14,
-   "ps": 132.71,
-   "pr": 969.86,
-   "pc": 89,
-   "pi": 4120
-  },
-  {
-   "id": "178532850094917",
-   "name": "Batting Glove / SP / ASIN / High Priced Competitor / Exact / B0DNJCGGS5 / FSG",
-   "label": "Strap Cuff Gloves · Competitor · Exact",
-   "type": "SP",
-   "strat": "Competitor",
-   "prod": "Strap Cuff Gloves",
-   "s": 204.61,
-   "r": 149.99,
-   "i": 17733,
-   "c": 151,
-   "o": 3,
-   "ps": 121.67,
-   "pr": 139.98,
-   "pc": 82,
-   "pi": 19377
-  },
-  {
-   "id": "79175252484872",
-   "name": "Batting Glove / SB /  Category / Exact / B0BS77W36W / FSG",
-   "label": "Arm Sleeves · Category · Exact",
-   "type": "SB",
-   "strat": "Category",
-   "prod": "Arm Sleeves",
-   "s": 121.75,
-   "r": 84.99,
-   "i": 18087,
-   "c": 122,
-   "o": 2,
-   "ps": 165.04,
-   "pr": 487.44,
-   "pc": 153,
-   "pi": 28320
+   "s": 250.88,
+   "r": 1152.47,
+   "i": 23678,
+   "c": 251,
+   "o": 30,
+   "ps": 260.28,
+   "pr": 1314.98,
+   "pc": 311,
+   "pi": 23429
   },
   {
    "id": "231807447846333",
@@ -137,15 +103,32 @@
    "type": "SP",
    "strat": "Category",
    "prod": "Strap Cuff Gloves",
-   "s": 115.34,
-   "r": 112.49,
-   "i": 20653,
-   "c": 110,
-   "o": 2,
-   "ps": 60.68,
-   "pr": 89.99,
-   "pc": 67,
-   "pi": 19136
+   "s": 186.23,
+   "r": 487.47,
+   "i": 19641,
+   "c": 186,
+   "o": 10,
+   "ps": 115.34,
+   "pr": 112.49,
+   "pc": 110,
+   "pi": 20653
+  },
+  {
+   "id": "79175252484872",
+   "name": "Batting Glove / SB /  Category / Exact / B0BS77W36W / FSG",
+   "label": "Arm Sleeves · Category · Exact",
+   "type": "SB",
+   "strat": "Category",
+   "prod": "Arm Sleeves",
+   "s": 159.95,
+   "r": 447.5,
+   "i": 37350,
+   "c": 178,
+   "o": 12,
+   "ps": 121.75,
+   "pr": 84.99,
+   "pc": 122,
+   "pi": 18087
   },
   {
    "id": "160096225116434",
@@ -154,117 +137,32 @@
    "type": "SP",
    "strat": "Category",
    "prod": "Strap Cuff Gloves",
-   "s": 83.68,
-   "r": 219.99,
-   "i": 33110,
-   "c": 115,
-   "o": 5,
-   "ps": 25.83,
+   "s": 107.42,
+   "r": 472.47,
+   "i": 29350,
+   "c": 124,
+   "o": 9,
+   "ps": 83.68,
+   "pr": 219.99,
+   "pc": 115,
+   "pi": 33110
+  },
+  {
+   "id": "178532850094917",
+   "name": "Batting Glove / SP / ASIN / High Priced Competitor / Exact / B0DNJCGGS5 / FSG",
+   "label": "Strap Cuff Gloves · Competitor · Exact",
+   "type": "SP",
+   "strat": "Competitor",
+   "prod": "Strap Cuff Gloves",
+   "s": 105.19,
+   "r": 360.0,
+   "i": 7781,
+   "c": 88,
+   "o": 8,
+   "ps": 204.61,
    "pr": 149.99,
-   "pc": 40,
-   "pi": 12207
-  },
-  {
-   "id": "246236358085967",
-   "name": "Batting Glove / SBV / Youth-KW / Category / Phrase / B0BZGS9QHR / FSG",
-   "label": "Strap Cuff Gloves · Category · Phrase",
-   "type": "SBV",
-   "strat": "Category",
-   "prod": "Strap Cuff Gloves",
-   "s": 47.04,
-   "r": 144.99,
-   "i": 6958,
-   "c": 62,
-   "o": 3,
-   "ps": 0.0,
-   "pr": 0.0,
-   "pc": 0,
-   "pi": 0
-  },
-  {
-   "id": "386677886960",
-   "name": "Batting Glove / SP / Youth-KW's / Category / Exact / B0BZGLQQ8J / FSG",
-   "label": "Strap Cuff Gloves · Category · Exact",
-   "type": "SP",
-   "strat": "Category",
-   "prod": "Strap Cuff Gloves",
-   "s": 38.7,
-   "r": 37.5,
-   "i": 7259,
-   "c": 39,
-   "o": 1,
-   "ps": 32.92,
-   "pr": 0.0,
-   "pc": 32,
-   "pi": 13845
-  },
-  {
-   "id": "177399411830296",
-   "name": "Leather Batting Glove / SP / KW / JAX Athletics LLC / Brand / Exact / B0DNJFD2N6 / FSG",
-   "label": "Pro Cuff Gloves · Branded · Exact",
-   "type": "SP",
-   "strat": "Branded",
-   "prod": "Pro Cuff Gloves",
-   "s": 35.89,
-   "r": 222.5,
-   "i": 3881,
-   "c": 41,
-   "o": 7,
-   "ps": 30.42,
-   "pr": 164.98,
-   "pc": 31,
-   "pi": 2581
-  },
-  {
-   "id": "137350677769632",
-   "name": "Leather Batting Glove / SP / SKW / batting gloves / Category / Exact / B0C1M2KRKF / FSG",
-   "label": "Brand / multi · Category · Exact",
-   "type": "SP",
-   "strat": "Category",
-   "prod": "Brand / multi",
-   "s": 30.83,
-   "r": 30.0,
-   "i": 7069,
-   "c": 33,
-   "o": 1,
-   "ps": 35.04,
-   "pr": 0.0,
-   "pc": 37,
-   "pi": 11884
-  },
-  {
-   "id": "79029523460279",
-   "name": "Baseball Arm Sleeves / SP / KW / arm sleeve / Category / Phrase / B0BS77W36W / FSG",
-   "label": "Arm Sleeves · Category · Phrase",
-   "type": "SP",
-   "strat": "Category",
-   "prod": "Arm Sleeves",
-   "s": 26.31,
-   "r": 25.0,
-   "i": 4244,
-   "c": 36,
-   "o": 2,
-   "ps": 18.37,
-   "pr": 25.0,
-   "pc": 27,
-   "pi": 2563
-  },
-  {
-   "id": "45044001180153",
-   "name": "Batting Glove / SD / Retargeting Purchases / 30 Days / Category / B0DNJJHY2P / FSG",
-   "label": "Pro Cuff Gloves · Category · Audience",
-   "type": "SD",
-   "strat": "Category",
-   "prod": "Pro Cuff Gloves",
-   "s": 25.46,
-   "r": 37.5,
-   "i": 7338,
-   "c": 54,
-   "o": 1,
-   "ps": 11.62,
-   "pr": 0.0,
-   "pc": 113,
-   "pi": 10524
+   "pc": 151,
+   "pi": 17733
   },
   {
    "id": "100383599143375",
@@ -273,168 +171,32 @@
    "type": "SD",
    "strat": "Category",
    "prod": "Strap Cuff Gloves",
-   "s": 21.13,
-   "r": 117.5,
-   "i": 7487,
-   "c": 38,
+   "s": 82.86,
+   "r": 204.97,
+   "i": 33870,
+   "c": 523,
    "o": 3,
-   "ps": 22.87,
-   "pr": 0.0,
-   "pc": 134,
-   "pi": 14413
+   "ps": 21.13,
+   "pr": 117.5,
+   "pc": 38,
+   "pi": 7487
   },
   {
-   "id": "140581434285109",
-   "name": "Leather Batting Glove / SP / SKW / baseball batting gloves adult / Category / Exact / B0C1M2KRKF / FSG",
+   "id": "137350677769632",
+   "name": "Leather Batting Glove / SP / SKW / batting gloves / Category / Exact / B0C1M2KRKF / FSG",
    "label": "Brand / multi · Category · Exact",
    "type": "SP",
    "strat": "Category",
    "prod": "Brand / multi",
-   "s": 16.34,
-   "r": 0.0,
-   "i": 526,
-   "c": 10,
-   "o": 0,
-   "ps": 4.73,
-   "pr": 0.0,
-   "pc": 3,
-   "pi": 648
-  },
-  {
-   "id": "257851311003864",
-   "name": "Batting Glove / SP / Core-KW / Category / Exact / B0DNJF8586 / FSG",
-   "label": "Brand / multi · Category · Exact",
-   "type": "SP",
-   "strat": "Category",
-   "prod": "Brand / multi",
-   "s": 15.66,
-   "r": 0.0,
-   "i": 1389,
-   "c": 17,
-   "o": 0,
-   "ps": 27.29,
+   "s": 78.61,
+   "r": 167.5,
+   "i": 15628,
+   "c": 85,
+   "o": 5,
+   "ps": 30.83,
    "pr": 30.0,
-   "pc": 19,
-   "pi": 4482
-  },
-  {
-   "id": "91796491488663",
-   "name": "Leather Batting Glove / SP / AUTO / Category / B0DNJJHY2P / FSG",
-   "label": "Pro Cuff Gloves · Auto · Auto",
-   "type": "SP",
-   "strat": "Auto",
-   "prod": "Pro Cuff Gloves",
-   "s": 15.16,
-   "r": 100.0,
-   "i": 9590,
-   "c": 28,
-   "o": 3,
-   "ps": 20.67,
-   "pr": 224.97,
-   "pc": 39,
-   "pi": 12739
-  },
-  {
-   "id": "64223682607607",
-   "name": "Batting Glove / SP / KW's / Category / B0BZGS9QHR / FSG",
-   "label": "Strap Cuff Gloves · Category · Keywords",
-   "type": "SP",
-   "strat": "Category",
-   "prod": "Strap Cuff Gloves",
-   "s": 13.38,
-   "r": 0.0,
-   "i": 5872,
-   "c": 16,
-   "o": 0,
-   "ps": 19.1,
-   "pr": 0.0,
-   "pc": 26,
-   "pi": 4246
-  },
-  {
-   "id": "267101879446736",
-   "name": "Arm Sleeve / SD / Retargeting Views / Category / B0BS77S56X / FSG",
-   "label": "Brand / multi · Category · Audience",
-   "type": "SD",
-   "strat": "Category",
-   "prod": "Brand / multi",
-   "s": 11.35,
-   "r": 50.0,
-   "i": 655,
-   "c": 17,
-   "o": 2,
-   "ps": 2.27,
-   "pr": 0.0,
-   "pc": 8,
-   "pi": 580
-  },
-  {
-   "id": "14087863498195",
-   "name": "Arm Sleeves / SP / KW / JAX Athletics LLC / Brand / Exact / B0BS787CQB / FSG",
-   "label": "Arm Sleeves · Branded · Exact",
-   "type": "SP",
-   "strat": "Branded",
-   "prod": "Arm Sleeves",
-   "s": 8.89,
-   "r": 49.99,
-   "i": 49,
-   "c": 8,
-   "o": 3,
-   "ps": 15.32,
-   "pr": 37.49,
-   "pc": 11,
-   "pi": 109
-  },
-  {
-   "id": "141126353033566",
-   "name": "Batting Glove / SP / KW / Brand / Exact / Old / B0DNJCGGS5 / FSG",
-   "label": "Strap Cuff Gloves · Branded · Exact",
-   "type": "SP",
-   "strat": "Branded",
-   "prod": "Strap Cuff Gloves",
-   "s": 7.41,
-   "r": 74.99,
-   "i": 134,
-   "c": 9,
-   "o": 1,
-   "ps": 5.61,
-   "pr": 0.0,
-   "pc": 4,
-   "pi": 45
-  },
-  {
-   "id": "13379167049542",
-   "name": "Batting Glove / SD / Retargeting ASINS / Branded / B0FGJBN25N / FSG",
-   "label": "Strap Cuff Gloves · Other · Audience",
-   "type": "SD",
-   "strat": "Other",
-   "prod": "Strap Cuff Gloves",
-   "s": 6.54,
-   "r": 0.0,
-   "i": 2348,
-   "c": 40,
-   "o": 0,
-   "ps": 5.2,
-   "pr": 0.0,
-   "pc": 41,
-   "pi": 2364
-  },
-  {
-   "id": "97694142340532",
-   "name": "Batting Glove / SBV / KW / Brand / Exact / B0BZGS9QHR / FSG",
-   "label": "Strap Cuff Gloves · Branded · Exact",
-   "type": "SBV",
-   "strat": "Branded",
-   "prod": "Strap Cuff Gloves",
-   "s": 6.28,
-   "r": 0.0,
-   "i": 1106,
-   "c": 6,
-   "o": 0,
-   "ps": 0.0,
-   "pr": 0.0,
-   "pc": 0,
-   "pi": 0
+   "pc": 33,
+   "pi": 7069
   },
   {
    "id": "130659252204704",
@@ -443,66 +205,83 @@
    "type": "SP",
    "strat": "Branded",
    "prod": "Strap Cuff Gloves",
-   "s": 4.5,
-   "r": 117.5,
-   "i": 85,
-   "c": 8,
-   "o": 2,
-   "ps": 21.26,
-   "pr": 0.0,
-   "pc": 16,
-   "pi": 331
+   "s": 59.45,
+   "r": 427.49,
+   "i": 1161,
+   "c": 87,
+   "o": 11,
+   "ps": 4.5,
+   "pr": 117.5,
+   "pc": 8,
+   "pi": 85
   },
   {
-   "id": "56945652803547",
-   "name": "Batting Glove / SB / Bruce + Franklin / KW / Category / Exact / B0BRLW6WYQ / FSG",
-   "label": "Brand / multi · Category · Exact",
-   "type": "SB",
-   "strat": "Category",
-   "prod": "Brand / multi",
-   "s": 3.59,
-   "r": 0.0,
-   "i": 285,
-   "c": 4,
-   "o": 0,
-   "ps": 0.0,
-   "pr": 0.0,
-   "pc": 0,
-   "pi": 0
-  },
-  {
-   "id": "118888095455665",
-   "name": "Batting Glove / SP / BFCM KW / Category / Phrase / B0DNJCGGS5 / FSG",
-   "label": "Strap Cuff Gloves · Category · Phrase",
+   "id": "386677886960",
+   "name": "Batting Glove / SP / Youth-KW's / Category / Exact / B0BZGLQQ8J / FSG",
+   "label": "Strap Cuff Gloves · Category · Exact",
    "type": "SP",
    "strat": "Category",
    "prod": "Strap Cuff Gloves",
-   "s": 2.96,
-   "r": 0.0,
-   "i": 153,
-   "c": 2,
-   "o": 0,
-   "ps": 1.25,
-   "pr": 0.0,
-   "pc": 1,
-   "pi": 97
+   "s": 44.65,
+   "r": 67.5,
+   "i": 9854,
+   "c": 44,
+   "o": 2,
+   "ps": 38.7,
+   "pr": 37.5,
+   "pc": 39,
+   "pi": 7259
   },
   {
-   "id": "210206110147590",
-   "name": "Leather Batting Glove / SP / KW / glove / Category / Exact / B0DNJJHY2P / FSG",
-   "label": "Pro Cuff Gloves · Category · Exact",
+   "id": "177399411830296",
+   "name": "Leather Batting Glove / SP / KW / JAX Athletics LLC / Brand / Exact / B0DNJFD2N6 / FSG",
+   "label": "Pro Cuff Gloves · Branded · Exact",
+   "type": "SP",
+   "strat": "Branded",
+   "prod": "Pro Cuff Gloves",
+   "s": 42.59,
+   "r": 447.46,
+   "i": 3756,
+   "c": 46,
+   "o": 9,
+   "ps": 35.89,
+   "pr": 222.5,
+   "pc": 41,
+   "pi": 3881
+  },
+  {
+   "id": "79029523460279",
+   "name": "Baseball Arm Sleeves / SP / KW / arm sleeve / Category / Phrase / B0BS77W36W / FSG",
+   "label": "Arm Sleeves · Category · Phrase",
    "type": "SP",
    "strat": "Category",
-   "prod": "Pro Cuff Gloves",
-   "s": 2.1,
-   "r": 0.0,
-   "i": 430,
-   "c": 3,
-   "o": 0,
-   "ps": 3.7,
+   "prod": "Arm Sleeves",
+   "s": 23.57,
+   "r": 75.0,
+   "i": 3647,
+   "c": 33,
+   "o": 6,
+   "ps": 26.31,
+   "pr": 25.0,
+   "pc": 36,
+   "pi": 4244
+  },
+  {
+   "id": "64223682607607",
+   "name": "Batting Glove / SP / KW's / Category / B0BZGS9QHR / FSG",
+   "label": "Strap Cuff Gloves · Category · Keywords",
+   "type": "SP",
+   "strat": "Category",
+   "prod": "Strap Cuff Gloves",
+   "s": 18.3,
+   "r": 30.0,
+   "i": 5281,
+   "c": 19,
+   "o": 1,
+   "ps": 13.38,
    "pr": 0.0,
-   "pc": 6,
-   "pi": 1103
+   "pc": 16,
+   "pi": 5872
   },
   {
    "id": "86580646925699",
@@ -511,32 +290,83 @@
    "type": "SP",
    "strat": "Category",
    "prod": "Strap Cuff Gloves",
-   "s": 1.87,
+   "s": 14.6,
    "r": 0.0,
-   "i": 151,
-   "c": 1,
+   "i": 986,
+   "c": 8,
    "o": 0,
-   "ps": 5.26,
+   "ps": 1.87,
    "pr": 0.0,
-   "pc": 4,
-   "pi": 561
+   "pc": 1,
+   "pi": 151
   },
   {
-   "id": "210396191961320",
-   "name": "Baseball Arm Sleeves / SP / AUTO / Category / B0BS77W36W / FSG",
-   "label": "Arm Sleeves · Auto · Auto",
+   "id": "91796491488663",
+   "name": "Leather Batting Glove / SP / AUTO / Category / B0DNJJHY2P / FSG",
+   "label": "Pro Cuff Gloves · Auto · Auto",
    "type": "SP",
    "strat": "Auto",
-   "prod": "Arm Sleeves",
-   "s": 1.44,
-   "r": 0.0,
-   "i": 445,
-   "c": 5,
-   "o": 0,
-   "ps": 0.0,
+   "prod": "Pro Cuff Gloves",
+   "s": 14.02,
+   "r": 99.99,
+   "i": 8653,
+   "c": 26,
+   "o": 2,
+   "ps": 15.16,
+   "pr": 100.0,
+   "pc": 28,
+   "pi": 9590
+  },
+  {
+   "id": "140581434285109",
+   "name": "Leather Batting Glove / SP / SKW / baseball batting gloves adult / Category / Exact / B0C1M2KRKF / FSG",
+   "label": "Brand / multi · Category · Exact",
+   "type": "SP",
+   "strat": "Category",
+   "prod": "Brand / multi",
+   "s": 11.71,
+   "r": 90.0,
+   "i": 1013,
+   "c": 7,
+   "o": 3,
+   "ps": 16.34,
    "pr": 0.0,
-   "pc": 0,
-   "pi": 0
+   "pc": 10,
+   "pi": 526
+  },
+  {
+   "id": "257851311003864",
+   "name": "Batting Glove / SP / Core-KW / Category / Exact / B0DNJF8586 / FSG",
+   "label": "Brand / multi · Category · Exact",
+   "type": "SP",
+   "strat": "Category",
+   "prod": "Brand / multi",
+   "s": 10.33,
+   "r": 30.0,
+   "i": 1958,
+   "c": 10,
+   "o": 1,
+   "ps": 15.66,
+   "pr": 0.0,
+   "pc": 17,
+   "pi": 1389
+  },
+  {
+   "id": "45044001180153",
+   "name": "Batting Glove / SD / Retargeting Purchases / 30 Days / Category / B0DNJJHY2P / FSG",
+   "label": "Pro Cuff Gloves · Category · Audience",
+   "type": "SD",
+   "strat": "Category",
+   "prod": "Pro Cuff Gloves",
+   "s": 9.89,
+   "r": 0.0,
+   "i": 4614,
+   "c": 18,
+   "o": 0,
+   "ps": 25.46,
+   "pr": 37.5,
+   "pc": 54,
+   "pi": 7338
   },
   {
    "id": "9812440999854",
@@ -545,15 +375,202 @@
    "type": "SD",
    "strat": "Other",
    "prod": "Strap Cuff Gloves",
-   "s": 0.78,
+   "s": 6.38,
    "r": 0.0,
-   "i": 426,
+   "i": 562,
+   "c": 82,
+   "o": 0,
+   "ps": 0.78,
+   "pr": 0.0,
+   "pc": 11,
+   "pi": 426
+  },
+  {
+   "id": "118888095455665",
+   "name": "Batting Glove / SP / BFCM KW / Category / Phrase / B0DNJCGGS5 / FSG",
+   "label": "Strap Cuff Gloves · Category · Phrase",
+   "type": "SP",
+   "strat": "Category",
+   "prod": "Strap Cuff Gloves",
+   "s": 6.17,
+   "r": 0.0,
+   "i": 253,
+   "c": 6,
+   "o": 0,
+   "ps": 2.96,
+   "pr": 0.0,
+   "pc": 2,
+   "pi": 153
+  },
+  {
+   "id": "267101879446736",
+   "name": "Arm Sleeve / SD / Retargeting Views / Category / B0BS77S56X / FSG",
+   "label": "Brand / multi · Category · Audience",
+   "type": "SD",
+   "strat": "Category",
+   "prod": "Brand / multi",
+   "s": 5.65,
+   "r": 0.0,
+   "i": 519,
+   "c": 13,
+   "o": 0,
+   "ps": 11.35,
+   "pr": 50.0,
+   "pc": 17,
+   "pi": 655
+  },
+  {
+   "id": "14087863498195",
+   "name": "Arm Sleeves / SP / KW / JAX Athletics LLC / Brand / Exact / B0BS787CQB / FSG",
+   "label": "Arm Sleeves · Branded · Exact",
+   "type": "SP",
+   "strat": "Branded",
+   "prod": "Arm Sleeves",
+   "s": 4.21,
+   "r": 0.0,
+   "i": 191,
+   "c": 4,
+   "o": 0,
+   "ps": 8.89,
+   "pr": 49.99,
+   "pc": 8,
+   "pi": 49
+  },
+  {
+   "id": "210396191961320",
+   "name": "Baseball Arm Sleeves / SP / AUTO / Category / B0BS77W36W / FSG",
+   "label": "Arm Sleeves · Auto · Auto",
+   "type": "SP",
+   "strat": "Auto",
+   "prod": "Arm Sleeves",
+   "s": 3.62,
+   "r": 30.0,
+   "i": 1221,
    "c": 11,
+   "o": 1,
+   "ps": 1.44,
+   "pr": 0.0,
+   "pc": 5,
+   "pi": 445
+  },
+  {
+   "id": "13379167049542",
+   "name": "Batting Glove / SD / Retargeting ASINS / Branded / B0FGJBN25N / FSG",
+   "label": "Strap Cuff Gloves · Other · Audience",
+   "type": "SD",
+   "strat": "Other",
+   "prod": "Strap Cuff Gloves",
+   "s": 3.6,
+   "r": 0.0,
+   "i": 1263,
+   "c": 19,
+   "o": 0,
+   "ps": 6.54,
+   "pr": 0.0,
+   "pc": 40,
+   "pi": 2348
+  },
+  {
+   "id": "56945652803547",
+   "name": "Batting Glove / SB / Bruce + Franklin / KW / Category / Exact / B0BRLW6WYQ / FSG",
+   "label": "Brand / multi · Category · Exact",
+   "type": "SB",
+   "strat": "Category",
+   "prod": "Brand / multi",
+   "s": 3.38,
+   "r": 0.0,
+   "i": 2543,
+   "c": 4,
+   "o": 0,
+   "ps": 3.59,
+   "pr": 0.0,
+   "pc": 4,
+   "pi": 285
+  },
+  {
+   "id": "141126353033566",
+   "name": "Batting Glove / SP / KW / Brand / Exact / Old / B0DNJCGGS5 / FSG",
+   "label": "Strap Cuff Gloves · Branded · Exact",
+   "type": "SP",
+   "strat": "Branded",
+   "prod": "Strap Cuff Gloves",
+   "s": 2.1,
+   "r": 0.0,
+   "i": 18,
+   "c": 3,
+   "o": 0,
+   "ps": 7.41,
+   "pr": 74.99,
+   "pc": 9,
+   "pi": 134
+  },
+  {
+   "id": "223509606878922",
+   "name": "Batting Glove / SP / CVR-KW's / Glove / Category / Exact / B0DNJCGGS5 / FSG",
+   "label": "Strap Cuff Gloves · Category · Exact",
+   "type": "SP",
+   "strat": "Category",
+   "prod": "Strap Cuff Gloves",
+   "s": 1.64,
+   "r": 0.0,
+   "i": 83,
+   "c": 2,
+   "o": 0,
+   "ps": 0.0,
+   "pr": 0.0,
+   "pc": 0,
+   "pi": 0
+  },
+  {
+   "id": "210206110147590",
+   "name": "Leather Batting Glove / SP / KW / glove / Category / Exact / B0DNJJHY2P / FSG",
+   "label": "Pro Cuff Gloves · Category · Exact",
+   "type": "SP",
+   "strat": "Category",
+   "prod": "Pro Cuff Gloves",
+   "s": 0.88,
+   "r": 0.0,
+   "i": 576,
+   "c": 1,
    "o": 0,
    "ps": 2.1,
    "pr": 0.0,
-   "pc": 14,
-   "pi": 415
+   "pc": 3,
+   "pi": 430
+  },
+  {
+   "id": "246236358085967",
+   "name": "Batting Glove / SBV / Youth-KW / Category / Phrase / B0BZGS9QHR / FSG",
+   "label": "Strap Cuff Gloves · Category · Phrase",
+   "type": "SBV",
+   "strat": "Category",
+   "prod": "Strap Cuff Gloves",
+   "s": 0.0,
+   "r": 0.0,
+   "i": 0,
+   "c": 0,
+   "o": 0,
+   "ps": 47.04,
+   "pr": 144.99,
+   "pc": 62,
+   "pi": 6958
+  },
+  {
+   "id": "97694142340532",
+   "name": "Batting Glove / SBV / KW / Brand / Exact / B0BZGS9QHR / FSG",
+   "label": "Strap Cuff Gloves · Branded · Exact",
+   "type": "SBV",
+   "strat": "Branded",
+   "prod": "Strap Cuff Gloves",
+   "s": 0.0,
+   "r": 0.0,
+   "i": 0,
+   "c": 0,
+   "o": 0,
+   "ps": 6.28,
+   "pr": 0.0,
+   "pc": 6,
+   "pi": 1106
   }
  ],
  "STRAT_LABEL": {
@@ -574,14 +591,14 @@
   "ST": "Streaming TV"
  },
  "KW": {
-  "s": "2026-12-07",
-  "e": "2026-12-13",
+  "s": "2026-12-14",
+  "e": "2026-12-20",
   "tot": {
-   "spend": 1636.45,
-   "sales": 4049.82,
-   "orders": 98,
-   "clicks": 1538,
-   "impressions": 241762
+   "spend": 1844.13,
+   "sales": 7154.65,
+   "orders": 165,
+   "clicks": 1769,
+   "impressions": 268780
   },
   "rows": [
    [
@@ -590,13 +607,13 @@
     "SP",
     1,
     0,
-    355.74,
-    622.47,
-    308,
-    14,
-    14,
-    50629,
-    5.4,
+    325.02,
+    340.0,
+    265,
+    9,
+    9,
+    33054,
+    4.7,
     null
    ],
    [
@@ -605,13 +622,13 @@
     "SP/SB",
     3,
     1,
-    291.3,
-    1392.44,
-    323,
-    34,
-    34,
-    23520,
-    20.5,
+    280.23,
+    1712.45,
+    289,
+    44,
+    45,
+    26389,
+    6.0,
     null
    ],
    [
@@ -620,13 +637,13 @@
     "SP",
     1,
     0,
-    104.77,
-    112.49,
-    96,
-    2,
-    2,
-    18621,
-    4.3,
+    138.98,
+    492.46,
+    131,
+    9,
+    9,
+    17512,
+    8.5,
     null
    ],
    [
@@ -635,43 +652,13 @@
     "SB",
     1,
     1,
-    91.61,
-    239.98,
-    53,
-    5,
-    5,
-    480,
-    46.6,
-    null
-   ],
-   [
-    "baseball gloves",
-    "Phrase",
-    "SP",
-    1,
-    0,
-    90.41,
-    37.5,
-    67,
-    1,
-    1,
-    20357,
-    0.9,
-    null
-   ],
-   [
-    "baseball glove",
-    "Phrase",
-    "SP",
-    1,
-    0,
-    77.47,
-    0.0,
-    51,
-    0,
-    0,
-    18348,
-    2.0,
+    129.66,
+    839.92,
+    71,
+    15,
+    15,
+    1126,
+    66.1,
     null
    ],
    [
@@ -680,28 +667,43 @@
     "SP",
     1,
     0,
-    70.65,
-    182.49,
-    97,
-    4,
-    4,
-    29881,
-    1.2,
+    98.87,
+    432.47,
+    116,
+    8,
+    8,
+    32440,
+    1.7,
     null
    ],
    [
-    "softball batting gloves",
+    "youth batting gloves",
     "Phrase",
     "SB",
     1,
     0,
-    44.35,
-    30.0,
-    44,
-    1,
-    1,
-    4531,
-    16.0,
+    88.98,
+    370.0,
+    97,
+    10,
+    10,
+    7798,
+    13.6,
+    null
+   ],
+   [
+    "batting gloves",
+    "Exact",
+    "SP",
+    2,
+    0,
+    95.84,
+    167.5,
+    103,
+    5,
+    5,
+    23010,
+    1.3,
     null
    ],
    [
@@ -710,73 +712,43 @@
     "SP/SB",
     2,
     0,
-    80.31,
-    75.0,
-    76,
-    2,
-    2,
-    7536,
-    2.2,
+    99.21,
+    295.0,
+    102,
+    8,
+    8,
+    26012,
+    3.2,
     null
    ],
    [
-    "youth batting gloves",
+    "jaxs batting gloves",
+    "Exact",
+    "SP",
+    1,
+    1,
+    71.16,
+    537.48,
+    100,
+    13,
+    13,
+    1302,
+    40.9,
+    null
+   ],
+   [
+    "softball batting gloves",
     "Phrase",
     "SB",
     1,
     0,
-    37.97,
-    92.49,
-    35,
-    2,
-    2,
-    3135,
-    9.6,
-    null
-   ],
-   [
-    "batting gloves",
-    "Exact",
-    "SP",
-    1,
+    47.94,
+    0.0,
+    55,
     0,
-    30.83,
-    30.0,
-    33,
-    1,
-    1,
-    8007,
-    0.5,
-    null
-   ],
-   [
-    "jax batting gloves youth",
-    "Exact",
-    "SP/SB",
-    2,
-    1,
-    47.44,
-    457.49,
-    49,
-    12,
-    12,
-    1456,
-    81.2,
-    null
-   ],
-   [
-    "jax athletics",
-    "Exact",
-    "SP",
-    1,
-    1,
-    30.19,
-    75.0,
-    10,
-    2,
-    2,
-    2366,
-    0.2,
+    0,
+    11934,
+    18.3,
     null
    ],
    [
@@ -785,13 +757,13 @@
     "SB",
     1,
     1,
-    26.27,
-    115.0,
-    16,
-    3,
-    3,
-    144,
-    83.8,
+    38.46,
+    339.96,
+    23,
+    5,
+    5,
+    202,
+    78.7,
     null
    ],
    [
@@ -800,28 +772,73 @@
     "SP",
     1,
     0,
-    20.26,
+    36.95,
     0.0,
-    21,
+    36,
     0,
     0,
-    4164,
-    1.2,
+    6538,
+    2.3,
+    null
+   ],
+   [
+    "baseball gloves",
+    "Phrase",
+    "SP",
+    1,
+    0,
+    36.06,
+    0.0,
+    29,
+    0,
+    0,
+    14815,
+    0.8,
+    null
+   ],
+   [
+    "jax batting gloves youth",
+    "Exact",
+    "SP/SB",
+    2,
+    1,
+    63.54,
+    514.98,
+    64,
+    12,
+    12,
+    2000,
+    80.4,
+    null
+   ],
+   [
+    "jax athletics",
+    "Exact",
+    "SP",
+    1,
+    1,
+    28.93,
+    37.5,
+    16,
+    1,
+    1,
+    643,
+    3.0,
     null
    ],
    [
     "batting gloves men",
-    "Phrase",
-    "SB",
-    2,
+    "Exact",
+    "SP",
+    1,
     0,
-    32.14,
-    0.0,
+    28.76,
+    75.0,
     34,
-    0,
-    0,
-    7252,
-    5.2,
+    2,
+    2,
+    2507,
+    0.9,
     null
    ],
    [
@@ -830,13 +847,28 @@
     "SB",
     1,
     1,
-    16.34,
-    27.5,
-    9,
+    25.21,
+    79.99,
+    16,
     1,
     1,
-    5503,
+    16345,
     0.0,
+    null
+   ],
+   [
+    "batting gloves men",
+    "Phrase",
+    "SB",
+    1,
+    0,
+    22.28,
+    37.5,
+    21,
+    1,
+    1,
+    10393,
+    4.6,
     null
    ],
    [
@@ -845,13 +877,13 @@
     "SP",
     1,
     0,
-    15.62,
-    25.0,
-    20,
-    2,
-    2,
-    3468,
-    1.1,
+    18.31,
+    50.0,
+    24,
+    4,
+    4,
+    3014,
+    1.0,
     null
    ],
    [
@@ -860,33 +892,700 @@
     "SP",
     1,
     0,
-    15.12,
-    112.5,
-    14,
-    3,
-    3,
-    4251,
-    0.5,
-    null
-   ],
-   [
-    "baseball batting gloves adult",
-    "Exact",
-    "SP",
+    17.26,
+    30.0,
+    17,
     1,
-    0,
-    14.3,
-    0.0,
-    9,
-    0,
-    0,
-    624,
-    7.1,
+    1,
+    6471,
+    1.2,
     null
    ]
   ]
  },
  "weekCur": [
+  [
+   "B0BZGS5HVT",
+   745.96,
+   19
+  ],
+  [
+   "B0BZGXFC79",
+   511.76,
+   13
+  ],
+  [
+   "B0BZH5RBP1",
+   358.92,
+   9
+  ],
+  [
+   "B0HKY8C5LN",
+   342.02,
+   8
+  ],
+  [
+   "B0BZGRML3C",
+   312.69,
+   8
+  ],
+  [
+   "B0HLBLLKP4",
+   292.78,
+   4
+  ],
+  [
+   "B0HKTVH3QT",
+   271.53,
+   9
+  ],
+  [
+   "B0HLBCYBXK",
+   262.17,
+   3
+  ],
+  [
+   "B0DNJH37KL",
+   243.73,
+   6
+  ],
+  [
+   "B0DNJDXDHD",
+   238.33,
+   6
+  ],
+  [
+   "B0DNJF8586",
+   237.89,
+   6
+  ],
+  [
+   "B0HLBNXRYD",
+   224.98,
+   3
+  ],
+  [
+   "B0DNJDDR8N",
+   221.32,
+   6
+  ],
+  [
+   "B0DNJG4WL6",
+   192.68,
+   6
+  ],
+  [
+   "B0DNJG3SBW",
+   189.59,
+   5
+  ],
+  [
+   "B0HKTH3M82",
+   189.54,
+   6
+  ],
+  [
+   "B0HKYCRXQT",
+   186.4,
+   5
+  ],
+  [
+   "B0DNJKNHJ3",
+   183.17,
+   6
+  ],
+  [
+   "B0HLB2J5Z9",
+   173.94,
+   2
+  ],
+  [
+   "B0HLBM8TWV",
+   172.98,
+   2
+  ],
+  [
+   "B0DNJGL199",
+   160.18,
+   5
+  ],
+  [
+   "B0HLBH4MPJ",
+   159.94,
+   2
+  ],
+  [
+   "B0HKY58RTP",
+   158.89,
+   4
+  ],
+  [
+   "B0HKTM6DNF",
+   157.1,
+   5
+  ],
+  [
+   "B0HLB5W4NL",
+   152.4,
+   2
+  ],
+  [
+   "B0HLBX5PC7",
+   152.22,
+   2
+  ],
+  [
+   "B0HLBCRXXD",
+   151.96,
+   2
+  ],
+  [
+   "B0HKTX5LBF",
+   150.57,
+   2
+  ],
+  [
+   "B0HLBKJ1XY",
+   150.48,
+   2
+  ],
+  [
+   "B0HLB43MJJ",
+   149.08,
+   2
+  ],
+  [
+   "B0HKTHXHHH",
+   147.54,
+   2
+  ],
+  [
+   "B0HKTTBWZX",
+   137.76,
+   2
+  ],
+  [
+   "B0HKTW96MM",
+   132.32,
+   2
+  ],
+  [
+   "B0HKXSLKH2",
+   123.32,
+   3
+  ],
+  [
+   "B0HKYH4P7D",
+   122.31,
+   3
+  ],
+  [
+   "B0HKYHXV9H",
+   121.6,
+   3
+  ],
+  [
+   "B0DNJFKB3G",
+   114.86,
+   3
+  ],
+  [
+   "B0HKY4JHP9",
+   114.48,
+   3
+  ],
+  [
+   "B0HKYTX26R",
+   113.95,
+   3
+  ],
+  [
+   "B0GRPWBJG1",
+   110.12,
+   3
+  ],
+  [
+   "B0HKY8JN27",
+   109.92,
+   3
+  ],
+  [
+   "B0HKTLPZHP",
+   95.4,
+   3
+  ],
+  [
+   "B0HKTRZBVL",
+   91.01,
+   3
+  ],
+  [
+   "B0HLBL9LZ1",
+   88.19,
+   1
+  ],
+  [
+   "B0HLBLDS89",
+   87.09,
+   1
+  ],
+  [
+   "B0HKY5GBCD",
+   87,
+   2
+  ],
+  [
+   "B0HKYGQXY3",
+   86.9,
+   2
+  ],
+  [
+   "B0HLBKRFKK",
+   86.39,
+   1
+  ],
+  [
+   "B0HLBZSRL9",
+   85.59,
+   1
+  ],
+  [
+   "B0HLBFWT16",
+   85.59,
+   1
+  ],
+  [
+   "B0GRPRGLNP",
+   85.5,
+   2
+  ],
+  [
+   "B0HLBST2FZ",
+   85.19,
+   1
+  ],
+  [
+   "B0GRPV3W2K",
+   84.8,
+   2
+  ],
+  [
+   "B0HLBNZC8Y",
+   84.79,
+   1
+  ],
+  [
+   "B0HLB93GWF",
+   84.79,
+   1
+  ],
+  [
+   "B0HLBJBPCH",
+   84.79,
+   1
+  ],
+  [
+   "B0HLBHGQWJ",
+   84.39,
+   1
+  ],
+  [
+   "B0GRPWYF4W",
+   82.03,
+   2
+  ],
+  [
+   "B0HKYMZTHP",
+   81.92,
+   2
+  ],
+  [
+   "B0HKY2D1JC",
+   81.79,
+   2
+  ],
+  [
+   "B0HKYC58LL",
+   81.66,
+   2
+  ],
+  [
+   "B0HKYN2DCP",
+   80.7,
+   2
+  ],
+  [
+   "B0DNJJKHFB",
+   79.59,
+   2
+  ],
+  [
+   "B0HKY54CNK",
+   79.5,
+   2
+  ],
+  [
+   "B0HLB5Y26L",
+   79.49,
+   1
+  ],
+  [
+   "B0HKYJ1YLN",
+   78.72,
+   2
+  ],
+  [
+   "B0HKYBVF4G",
+   77.48,
+   2
+  ],
+  [
+   "B0HLBLQPBL",
+   77.16,
+   1
+  ],
+  [
+   "B0HLBN3HWF",
+   75.76,
+   1
+  ],
+  [
+   "B0HLBS3XM1",
+   75.59,
+   1
+  ],
+  [
+   "B0GRQ4HCT8",
+   74.5,
+   2
+  ],
+  [
+   "B0HLBNWT2H",
+   74.36,
+   1
+  ],
+  [
+   "B0HLBF8Y8Y",
+   74.36,
+   1
+  ],
+  [
+   "B0DNJH9MXD",
+   73.34,
+   2
+  ],
+  [
+   "B0HLBXKQ53",
+   72.75,
+   1
+  ],
+  [
+   "B0HLBQN37K",
+   70.84,
+   1
+  ],
+  [
+   "B0HLBC5WRH",
+   70.84,
+   1
+  ],
+  [
+   "B0HKTPMP2F",
+   70.35,
+   1
+  ],
+  [
+   "B0HKTYLXLH",
+   63.62,
+   1
+  ],
+  [
+   "B0HLBFKGV4",
+   63.62,
+   1
+  ],
+  [
+   "B0HKTXX3YN",
+   62,
+   1
+  ],
+  [
+   "B0HKT8M93Z",
+   60.42,
+   2
+  ],
+  [
+   "B0HKTBTN1X",
+   59.06,
+   2
+  ],
+  [
+   "B0HLBND1M6",
+   58.57,
+   1
+  ],
+  [
+   "B0HKTF9Z66",
+   55.98,
+   2
+  ],
+  [
+   "B0GRPT5NQ4",
+   43.35,
+   1
+  ],
+  [
+   "B0GRPVGR1X",
+   43.3,
+   1
+  ],
+  [
+   "B0GRPQZ6L2",
+   43.3,
+   1
+  ],
+  [
+   "B0HKYF7G8P",
+   43.3,
+   1
+  ],
+  [
+   "B0HKYR9P7J",
+   43.3,
+   1
+  ],
+  [
+   "B0HKY4MMVR",
+   43.2,
+   1
+  ],
+  [
+   "B0GRQ28SZ5",
+   42.8,
+   1
+  ],
+  [
+   "B0HKYJCD11",
+   42.8,
+   1
+  ],
+  [
+   "B0HLBGJ5M6",
+   42.8,
+   1
+  ],
+  [
+   "B0GRPS4LTR",
+   42.65,
+   1
+  ],
+  [
+   "B0HKYGGQZG",
+   42.6,
+   1
+  ],
+  [
+   "B0HKYJZKC7",
+   42.54,
+   1
+  ],
+  [
+   "B0GRPMH6KN",
+   42.4,
+   1
+  ],
+  [
+   "B0GRPR6B92",
+   42.4,
+   1
+  ],
+  [
+   "B0HKYBQC25",
+   42.4,
+   1
+  ],
+  [
+   "B0GRPTC14W",
+   42.38,
+   1
+  ],
+  [
+   "B0HKY1Y9D5",
+   41.06,
+   1
+  ],
+  [
+   "B0DNJDVM3P",
+   40.97,
+   1
+  ],
+  [
+   "B0HKY7XL31",
+   40.78,
+   1
+  ],
+  [
+   "B0CVNF4SDV",
+   40.73,
+   1
+  ],
+  [
+   "B0GRPWYF4V",
+   40.73,
+   1
+  ],
+  [
+   "B0HKYDSY2T",
+   40.59,
+   1
+  ],
+  [
+   "B0BZGQX3Q5",
+   40.41,
+   1
+  ],
+  [
+   "B0DNJF4TMD",
+   40.41,
+   1
+  ],
+  [
+   "B0BZGS9QHR",
+   40.22,
+   1
+  ],
+  [
+   "B0DNJG12CS",
+   40.13,
+   1
+  ],
+  [
+   "B0GRPQWCNF",
+   40.13,
+   1
+  ],
+  [
+   "B0HKYK66YQ",
+   40.13,
+   1
+  ],
+  [
+   "B0DNJG67KN",
+   40.03,
+   1
+  ],
+  [
+   "B0GRPQCYH7",
+   40.03,
+   1
+  ],
+  [
+   "B0GRPPPVMG",
+   40,
+   1
+  ],
+  [
+   "B0HKYMQP51",
+   39.94,
+   1
+  ],
+  [
+   "B0FGJ99JN2",
+   39.33,
+   1
+  ],
+  [
+   "B0GRP719MC",
+   39.27,
+   1
+  ],
+  [
+   "B0HKY772LK",
+   36.32,
+   1
+  ],
+  [
+   "B0HKYF272S",
+   36.13,
+   1
+  ],
+  [
+   "B0HKY4Q53K",
+   36.04,
+   1
+  ],
+  [
+   "B0GRPPMK91",
+   35.8,
+   1
+  ],
+  [
+   "B0HKY772LN",
+   35.66,
+   1
+  ],
+  [
+   "B0GRPS3CYJ",
+   34.43,
+   1
+  ],
+  [
+   "B0HKTDJNG3",
+   32.25,
+   1
+  ],
+  [
+   "B0HKTY87G4",
+   31.95,
+   1
+  ],
+  [
+   "B0HKTXSTFC",
+   29.43,
+   1
+  ],
+  [
+   "B0HKTFX35N",
+   26.53,
+   1
+  ],
+  [
+   "B0D8239LDB",
+   23.88,
+   2
+  ],
+  [
+   "B0BS78YPJ7",
+   22.53,
+   2
+  ],
+  [
+   "B0BS7YX7XW",
+   13.25,
+   1
+  ],
+  [
+   "B0D82492RR",
+   12.5,
+   1
+  ],
+  [
+   "B0D8286827",
+   11.45,
+   1
+  ],
+  [
+   "B0BS77W36W",
+   11.44,
+   1
+  ],
+  [
+   "B0BS77ZPLJ",
+   10.62,
+   1
+  ]
+ ],
+ "weekPrev": [
   [
    "B0BZGXFC79",
    742.98,
@@ -1423,603 +2122,188 @@
    1
   ]
  ],
- "weekPrev": [
-  [
-   "B0DNJDDR8N",
-   360.11,
-   5
-  ],
-  [
-   "B0BZGQX3Q5",
-   318.6,
-   5
-  ],
-  [
-   "B0BZGLQQ8J",
-   235.83,
-   6
-  ],
-  [
-   "B0HKTDM267",
-   194.37,
-   3
-  ],
-  [
-   "B0HKYXPHXK",
-   171.98,
-   2
-  ],
-  [
-   "B0BZGS5HVT",
-   162.49,
-   3
-  ],
-  [
-   "B0HKYCRXQT",
-   161.45,
-   2
-  ],
-  [
-   "B0FGJ99JN2",
-   161.19,
-   2
-  ],
-  [
-   "B0FGJ6CQ28",
-   159.46,
-   3
-  ],
-  [
-   "B0BZH5RBP1",
-   158.67,
-   4
-  ],
-  [
-   "B0HKY8C5LN",
-   153.7,
-   2
-  ],
-  [
-   "B0DNJGL199",
-   151.88,
-   3
-  ],
-  [
-   "B0HKTHXHHH",
-   151.17,
-   2
-  ],
-  [
-   "B0DNJJKHFB",
-   149.41,
-   4
-  ],
-  [
-   "B0HKV3S6TH",
-   149.08,
-   2
-  ],
-  [
-   "B0HKTFVL4S",
-   145.99,
-   3
-  ],
-  [
-   "B0HLB43MJJ",
-   138.36,
-   2
-  ],
-  [
-   "B0GRPTL1FZ",
-   121.88,
-   2
-  ],
-  [
-   "B0HKTRZBVL",
-   112.71,
-   2
-  ],
-  [
-   "B0BZGXFC79",
-   110.93,
-   2
-  ],
-  [
-   "B0HKTVH3QT",
-   109.18,
-   2
-  ],
-  [
-   "B0DNJFPCL5",
-   96.47,
-   2
-  ],
-  [
-   "B0DNJG4WL6",
-   96.14,
-   2
-  ],
-  [
-   "B0DNJFD2N6",
-   95.69,
-   2
-  ],
-  [
-   "B0DNJKNHJ3",
-   95.51,
-   2
-  ],
-  [
-   "B0HKXSLKH2",
-   88.55,
-   1
-  ],
-  [
-   "B0HKYBTGSZ",
-   87.79,
-   1
-  ],
-  [
-   "B0HKYJZKC7",
-   87.35,
-   1
-  ],
-  [
-   "B0GRPPPVMG",
-   86.39,
-   1
-  ],
-  [
-   "B0HLBXKQ53",
-   85.79,
-   1
-  ],
-  [
-   "B0GRPW4YHC",
-   85.19,
-   1
-  ],
-  [
-   "B0HKYKJYMV",
-   84.79,
-   1
-  ],
-  [
-   "B0HKY4MMVR",
-   84.79,
-   1
-  ],
-  [
-   "B0HKYF7G8P",
-   84.39,
-   1
-  ],
-  [
-   "B0HKYJ1YLN",
-   83.76,
-   1
-  ],
-  [
-   "B0DNJH37KL",
-   82.5,
-   2
-  ],
-  [
-   "B0GRPV6T57",
-   82.3,
-   1
-  ],
-  [
-   "B0HKYMQP51",
-   82.26,
-   1
-  ],
-  [
-   "B0GRPXP71H",
-   82.19,
-   1
-  ],
-  [
-   "B0HLBHNRC1",
-   82.04,
-   1
-  ],
-  [
-   "B0GRPCS5T7",
-   81.55,
-   1
-  ],
-  [
-   "B0FGJF11S6",
-   81.17,
-   2
-  ],
-  [
-   "B0DNJG12CS",
-   80.99,
-   1
-  ],
-  [
-   "B0GRPV5PKX",
-   80.99,
-   1
-  ],
-  [
-   "B0HKYDSY2T",
-   80.8,
-   1
-  ],
-  [
-   "B0DNJDVM3P",
-   80.48,
-   2
-  ],
-  [
-   "B0DNJF4TMD",
-   80.24,
-   1
-  ],
-  [
-   "B0HKY5FDJN",
-   79.96,
-   1
-  ],
-  [
-   "B0DNJF8586",
-   79.49,
-   1
-  ],
-  [
-   "B0HKY26T6C",
-   79.49,
-   1
-  ],
-  [
-   "B0HLBKW7D2",
-   79.11,
-   1
-  ],
-  [
-   "B0GRPSCFHK",
-   78.52,
-   1
-  ],
-  [
-   "B0FGJBYKJ7",
-   75.1,
-   2
-  ],
-  [
-   "B0HKTYKXS4",
-   74.19,
-   1
-  ],
-  [
-   "B0HLBNXRYD",
-   69.99,
-   1
-  ],
-  [
-   "B0HKY81DB5",
-   65.39,
-   1
-  ],
-  [
-   "B0HKTY87G4",
-   64.94,
-   1
-  ],
-  [
-   "B0HKTCG1CD",
-   64.19,
-   1
-  ],
-  [
-   "B0HLBLLKP4",
-   63.65,
-   1
-  ],
-  [
-   "B0HKTH3M82",
-   63.59,
-   1
-  ],
-  [
-   "B0BRLW6WYQ",
-   63.29,
-   1
-  ],
-  [
-   "B0HKYTX26R",
-   61.16,
-   1
-  ],
-  [
-   "B0HKY2D1JC",
-   60.18,
-   1
-  ],
-  [
-   "B0HKY58RTP",
-   60.04,
-   1
-  ],
-  [
-   "B0HKY1WDTC",
-   59.61,
-   1
-  ],
-  [
-   "B0GRPXNX9T",
-   58.84,
-   1
-  ],
-  [
-   "B0HKTXSTFC",
-   58.29,
-   1
-  ],
-  [
-   "B0HKTX66CL",
-   58.01,
-   1
-  ],
-  [
-   "B0HLBF2YB8",
-   57.4,
-   1
-  ],
-  [
-   "B0HKTYLXLH",
-   57.16,
-   1
-  ],
-  [
-   "B0HKTWKK78",
-   56.56,
-   1
-  ],
-  [
-   "B0HKTXX3YN",
-   56.16,
-   1
-  ],
-  [
-   "B0HLBNWT2H",
-   55.59,
-   1
-  ],
-  [
-   "B0HKY567RY",
-   55.08,
-   1
-  ],
-  [
-   "B0BS76XRS2",
-   54.36,
-   3
-  ],
-  [
-   "B0HKTQP1D8",
-   49.15,
-   1
-  ],
-  [
-   "B0HKTLPZHP",
-   47.73,
-   1
-  ],
-  [
-   "B0HLBGFZB3",
-   47.19,
-   1
-  ],
-  [
-   "B0FGJBYZGQ",
-   41.34,
-   1
-  ],
-  [
-   "B0DNJFKB3G",
-   40.5,
-   1
-  ],
-  [
-   "B0FGJ8SVW2",
-   39.75,
-   1
-  ],
-  [
-   "B0DNJDXDHD",
-   39.49,
-   1
-  ],
-  [
-   "B0HLBGJ5M6",
-   36.85,
-   1
-  ],
-  [
-   "B0FGJBN25N",
-   34.54,
-   1
-  ],
-  [
-   "B0HKQ4C6ZN",
-   26.93,
-   1
-  ],
-  [
-   "B0BS78YPJ7",
-   24.75,
-   2
-  ],
-  [
-   "B0HKPV1N44",
-   17.24,
-   1
-  ],
-  [
-   "B0BS77W36W",
-   11.5,
-   1
-  ],
-  [
-   "B0D8239LDB",
-   11.36,
-   1
-  ]
- ],
  "groupOf": {
-  "B0HKTX2W2Z": "pr",
-  "B0GRPSCFHK": "pr",
-  "B0HLBF2YB8": "pr",
-  "B0HKYF272S": "pr",
-  "B0HLB43MJJ": "pr",
-  "B0HKQ4C6ZN": "pr",
-  "B0HKTFX35N": "pr",
-  "B0HKYDRB8L": "pr",
-  "B0HKY8395R": "pr",
-  "B0HKTQP1D8": "g2",
-  "B0BS76XRS2": "g4",
-  "B0BZGXFC79": "g1",
-  "B0DNJDVM3P": "g1",
-  "B0HLBNWT2H": "pr",
-  "B0BZGV3KH2": "g1",
-  "B0FGJ6CQ28": "g1",
-  "B0HKTW96MM": "pr",
-  "B0DNJDNLSK": "pr",
-  "B0HLB7B226": "pr",
-  "B0HLBGFZB3": "pr",
-  "B0FGJBYKJ7": "g1",
-  "B0GRPRGLNP": "pr",
-  "B0GRPTL1FZ": "g3",
-  "B0HKTCG1CD": "pr",
-  "B0GRQ4HCT8": "pr",
-  "B0DNJKNHJ3": "g2",
-  "B0HKYGFT2Z": "pr",
-  "B0HLBLLKP4": "pr",
-  "B0GRPV2BQ2": "pr",
-  "B0HLB7LM8Z": "pr",
-  "B0HKY1WDTC": "pr",
-  "B0HKXSLKH2": "pr",
-  "B0DNJH37KL": "pr",
-  "B0BS7YX7XW": "g4",
-  "B0FGJBN25N": "g1",
-  "B0HKYCRXQT": "pr",
-  "B0GRPV6T57": "g3",
-  "B0HKYJ1YLN": "pr",
-  "B0DNJFNK65": "pr",
-  "B0GRPXP71H": "pr",
-  "B0HKTY87G4": "pr",
-  "B0HKTYLXLH": "pr",
-  "B0HKTX66CL": "g2",
-  "B0HLB41382": "pr",
-  "B0HKTRZBVL": "g2",
-  "B0BS77ZPLN": "pr",
-  "B0HKY567RY": "pr",
-  "B0HKTDM267": "pr",
-  "B0BZGLQQ8J": "g1",
-  "B0HLBHNRC1": "pr",
-  "B0HKY54CNK": "g1",
-  "B0HKY81DB5": "pr",
-  "B0BS78YPJ7": "g4",
-  "B0HLBXKQ53": "pr",
-  "B0HLBNXRYD": "pr",
-  "B0DNJG12CS": "pr",
-  "B0FGJ8SVW2": "g1",
-  "B0HKY1Y9D5": "pr",
-  "B0HKTWC398": "pr",
-  "B0DNJF4TMD": "g1",
-  "B0FGJBYZGQ": "pr",
-  "B0HLBKBCMV": "pr",
-  "B0HLBJGVBK": "pr",
-  "B0HKYTX26R": "g1",
-  "B0DNJDDR8N": "g1",
-  "B0HLBFCSHT": "pr",
-  "B0BZGJP6X1": "g1",
-  "B0HKTVH3QT": "pr",
-  "B0BZGRML3C": "pr",
-  "B0HKTBTN1X": "g2",
-  "B0DNJFPCL5": "pr",
-  "B0BRLW6WYQ": "pr",
-  "B0HKYHXV9H": "pr",
-  "B0HKYXPHXK": "pr",
-  "B0DNJFKB3G": "pr",
-  "B0HKY5GBCD": "pr",
-  "B0HLBG1LY1": "pr",
-  "B0C8ZNP4R1": "pr",
-  "B0GRPW4YHC": "pr",
-  "B0HKYKJYMV": "pr",
-  "B0GRPCS5T7": "pr",
-  "B0HKYK66YQ": "g1",
-  "B0DNJJKHFB": "g1",
-  "B0DNJFD2N6": "g2",
-  "B0HLBKW7D2": "pr",
-  "B0HKYBVF4G": "pr",
-  "B0BZGS9QHR": "g1",
-  "B0HKYH4P7D": "pr",
-  "B0HLB7NJ4M": "pr",
-  "B0HKY8JN27": "pr",
-  "B0HKYDSY2T": "pr",
-  "B0HLBGJ5M6": "pr",
-  "B0GRPWWH6D": "pr",
-  "B0HKTYKXS4": "pr",
-  "B0HLBPWWHG": "pr",
-  "B0HLBM17K9": "pr",
-  "B0HKY4MMVR": "pr",
-  "B0DNJF8586": "pr",
-  "B0BS8496T1": "pr",
-  "B0HKTFVL4S": "pr",
-  "B0DNJDXDHD": "pr",
-  "B0HKTR9TWD": "pr",
-  "B0BS77S56X": "pr",
-  "B0GRPV5PKX": "pr",
-  "B0HKY26T6C": "pr",
-  "B0BS77ZPLJ": "pr",
-  "B0HLBCH2WG": "pr",
-  "B0BS77W36W": "g4",
-  "B0HKYGQXY3": "pr",
-  "B0HKTXSTFC": "g2",
-  "B0GRPDVWCD": "pr",
-  "B0BZH5RBP1": "pr",
-  "B0HKY58RTP": "pr",
-  "B0BZGS5HVT": "g1",
-  "B0HKYBTGSZ": "pr",
-  "B0DNJG67KN": "g1",
-  "B0GRPXNX9T": "pr",
-  "B0HKYF7G8P": "pr",
-  "B0GRPX4DJN": "pr",
-  "B0HKTH3M82": "pr",
-  "B0GRPPPVMG": "g3",
-  "B0GRPJG11Z": "g3",
-  "B0HKY8C5LN": "pr",
-  "B0HKTHXHHH": "pr",
-  "B0GRPS3CYF": "pr",
-  "B0FGJF11S6": "g1",
-  "B0HLBFG9QR": "pr",
-  "B0CNTV2YY8": "pr",
-  "B0HKPZTSFZ": "pr",
-  "B0BZGZWLSH": "pr",
-  "B0D8239LDB": "pr",
-  "B0HKY5FDJN": "pr",
-  "B0HKTWKK78": "pr",
-  "B0HKTXX3YN": "pr",
-  "B0HKV3S6TH": "pr",
-  "B0BZGQX3Q5": "g1",
-  "B0DNJGL199": "g2",
-  "B0HKTLPZHP": "pr",
-  "B0HLBGYFY6": "pr",
-  "B0HKY7XL31": "pr",
-  "B0BZGWJLCG": "pr",
-  "B0DNJG4WL6": "pr",
-  "B0FGJ99JN2": "pr",
-  "B0HKYMQP51": "pr",
-  "B0D8286827": "g4",
+  "B0GRPMH6KN": "pr",
+  "B0GRPV3W2K": "pr",
   "B0HKY2D1JC": "pr",
-  "B0HKYJZKC7": "pr",
+  "B0HKY54CNK": "g1",
+  "B0BS77ZPLN": "pr",
+  "B0HLBLLKP4": "pr",
+  "B0HLB5Y26L": "pr",
+  "B0HLBLQPBL": "pr",
+  "B0BZGJP6X1": "g1",
+  "B0GRPWWH6D": "pr",
+  "B0DNJFKB3G": "pr",
+  "B0HKTTBWZX": "pr",
+  "B0HKY5GBCD": "pr",
+  "B0HKY8C5LN": "pr",
+  "B0HKTPMP2F": "pr",
+  "B0GRPV2BQ2": "pr",
+  "B0BS78YPJ7": "g4",
+  "B0HKTX66CL": "g2",
+  "B0HLBCRXXD": "pr",
+  "B0HLBST2FZ": "pr",
+  "B0HLBCYBXK": "pr",
+  "B0DNJG67KN": "g1",
+  "B0BS7YX7XW": "g4",
+  "B0HKTR9TWD": "pr",
+  "B0BZGV3KH2": "g1",
+  "B0HLBC5WRH": "pr",
+  "B0HKYJCD11": "pr",
+  "B0HLB5W4NL": "pr",
+  "B0GRPPPVMG": "g3",
+  "B0HLBJGVBK": "pr",
+  "B0HKTWC398": "pr",
+  "B0HKTW96MM": "pr",
+  "B0HKYF272S": "pr",
+  "B0BS77S56X": "pr",
+  "B0HKTLPZHP": "pr",
+  "B0HKTFX35N": "pr",
+  "B0HKYGFT2Z": "pr",
+  "B0BZGXFC79": "g1",
+  "B0HKTRZBVL": "g2",
+  "B0HKTXX3YN": "pr",
+  "B0GRPQCYH7": "pr",
+  "B0HKPZTSFZ": "pr",
+  "B0HLB7NJ4M": "pr",
+  "B0HLBKRFKK": "pr",
+  "B0HKTFVL4S": "pr",
+  "B0HLBNXRYD": "pr",
+  "B0HKTF9Z66": "pr",
+  "B0HKT8M93Z": "pr",
+  "B0BZGRML3C": "pr",
+  "B0HKYN2DCP": "pr",
+  "B0HLBM17K9": "pr",
+  "B0HLBNZC8Y": "pr",
+  "B0HKY1Y9D5": "pr",
+  "B0CVNF4SDV": "pr",
+  "B0HLBHGQWJ": "pr",
+  "B0HKTXSTFC": "g2",
+  "B0HKTH3M82": "pr",
+  "B0HKYR9P7J": "pr",
+  "B0HKYDSY2T": "pr",
+  "B0HKTYKXS4": "pr",
+  "B0GRPW4YHC": "pr",
+  "B0GRQ4HCT8": "pr",
+  "B0HLBL9LZ1": "pr",
+  "B0GRPDVWCD": "pr",
+  "B0GRPS4LTR": "pr",
+  "B0GRPQWCNF": "g3",
+  "B0FGJ99JN2": "pr",
+  "B0HKYDRB8L": "pr",
+  "B0BZGWJLCG": "pr",
+  "B0BZGS9QHR": "g1",
+  "B0BZGS5HVT": "g1",
+  "B0HKY7XL31": "pr",
+  "B0HLBKJ1XY": "pr",
+  "B0GRP719MC": "pr",
+  "B0DNJG3SBW": "g1",
+  "B0HLBCH2WG": "pr",
+  "B0HLBXKQ53": "pr",
+  "B0GRPPMK91": "pr",
+  "B0BZGLQQ8J": "g1",
+  "B0BZGZWLSH": "pr",
+  "B0DNJKNHJ3": "g2",
+  "B0HLBGJ5M6": "pr",
+  "B0HKYGGQZG": "pr",
+  "B0D8286827": "g4",
+  "B0DNJDXDHD": "pr",
+  "B0GRPT5NQ4": "pr",
+  "B0HKY8395R": "pr",
+  "B0HLBGYFY6": "pr",
+  "B0HKYMZTHP": "pr",
+  "B0GRPVGR1X": "pr",
   "B0DNJFTFHT": "g1",
-  "B0HKPV1N44": "pr",
-  "B0HKY4JHP9": "pr"
+  "B0HKTM6DNF": "pr",
+  "B0HLBFG9QR": "pr",
+  "B0HLB2J5Z9": "pr",
+  "B0HKY772LN": "pr",
+  "B0HKYHXV9H": "pr",
+  "B0HKYCRXQT": "pr",
+  "B0DNJH9MXD": "g1",
+  "B0HLBFWT16": "pr",
+  "B0DNJH37KL": "pr",
+  "B0HKY4MMVR": "pr",
+  "B0HKYGQXY3": "pr",
+  "B0DNJF4TMD": "g1",
+  "B0DNJG12CS": "pr",
+  "B0D82492RR": "g4",
+  "B0HKXSLKH2": "pr",
+  "B0HLBG1LY1": "pr",
+  "B0GRPS3CYF": "pr",
+  "B0HKYF7G8P": "pr",
+  "B0HKYTX26R": "g1",
+  "B0HLBFKGV4": "pr",
+  "B0HLB93GWF": "pr",
+  "B0DNJF8586": "pr",
+  "B0HKYH4P7D": "pr",
+  "B0GRPWBJG1": "g3",
+  "B0HLBS3XM1": "pr",
+  "B0GRPR6B92": "pr",
+  "B0HKY4Q53K": "pr",
+  "B0HLBQN37K": "pr",
+  "B0GRPRGLNP": "pr",
+  "B0BZGQX3Q5": "g1",
+  "B0HKTBTN1X": "g2",
+  "B0BRLW6WYQ": "pr",
+  "B0DNJFNK65": "pr",
+  "B0BS77ZPLJ": "pr",
+  "B0HLBN3HWF": "pr",
+  "B0GRPWYF4V": "pr",
+  "B0HKTVH3QT": "pr",
+  "B0HLBH4MPJ": "pr",
+  "B0HKY58RTP": "pr",
+  "B0HLB7LM8Z": "pr",
+  "B0HKTHXHHH": "pr",
+  "B0DNJGL199": "g2",
+  "B0HKTYLXLH": "pr",
+  "B0C8ZNP4R1": "pr",
+  "B0DNJDDR8N": "g1",
+  "B0GRPTC14W": "pr",
+  "B0HLBF8Y8Y": "pr",
+  "B0HLBNWT2H": "pr",
+  "B0DNJDNLSK": "pr",
+  "B0GRPJG11Z": "g3",
+  "B0HLBND1M6": "pr",
+  "B0HLBKBCMV": "pr",
+  "B0HKYBQC25": "pr",
+  "B0HKTX5LBF": "pr",
+  "B0HKY4JHP9": "pr",
+  "B0HLBFCSHT": "pr",
+  "B0DNJDVM3P": "g1",
+  "B0GRQ28SZ5": "pr",
+  "B0GRPQZ6L2": "pr",
+  "B0BS8496T1": "pr",
+  "B0GRPS3CYJ": "pr",
+  "B0HKTX2W2Z": "pr",
+  "B0HLBLDS89": "pr",
+  "B0HLB43MJJ": "pr",
+  "B0GRPWYF4W": "pr",
+  "B0HKYBVF4G": "pr",
+  "B0HKTY87G4": "pr",
+  "B0HKYMQP51": "pr",
+  "B0HKYJZKC7": "pr",
+  "B0HLB7B226": "pr",
+  "B0HKTDJNG3": "pr",
+  "B0HLBKW7D2": "pr",
+  "B0HLBX5PC7": "pr",
+  "B0GRPX4DJN": "pr",
+  "B0HKYC58LL": "pr",
+  "B0BZH5RBP1": "pr",
+  "B0HKY8JN27": "pr",
+  "B0HKYJ1YLN": "pr",
+  "B0HKY772LK": "pr",
+  "B0BS77W36W": "g4",
+  "B0HKYK66YQ": "g1",
+  "B0HLB41382": "pr",
+  "B0BS76XRS2": "g4",
+  "B0HLBJBPCH": "pr",
+  "B0DNJG4WL6": "pr",
+  "B0HLBPWWHG": "pr",
+  "B0CNTV2YY8": "pr",
+  "B0HLBZSRL9": "pr",
+  "B0DNJJKHFB": "g1",
+  "B0HLBM8TWV": "pr",
+  "B0D8239LDB": "pr"
  }
 }
