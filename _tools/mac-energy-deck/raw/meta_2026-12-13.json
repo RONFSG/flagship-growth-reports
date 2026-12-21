@@ -1,0 +1,21 @@
+{
+ "revenue": 120896.52,
+ "orders": 4538,
+ "units": 4913,
+ "net": -35845.03,
+ "margin": -29.65,
+ "refunds": 1840.69,
+ "refundRate": 2.6,
+ "promos": 12012.78,
+ "coupons": 661,
+ "promo": 973,
+ "sns": 2166,
+ "spend": 76079.01,
+ "adSales": 51739.39,
+ "acos": 147.04,
+ "tacos": 62.93,
+ "clicks": 9802,
+ "impr": 7048628,
+ "adOrders": 1865,
+ "cpc": 7.76
+}

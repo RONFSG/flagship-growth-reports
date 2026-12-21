@@ -1,0 +1,73 @@
+{
+  "_week": "2026-12-14 to 2026-12-20 (Week 51). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Revenue was $130.5K, up 41.3% from $92.4K. Units rose 67.7% to 5,391 and orders 62.1% to 4,976.",
+    "Sales climbed into the weekend: $16.1K on Monday, a $28.9K peak on Saturday, $23.1K on Sunday. Orange Creamsicle (+143.4% to $26.8K) and Proper Punch (+103.0% to $25.8K) led; the Variety Pack grew 30.7% to $53.8K."
+  ],
+  "refunds_title": "Refund rate down to 2.23%",
+  "refunds": [
+    "Refunds were $1,812 (2.23% rate) vs $2,775 (6.45%) last week: fewer refund dollars on many more orders."
+  ],
+  "pacing_reco": "December is pacing to about $411.7K vs November's $672.1K. $221.5K of ad spend is already used (83.4% TACoS), so spend still needs to track sales.",
+  "ads_context": [
+    "Ad spend rose 7.0% to $80.5K while ad sales rose 35.0% to $53.2K.",
+    "ACoS improved to 151.1% from 190.7% and TACoS to 61.6% from 81.4%. Daily spend ran $8.9K–$16.5K, highest on Saturday."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $4,250 spent for $9,545 in sales (44.5% ACoS) and 337 orders, still the only strategy returning more than it costs.",
+    "Competitor targeting ($30.4K for $16.0K) and category keywords ($22.9K for $10.6K) grew 44% and 41% in spend at 190–215% ACoS; display was cut 34.8%."
+  ],
+  "bid_moves": [
+    "Lower bids on the Proper Punch audience campaign: $8,717 spent for $4,251 in sales (205.1% ACoS).",
+    "Cut the Green Apple category phrase campaign ($5,718 for $2,284, 250.4%) and Macberry Lychee “energy drinks” exact ($3,701 for $1,315, 281.5%).",
+    "48 campaigns spent $865 with no sales: pause them."
+  ],
+  "coupons": [
+    "This week: 773 coupon orders (337 last week).",
+    "Subscribe & Save orders: 2,491 (1,227 last week).",
+    "December to date: 1,371 coupon orders and 3,964 Subscribe & Save orders."
+  ],
+  "promotions": [
+    "This week: 925 promotion orders and $11.8K in promotional discounts (vs $7.2K last week).",
+    "More discounting went with the jump in units ahead of Christmas."
+  ],
+  "events": [
+    "Christmas shipping cut-offs fall this week; gifting demand fades after that.",
+    "January deal and coupon set-up: to confirm with the account team.",
+    "Priority: confirm the 7,022 inbound Variety Pack units are checked in (latest sheet: 384 available)."
+  ],
+  "reviews_title": "4.4 stars, no new reviews",
+  "reviews_body": [
+    "The rating is 4.4 stars, shared across all flavors through the Variety Pack listing.",
+    "Sellerise shows no new reviews dated in the last 90 days and no negative reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review requests for this week's 4,976 orders so holiday buyers turn into ratings.",
+    "Keep watching return reasons now that the refund rate is back to 2.23%."
+  ],
+  "recommendations": [
+    ["Ads", "Lower bids on the Proper Punch audience campaign ($8.7K spend, 205.1% ACoS) and the Green Apple category phrase campaign (250.4%).", "Ads team", "This week"],
+    ["Ads", "Pause the 48 campaigns with spend and no sales ($865) and cut the Macberry “energy drinks” exact target (281.5% ACoS).", "Ads team", "This week"],
+    ["Ads", "Hold competitor and category spend flat (up 44% and 41% this week at 190–215% ACoS); move budget to branded keywords (44.5% ACoS).", "Ads team", "Ongoing"],
+    ["Ads", "Add the 13 converting searches flagged for exact match and review the 4 negative candidates.", "Ads team", "This week"],
+    ["Inventory", "Confirm check-in of the 7,022 inbound Variety Pack units; it is 41.2% of revenue with 384 available on the sheet.", "Account team", "This week"],
+    ["Inventory", "Plan Green Apple replenishment: about 3.1 weeks available and nothing inbound on the latest sheet.", "Account team", "By Dec 28"],
+    ["Account health", "Work the 12 actionable alerts (5 critical), incl. 13 reimbursable-unit and 6 badge-lost alerts.", "Account team", "This week"]
+  ],
+  "position": [
+    "December to date is $265.6K through Dec 20, with no sales last year to compare against.",
+    "At the current daily pace December lands near $411.7K; net payout was -$34.4K this week vs -$112.7K last week."
+  ],
+  "next_steps": [
+    "Keep ad spend in line with sales after Christmas.",
+    "Shift budget toward branded keywords.",
+    "Get the Variety Pack inbound checked in.",
+    "Clear the critical alerts."
+  ],
+  "data_ask": [
+    "Search Query Performance for Dec 13–19 (not yet loaded in Sellerise).",
+    "Updated inventory sheet and Variety Pack inbound status.",
+    "COGS in Sellerise so net payout reflects true profit.",
+    "January promotion plan."
+  ]
+}
