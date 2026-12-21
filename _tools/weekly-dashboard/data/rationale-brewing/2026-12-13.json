@@ -1,0 +1,211 @@
+{
+  "_source": "Flagship MCP (brand \"Rationale Brewing\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 4587.88,
+    "productSales": 4587.88,
+    "salesTaxes": 0,
+    "units": 290,
+    "ppcSpend": 780.28,
+    "ppcSales": 1135.94,
+    "ppcClicks": 269,
+    "ppcImpressions": 47379,
+    "ppcOrders": 60
+  },
+  "prev": {
+    "revenue": 4208.28,
+    "productSales": 4208.28,
+    "salesTaxes": 0,
+    "units": 261,
+    "ppcSpend": 829.22,
+    "ppcSales": 1263.84,
+    "ppcClicks": 298,
+    "ppcImpressions": 73674,
+    "ppcOrders": 68
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 634.44,
+      "salesTaxes": 0,
+      "productSales": 634.44
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 574.14,
+      "salesTaxes": 0,
+      "productSales": 574.14
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 551.77,
+      "salesTaxes": 0,
+      "productSales": 551.77
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 691.49,
+      "salesTaxes": 0,
+      "productSales": 691.49
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 649.47,
+      "salesTaxes": 0,
+      "productSales": 649.47
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 755.84,
+      "salesTaxes": 0,
+      "productSales": 755.84
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 730.73,
+      "salesTaxes": 0,
+      "productSales": 730.73
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0F9HRTK2M",
+      "title": "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans",
+      "cur": {
+        "productSales": 2377.18,
+        "revenue": 2377.18,
+        "salesTaxes": 0,
+        "units": 82,
+        "sessions": 383
+      },
+      "prev": {
+        "productSales": 2029.3,
+        "revenue": 2029.3,
+        "salesTaxes": 0,
+        "units": 70,
+        "sessions": 376
+      }
+    },
+    {
+      "asin": "B0B7P1FXTZ",
+      "title": "RationAle Non-Alcoholic Mexican Cerveza Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 1504.06,
+        "revenue": 1504.06,
+        "salesTaxes": 0,
+        "units": 150,
+        "sessions": 334
+      },
+      "prev": {
+        "productSales": 929.59,
+        "revenue": 929.59,
+        "salesTaxes": 0,
+        "units": 91,
+        "sessions": 226
+      }
+    },
+    {
+      "asin": "B0DQX8JHSF",
+      "title": "RationAle Non-Alcoholic Kolsch Style Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 344.77,
+        "revenue": 344.77,
+        "salesTaxes": 0,
+        "units": 23,
+        "sessions": 126
+      },
+      "prev": {
+        "productSales": 299.8,
+        "revenue": 299.8,
+        "salesTaxes": 0,
+        "units": 20,
+        "sessions": 114
+      }
+    },
+    {
+      "asin": "B0FTBSQP28",
+      "title": "Rationale Non-Alcoholic Cherry Blossom Japanese Style - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 226.31,
+        "revenue": 226.31,
+        "salesTaxes": 0,
+        "units": 21,
+        "sessions": 109
+      },
+      "prev": {
+        "productSales": 85.36,
+        "revenue": 85.36,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 60
+      }
+    },
+    {
+      "asin": "B0B7NWRNXF",
+      "title": "RationAle Non-Alcoholic Hazy IPA Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 201.6,
+        "revenue": 201.6,
+        "salesTaxes": 0,
+        "units": 18,
+        "sessions": 144
+      },
+      "prev": {
+        "productSales": 492.8,
+        "revenue": 492.8,
+        "salesTaxes": 0,
+        "units": 45,
+        "sessions": 253
+      }
+    },
+    {
+      "asin": "B0B7NX8KDR",
+      "title": "RationAle Non-Alcoholic West Coast IPA Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 21.13,
+        "revenue": 21.13,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 74
+      },
+      "prev": {
+        "productSales": 304.21,
+        "revenue": 304.21,
+        "salesTaxes": 0,
+        "units": 27,
+        "sessions": 78
+      }
+    },
+    {
+      "asin": "B0GYV1MSTY",
+      "title": "RationAle Non-Alcoholic Mexican Lager Craft Beer-12 Pack 19.2oz Tallboy Can",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 19
+      },
+      "prev": {
+        "productSales": 209.93,
+        "revenue": 209.93,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 42
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** RationAle Brewing grew total sales 9.0% to $4,587 on 290 units, led by organic revenue up 17.2% to $3,451. The Variety Pack 12-Pack rose to $2,377 (+17.1%), the Mexican Cerveza 6-Pack jumped to $1,504 (+61.8%) with a 44.9% CVR, and the Cherry Blossom 6-Pack grew to $226 (+165.1%). Friday, Dec 18 was the peak day at $755.",
+    "**Metrics to Watch —** The Hazy IPA 6-Pack eased to $201 (-59.1%) on 43.1% fewer sessions, and PPC revenue came in at $1,135 (-10.1%) as ad spend was trimmed to $780. Organic strength more than offset both. We are restoring Hazy IPA visibility to bring it back in line with the rest of the range.",
+    "**Ad Spend Efficiency —** TACoS improved to 17.0% from 19.70% as organic growth outpaced ads. ROAS is 1.46x (prior 1.52x) with a 68.7% ACOS, while ad CVR is a strong 22.30% on a 0.57% ad CTR — clicks convert well, so we are focusing on lowering cost per click on broad terms.",
+    "**Actions This Week —** We will scale the Mexican Cerveza 6-Pack campaigns while its CVR is 44.9%, and rebuild Hazy IPA 6-Pack traffic with targeted exact-match keywords. We will also lower bids on broad terms above the 68.7% ACOS to lift ROAS back above 1.52x."
+  ]
+}
