@@ -1,0 +1,229 @@
+{
+  "_source": "Flagship MCP (brand \"Jax Athletics\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "week": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "prevWeek": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "current": {
+    "revenue": 13726.92,
+    "productSales": 13726.92,
+    "salesTaxes": 0,
+    "units": 327,
+    "ppcSpend": 2250.92,
+    "ppcSales": 7909.62,
+    "ppcClicks": 2639,
+    "ppcImpressions": 350613,
+    "ppcOrders": 185
+  },
+  "prev": {
+    "revenue": 9064.92,
+    "productSales": 9064.92,
+    "salesTaxes": 0,
+    "units": 210,
+    "ppcSpend": 1891.55,
+    "ppcSales": 5157.24,
+    "ppcClicks": 1941,
+    "ppcImpressions": 316466,
+    "ppcOrders": 120
+  },
+  "daily": [
+    {
+      "date": "2026-12-13",
+      "revenue": 2299.94,
+      "salesTaxes": 0,
+      "productSales": 2299.94
+    },
+    {
+      "date": "2026-12-14",
+      "revenue": 1927.45,
+      "salesTaxes": 0,
+      "productSales": 1927.45
+    },
+    {
+      "date": "2026-12-15",
+      "revenue": 1099.97,
+      "salesTaxes": 0,
+      "productSales": 1099.97
+    },
+    {
+      "date": "2026-12-16",
+      "revenue": 1434.94,
+      "salesTaxes": 0,
+      "productSales": 1434.94
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 2172.4,
+      "salesTaxes": 0,
+      "productSales": 2172.4
+    },
+    {
+      "date": "2026-12-18",
+      "revenue": 2819.81,
+      "salesTaxes": 0,
+      "productSales": 2819.81
+    },
+    {
+      "date": "2026-12-19",
+      "revenue": 1972.41,
+      "salesTaxes": 0,
+      "productSales": 1972.41
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0BZGS5HVT",
+      "title": "JAX Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 750,
+        "revenue": 750,
+        "salesTaxes": 0,
+        "units": 20,
+        "sessions": 339
+      },
+      "prev": {
+        "productSales": 262.5,
+        "revenue": 262.5,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 188
+      }
+    },
+    {
+      "asin": "B0BZGXFC79",
+      "title": "JAX Graphite Grey Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 600,
+        "revenue": 600,
+        "salesTaxes": 0,
+        "units": 16,
+        "sessions": 427
+      },
+      "prev": {
+        "productSales": 599.99,
+        "revenue": 599.99,
+        "salesTaxes": 0,
+        "units": 15,
+        "sessions": 298
+      }
+    },
+    {
+      "asin": "B0BZH5RBP1",
+      "title": "JAX Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 375,
+        "revenue": 375,
+        "salesTaxes": 0,
+        "units": 10,
+        "sessions": 166
+      },
+      "prev": {
+        "productSales": 262.49,
+        "revenue": 262.49,
+        "salesTaxes": 0,
+        "units": 6,
+        "sessions": 86
+      }
+    },
+    {
+      "asin": "B0BZGRML3C",
+      "title": "JAX Cool Grey Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 337.5,
+        "revenue": 337.5,
+        "salesTaxes": 0,
+        "units": 9,
+        "sessions": 257
+      },
+      "prev": {
+        "productSales": 224.99,
+        "revenue": 224.99,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 87
+      }
+    },
+    {
+      "asin": "B0DNJDDR8N",
+      "title": "JAX Cherry Red Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 262.5,
+        "revenue": 262.5,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 192
+      },
+      "prev": {
+        "productSales": 374.98,
+        "revenue": 374.98,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 200
+      }
+    },
+    {
+      "asin": "B0HKY8C5LN",
+      "title": "Jax Big League Berry Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 240,
+        "revenue": 240,
+        "salesTaxes": 0,
+        "units": 6,
+        "sessions": 311
+      },
+      "prev": {
+        "productSales": 239.99,
+        "revenue": 239.99,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 157
+      }
+    },
+    {
+      "asin": "B0DNJKNHJ3",
+      "title": "JAX Pro Cuff Leather Batting Gloves, Baseball/Softball, Pink",
+      "cur": {
+        "productSales": 240,
+        "revenue": 240,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 456
+      },
+      "prev": {
+        "productSales": 90,
+        "revenue": 90,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 342
+      }
+    },
+    {
+      "asin": "B0HKYCRXQT",
+      "title": "Jax Green Apple Smash Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 225,
+        "revenue": 225,
+        "salesTaxes": 0,
+        "units": 6,
+        "sessions": 55
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 31
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights —** JAX Athletics grew total sales 51.4% to $13,726 on 327 units. The Platinum White Strap Cuff glove (B0BZGS5HVT) jumped to $750 (+185.7%), the Cool Grey Strap Cuff grew to $337 (+50.0%), and organic revenue rose 48.9% to $5,817. Friday, Dec 18 was the peak day at $2,819.",
+    "**Metrics to Watch —** The Cherry Red Strap Cuff eased to $262 (-30.0%) and the Graphite Grey held flat at $600 as its CVR moved to 3.7% on 43.3% more sessions. Ad CVR is 7.01%, so conversion is the main lever. We are focusing on turning the extra Graphite Grey traffic into orders.",
+    "**Ad Spend Efficiency —** ROAS improved to 3.51x from 2.73x and TACoS fell to 16.4% from 20.87% as PPC revenue grew 53.4% to $7,909 on $2,250 of spend. ACOS is 28.5% on a 0.75% ad CTR, giving us room to keep scaling.",
+    "**Actions This Week —** We will scale budget behind the Platinum White Strap Cuff gloves while ROAS is 3.51x, and refine Graphite Grey targeting to lift its 3.7% CVR. We will also refresh Cherry Red Strap Cuff keywords to restore its volume."
+  ]
+}
