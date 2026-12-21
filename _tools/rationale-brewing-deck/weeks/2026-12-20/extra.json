@@ -1,0 +1,418 @@
+{
+ "_source": "Sellerise MCP, account Rationale Brewing, marketplace US, pulled 2026-12-21 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 23 – 29",
+   "revenue": 13261.63,
+   "units": 1148,
+   "orders": 824,
+   "impressions": 81668,
+   "clicks": 562,
+   "refundUnits": 9,
+   "refundRate": 1.09,
+   "spend": 1553.52,
+   "adSales": 3639.4,
+   "acos": 42.69,
+   "tacos": 11.71
+  },
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 5315.67,
+   "units": 369,
+   "orders": 294,
+   "impressions": 94692,
+   "clicks": 392,
+   "refundUnits": 20,
+   "refundRate": 6.8,
+   "spend": 1034.06,
+   "adSales": 1608.79,
+   "acos": 64.28,
+   "tacos": 19.45
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 4492.11,
+   "units": 289,
+   "orders": 226,
+   "impressions": 64310,
+   "clicks": 293,
+   "refundUnits": 12,
+   "refundRate": 5.31,
+   "spend": 837.72,
+   "adSales": 1074.89,
+   "acos": 77.94,
+   "tacos": 18.65
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 4736.74,
+   "units": 280,
+   "orders": 232,
+   "impressions": 49635,
+   "clicks": 272,
+   "refundUnits": 3,
+   "refundRate": 1.29,
+   "spend": 791.85,
+   "adSales": 1046.2,
+   "acos": 75.69,
+   "tacos": 16.72,
+   "net": 759.89,
+   "refunds": 25.69,
+   "adOrders": 55,
+   "cpc": 2.91,
+   "cvr": 20.22
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-20",
+  "days": 20,
+  "revenue": 12497.63,
+  "units": 777,
+  "orders": 628,
+  "spend": 2393.12,
+  "adSales": 3406.23,
+  "acos": 70.26,
+  "tacos": 19.15,
+  "refundRate": 4.78
+ },
+ "mtdLY": {
+  "through": "2025-12-20",
+  "days": 20,
+  "revenue": 2596.06,
+  "units": 154,
+  "orders": 125,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 0.8
+ },
+ "daily": [
+  [
+   "2026-12-07",
+   458.75,
+   102.78,
+   164.13,
+   21,
+   8
+  ],
+  [
+   "2026-12-08",
+   412.29,
+   116.33,
+   140.03,
+   16,
+   6
+  ],
+  [
+   "2026-12-09",
+   564.02,
+   127.46,
+   149.31,
+   26,
+   8
+  ],
+  [
+   "2026-12-10",
+   460.66,
+   109.67,
+   97.82,
+   28,
+   6
+  ],
+  [
+   "2026-12-11",
+   1066.6,
+   135.02,
+   258.24,
+   54,
+   12
+  ],
+  [
+   "2026-12-12",
+   860.59,
+   126.86,
+   156.69,
+   36,
+   9
+  ],
+  [
+   "2026-12-13",
+   669.2,
+   119.6,
+   108.67,
+   45,
+   6
+  ],
+  [
+   "2026-12-14",
+   591.74,
+   104.92,
+   97.82,
+   32,
+   6
+  ],
+  [
+   "2026-12-15",
+   579.82,
+   104.24,
+   174.83,
+   25,
+   7
+  ],
+  [
+   "2026-12-16",
+   709.63,
+   91.75,
+   106.89,
+   32,
+   5
+  ],
+  [
+   "2026-12-17",
+   667.95,
+   123.92,
+   265.42,
+   34,
+   13
+  ],
+  [
+   "2026-12-18",
+   789.74,
+   107.92,
+   184.79,
+   37,
+   9
+  ],
+  [
+   "2026-12-19",
+   737.77,
+   124.73,
+   128.59,
+   38,
+   10
+  ],
+  [
+   "2026-12-20",
+   660.09,
+   134.37,
+   87.86,
+   34,
+   5
+  ]
+ ],
+ "searchTerms": {
+  "total": 67,
+  "winners": 1,
+  "harvest": 0,
+  "negative": 0,
+  "noPurchase": 0,
+  "rows": [
+   [
+    "rationale beer",
+    "SP",
+    133,
+    8,
+    2,
+    3.52,
+    58.97
+   ],
+   [
+    "rationale non alcohol beer",
+    "SB",
+    4,
+    1,
+    1,
+    1.02,
+    28.99
+   ],
+   [
+    "rationale",
+    "SP",
+    3,
+    1,
+    1,
+    2.88,
+    28.99
+   ],
+   [
+    "rationale brewing",
+    "SP",
+    2,
+    1,
+    1,
+    2.42,
+    28.99
+   ],
+   [
+    "rationale non alcohol beer",
+    "SP",
+    271,
+    2,
+    1,
+    8.96,
+    9.96
+   ],
+   [
+    "rationale beer",
+    "SB",
+    2,
+    1,
+    0,
+    1.45,
+    0
+   ],
+   [
+    "non alcoholic beer rationale",
+    "SP",
+    1,
+    1,
+    0,
+    3.98,
+    0
+   ],
+   [
+    "rationale non-alcoholic mexican lager",
+    "SP",
+    1,
+    1,
+    0,
+    2.86,
+    0
+   ]
+  ],
+  "category": [
+   [
+    "non alcoholic beer",
+    "SP",
+    4026,
+    84,
+    22,
+    260.14,
+    352.33
+   ],
+   [
+    "na beer",
+    "SP",
+    953,
+    24,
+    7,
+    113.59,
+    165.74
+   ],
+   [
+    "non-alcoholic beer",
+    "SB",
+    32,
+    2,
+    1,
+    7.09,
+    28.99
+   ],
+   [
+    "rational non alcoholic beer",
+    "SB",
+    6,
+    1,
+    1,
+    0.64,
+    28.99
+   ],
+   [
+    "craft na beer",
+    "SP",
+    3,
+    1,
+    1,
+    2.93,
+    28.99
+   ]
+  ]
+ },
+ "targets": {
+  "total": 119,
+  "winners": 8,
+  "needsAttention": 25,
+  "highAcos": 9,
+  "noSales": 0,
+  "lowCtr": 7,
+  "rows": [
+   [
+    "na beer",
+    "Exact",
+    "Category",
+    117.42,
+    165.74,
+    70.85,
+    25,
+    7
+   ],
+   [
+    "non alcoholic beers",
+    "Exact",
+    "Category",
+    102.43,
+    149.4,
+    68.56,
+    39,
+    14
+   ],
+   [
+    "non alcoholic beer",
+    "Phrase",
+    "Category",
+    100.45,
+    86.97,
+    115.5,
+    23,
+    3
+   ],
+   [
+    "nonalcoholic beer",
+    "Exact",
+    "Category",
+    88.31,
+    115.96,
+    76.16,
+    20,
+    4
+   ],
+   [
+    "non alcoholic beer",
+    "Exact",
+    "Category",
+    46.58,
+    57.98,
+    80.34,
+    18,
+    2
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "products": 1,
+  "asin": "B0B7NWRNXF",
+  "periodReviews": 0,
+  "currentAvgRating": 4.4,
+  "negative": 0
+ },
+ "alerts": {
+  "total": 98,
+  "actionable": 28,
+  "critical": 24,
+  "warning": 4,
+  "byType": {
+   "Listing price": 24,
+   "Buy Box gained": 22,
+   "Buy Box lost": 22,
+   "Badge lost": 6,
+   "Reimbursable units": 6,
+   "Badge gained": 6,
+   "Out of stock": 4,
+   "Listing images": 4,
+   "Dimensions": 2,
+   "Inactive": 2
+  }
+ }
+}

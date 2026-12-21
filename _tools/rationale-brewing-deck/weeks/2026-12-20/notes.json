@@ -1,0 +1,75 @@
+{
+ "_week": "2026-12-14 to 2026-12-20 (Week 51). Written from this week's numbers.",
+ "week_story": [
+  "Revenue rose 5% to $4,737 from $4,492; orders rose 3% to 232, units fell 3% to 280. Friday Dec 18 was the best day at $790.",
+  "The Variety Pack grew 43% to $2,649 (89 units) and Mexican Cerveza grew 20% to $1,483 (144 units).",
+  "Hazy IPA fell 76% to $112 and West Coast IPA sold 1 unit ($10); West Coast IPA shows 0 available on the sheet."
+ ],
+ "refunds_title": "Refunds were low",
+ "refunds": [
+  "Refund money was $26 vs $119 last week: 3 units, a 1.3% refund rate.",
+  "Net payout before COGS was $760, back above zero after last week's −$3,877 from storage and removal fees."
+ ],
+ "pacing_reco": "December is $12,498 through Dec 20 vs $2,596 for the same days last year; at $625 a day it paces to about $19.4K, about half of November's $37,373.",
+ "ads_context": [
+  "Ad spend fell 5% to $792 and ad sales fell 3% to $1,046, so ACoS eased to 75.7% from 77.9%.",
+  "TACoS fell to 16.7% from 18.6%; ROAS rose to 1.32 from 1.28. Ads drove 22% of revenue."
+ ],
+ "ads_strategy": [
+  "Category keywords: $673 (85% of spend) for $771 in sales, 87.3% ACoS, 40 orders.",
+  "Branded keywords: $57 for $185, 30.8% ACoS, 7 orders. Auto: $19 at 63.7%, 2 orders.",
+  "Competitor targeting: $36 for $41 (89.3% ACoS). Remarketing: $7 for $20."
+ ],
+ "bid_moves": [
+  "Lower “non alcoholic beer” phrase: $120 for $87 in sales, 3 orders.",
+  "Pause “rational mexican” Sponsored Brands exact: $10 spent, no sales.",
+  "Raise “na beer” phrase: $19 for $87 in sales, 3 orders."
+ ],
+ "coupons": [
+  "This week: 0 coupon orders (0 last week).",
+  "Subscribe & Save orders: 41 (34 last week)."
+ ],
+ "promotions": [
+  "This week: 48 promotion orders and $115 in discounts (vs 50 and $129).",
+  "Promotion orders were about one in five of the week's 232 orders."
+ ],
+ "events": [
+  "Christmas Dec 25: FBA gift delivery windows close this week.",
+  "Dry January starts Jan 1: the main demand window for non-alcoholic beer.",
+  "Priority: West Coast IPA and Cherry Blossom back in stock and Variety Pack topped up before January."
+ ],
+ "reviews_title": "Rating steady, no new reviews",
+ "reviews_body": [
+  "Sellerise tracks 1 review ASIN (Hazy IPA): no new reviews in the last 90 days, no negatives.",
+  "Current rating: 4.4."
+ ],
+ "reviews_reco": [
+  "Turn on review requests for the Variety Pack and Mexican Cerveza, the two top sellers, before Dry January.",
+  "Sellerise lists 24 critical alerts in 30 days, incl. 22 Buy Box lost and 4 out-of-stock alerts."
+ ],
+ "recommendations": [
+  ["Ads", "Lower bids on “non alcoholic beer” phrase and the category exact keywords running above 80% ACoS.", "Ads team", "This week"],
+  ["Ads", "Pause the 19 campaigns with spend and no sales ($118).", "Ads team", "This week"],
+  ["Ads", "Shift budget to branded keywords (30.8% ACoS) and “na beer” phrase (4.7x return).", "Ads team", "This week"],
+  ["Inventory", "Restock West Coast IPA and Cherry Blossom (0 available, 0 inbound on the sheet).", "Account team", "This week"],
+  ["Inventory", "Ship Variety Pack stock: about 2.1 weeks available on the sheet, 13 units inbound.", "Account team", "This week"],
+  ["Account health", "Review the 22 Buy Box lost and 24 listing price alerts from the last 30 days.", "Account team", "Next week"],
+  ["Marketing", "Set Dry January coupons for the Variety Pack and Mexican Cerveza.", "Account team", "By Dec 28"]
+ ],
+ "position": [
+  "December is well ahead of last year to date ($12,498 vs $2,596) and pacing to about $19.4K.",
+  "This week grew 5% to $4.7K on the Variety Pack and Mexican Cerveza; ACoS eased to 75.7%."
+ ],
+ "next_steps": [
+  "Trim category keyword bids.",
+  "Restock out-of-stock flavors.",
+  "Ship Variety Pack stock.",
+  "Lock Dry January deals."
+ ],
+ "data_ask": [
+  "Inventory sheet date.",
+  "Inbound ETAs for West Coast IPA and Cherry Blossom.",
+  "Dry January deal plan.",
+  "Review request settings."
+ ]
+}
