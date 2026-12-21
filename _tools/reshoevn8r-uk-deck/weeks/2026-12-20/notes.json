@@ -1,0 +1,71 @@
+{
+  "_week": "2026-12-14 to 2026-12-20 (Week 51). Written from this week's numbers; rewrite every key each Monday.",
+  "week_story": [
+    "Wednesday was the best day (£655, 20 orders) and Sunday next (£423); Thursday was the low at £230.",
+    "The kits led the rise: Essential Kit up 64% to £996 (31 units), Refresh Kit doubled to £201 and the Sneaker Cleaning Solution rose 51% to £386. The Shoe Cleaning Solution fell 39% to £244."
+  ],
+  "refunds_title": "Refunds back down",
+  "refunds": [
+    "Only 1 refunded unit this week (£23, a 1.1% refund rate) vs 6 units and £98 last week. Net payout before COGS more than doubled to £440."
+  ],
+  "pacing_reco": "December is £6,746 through Dec 20 (£337 a day), 12% ahead of the same days last year (£5,999, when no ads ran). At this pace December lands near £10.5K, below November's £11,711 and above last December's £9,637.",
+  "ads_context": [
+    "Ad spend rose 6.1% to £614 while ad sales rose 57.3% to £1,246, so ACoS fell to 49.2% (73.0%) and TACoS to 22.8% (27.2%).",
+    "Monday and Tuesday ads cost about what they returned (£94 for £103; £112 for £107); Sunday was the best ad day (£83 for £313)."
+  ],
+  "ads_strategy": [
+    "Branded keywords: £104 for £717 in sales, 29 orders (14.6% ACoS).",
+    "Category keywords: £334 for £280, 12 orders (119.2% ACoS). 60 campaigns spent £296 with no sales."
+  ],
+  "bid_moves": [
+    "Pause or cut “shoe cleaning kit” exact (£41, 22 clicks) and “sneaker cleaner” exact (£35, 12 clicks): no sales.",
+    "Lower “sneakers cleaning kit” exact (£29) and “suede cleaner” phrase (£24): no sales this week.",
+    "Add budget to branded broad “reshoevn8r kit” (£19 for £209, 7 orders) and “reshoev8r” (£16 for £171).",
+    "Add “reshoevn8r essential shoe cleaning kit” as an exact keyword: £8 for £106, 4 orders."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders.",
+    "No coupon has run in December so far."
+  ],
+  "promotions": [
+    "This week: 10 promotion orders, £20 in promotional discounts (£16 on 10 orders last week).",
+    "2 Subscribe & Save orders this week."
+  ],
+  "events": [
+    "Next: Christmas (Dec 25) and Boxing Day (Dec 26); January is usually quieter, so plan bids down after Boxing Day.",
+    "Priority: get Waterproof Spray (144 inbound) and Shoe Trees (72 inbound) checked in; both show 0 available."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for the Reshoevn8r UK products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for the UK account in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Sellerise shows 4 critical alerts in the last 30 days, mostly Buy Box losses on the Waterproof Spray, plus low-stock warnings on the Essential and Refresh Kits."
+  ],
+  "recommendations": [
+    ["Inventory", "Waterproof Spray (144 inbound) and Shoe Trees (72 inbound) show 0 available: confirm check-in dates.", "Account team", "Today"],
+    ["Inventory", "Check the low-stock alerts on Essential Kit and Refresh Kit, the two fastest-growing kits this week.", "Account team", "This week"],
+    ["Ads", "Pause “shoe cleaning kit” and “sneaker cleaner” exact (£76 together, no sales).", "Ads team", "Today"],
+    ["Ads", "Review the 60 no-sale campaigns (£296) and move budget to branded keywords (14.6% ACoS).", "Ads team", "This week"],
+    ["Ads", "Raise budget on “reshoevn8r kit” and “reshoev8r” broad; add the converting Essential Kit search as exact.", "Ads team", "This week"],
+    ["Ads", "Lower category bids after Boxing Day as traffic drops in January.", "Ads team", "Dec 27"],
+    ["Account health", "Fix the Waterproof Spray Buy Box losses and turn on review tracking.", "Account team", "This week"]
+  ],
+  "position": [
+    "December is £6,746 through Dec 20, 12% ahead of the same days last year.",
+    "Sales rose 26.9% to £2,696; ACoS fell to 49.2% as ad sales grew much faster than spend."
+  ],
+  "next_steps": [
+    "Check in Waterproof Spray and Shoe Trees.",
+    "Pause no-sale category exacts.",
+    "Shift spend to branded keywords.",
+    "Plan bids for the January slowdown."
+  ],
+  "data_ask": [
+    "Waterproof Spray and Shoe Trees check-in dates.",
+    "Boxing Day deal plan and January budget.",
+    "Review tracking turned on in Sellerise."
+  ]
+}
