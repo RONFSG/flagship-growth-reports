@@ -1,0 +1,73 @@
+{
+ "_week": "2026-12-14 to 2026-12-20 (Week 51). Written fresh from this week's numbers.",
+ "week_story": [
+  "Sales rose 33% to $4,603 on 147 units (107) and 128 orders (91).",
+  "Tuesday Dec 15 was the best day at $971; Wednesday Dec 16 was the low at $306.",
+  "Slim rose 83% to $811, Blue 48% to $1,214, other Regular colors 40% to $1,482. Black fell 14% to $601, totes 25% to $331."
+ ],
+ "refunds_title": "Refunds up, payout up",
+ "refunds": [
+  "Refunds were $174 (6 units, 4.69% rate) vs $64 (3 units, 3.3%) last week.",
+  "Net payout rose to $898 from $360 (19.5% margin vs 10.4%)."
+ ],
+ "pacing_reco": "December is at $10,494 through Dec 20 ($525 a day), pacing to about $16.3K vs November's $11,478 and $2,589 last December. Keep budget on the winners through the holiday.",
+ "ads_context": [
+  "Ad spend fell 7% to $792; ad sales rose 65% to $2,813.",
+  "ACoS improved to 28.2% from 49.8%; TACoS to 17.2% from 24.6%. Ads drove 61% of sales."
+ ],
+ "ads_strategy": [
+  "Category keywords: $405 for $1,306, 39 orders (31.0% ACoS). Auto: $288 for $1,065, 25 orders (27.0%).",
+  "Branded keywords: $82 for $414 (19.9%). Competitor: $17 for $29 (58.9%)."
+ ],
+ "bid_moves": [
+  "Scale the Blue SB video “can cooler” exact: $137 for $605, 19 orders (22.6%).",
+  "Scale the brand auto campaign: $133 for $666, 16 orders (19.9%).",
+  "Lower the SB branded broad: $71 for $37 (190.7% ACoS).",
+  "Trim the Black auto: $138 for $287 (48.2%); Black is now out of stock."
+ ],
+ "coupons": [
+  "This week: 0 coupon orders (0 last week)."
+ ],
+ "promotions": [
+  "This week: 48 promotion orders and $254 in discounts (vs 22 orders and $121 last week)."
+ ],
+ "events": [
+  "Christmas is Friday Dec 25; returns and gift-card shopping follow.",
+  "Sellerise flagged Black Regular out of stock on Dec 20.",
+  "Leather wine tote has 1 unit left and the nylon tote 0, with nothing inbound."
+ ],
+ "reviews_title": "Few review signals",
+ "reviews_body": [
+  "Listing ratings: 4.1 (sleeve family), 3.5 (Regular family), 4.7 (nylon wine tote family).",
+  "No reviews dated in the last 90 days."
+ ],
+ "reviews_reco": [
+  "Request reviews on December orders.",
+  "Fix the Regular family listing: 3.5 stars is the lowest rating."
+ ],
+ "recommendations": [
+  ["Inventory", "Get Black Regular back in stock (out since Dec 20); check the 96 units the sheet shows inbound.", "Account team", "This week"],
+  ["Ads", "Cut the Black auto and Black ads while it's out of stock ($138 + $38 this week).", "Ads team", "Today"],
+  ["Ads", "Lower the SB branded broad bid ($71 for $37, 190.7% ACoS).", "Ads team", "Today"],
+  ["Ads", "Raise budget on the Blue SB video exact ($137 for $605) and brand auto ($133 for $666).", "Ads team", "This week"],
+  ["Ads", "Pause the 2 no-sale campaigns ($41) and the “can coolers” SP exact ($37, no sales).", "Ads team", "This week"],
+  ["Ads", "Add “icube” (8 orders on $6) and “can chiller” (3 orders) as exact keywords.", "Ads team", "This week"],
+  ["Inventory", "Restock the leather (1 unit) and nylon (0) wine totes.", "Account team", "This week"]
+ ],
+ "position": [
+  "Sales up 33% to $4,603; December is pacing to about $16.3K.",
+  "ACoS improved to 28.2% and TACoS to 17.2%; payout $898."
+ ],
+ "next_steps": [
+  "Restock Black Regular.",
+  "Pause Black ads while out.",
+  "Cut SB branded broad bids.",
+  "Harvest “icube” and “can chiller”."
+ ],
+ "data_ask": [
+  "Inventory sheet with a readable date.",
+  "Black Regular and tote inbound plan.",
+  "COGS per item in Sellerise.",
+  "Review tracking for all ASINs."
+ ]
+}
