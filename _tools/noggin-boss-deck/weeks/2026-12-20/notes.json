@@ -1,0 +1,72 @@
+{
+  "_week": "2026-12-14 to 2026-12-20 (Week 51). Written fresh from this week's deck_data.json and extra.json.",
+  "week_story": [
+    "Sales fell to $2,062 from $2,584 (-20%), 25 orders vs 31. Monday and Tuesday brought $1,242, 60% of the week.",
+    "Friday to Sunday slowed to $317 on $318 of ad spend. Oversized Novelty Hats fell to $552 ($1,050) and the Black fitted cap to $348 ($698); party hats held up."
+  ],
+  "refunds_title": "One refund this week",
+  "refunds": [
+    "1 refund ($99.10) on the Maroon L/XL oversized hat, a 4.0% refund rate on 25 orders (6.45% last week)."
+  ],
+  "pacing_reco": "December is $5,399 through Dec 20 and pacing to about $8.4K, about double November's $4,141. Expect a slower last week as Christmas delivery windows close; trim category spend that isn't converting.",
+  "ads_context": [
+    "Spend fell 23% to $735 while ad sales rose 6% to $1,350: ACoS 54.5% vs 75.0%.",
+    "TACoS 35.7% (37.0%). Ads drove 18 of 25 orders; Friday and Sunday spent more than total sales."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $79 for $525 (15.0% ACoS), 7 orders.",
+    "Category keywords: $570 for $675 (84.4% ACoS), 9 orders. Auto: $70 for $150. Competitor targets: $17, no sales."
+  ],
+  "bid_moves": [
+    "Raise branded exact: $24 for $300 (7.9% ACoS), 4 orders.",
+    "Raise “novelty hats” exact (SP): $14 for $150, 2 orders.",
+    "Cut “giant hat” exact (SP, $63) and “oversize hat” broad ($49): no sales."
+  ],
+  "coupons": [
+    "This week: 13 coupon orders.",
+    "Last week: 6 coupon orders."
+  ],
+  "promotions": [
+    "This week: 2 promotion orders, $71 in promotional discounts.",
+    "Last week: 7 promotion orders, $136 in discounts. Coupons carried more of the discounting this week."
+  ],
+  "events": [
+    "Christmas Dec 25: late-week sales slowed as gift delivery windows closed.",
+    "After Christmas, plan to trim category spend and keep branded terms funded.",
+    "New Year: review which hats sold through the holidays before setting January budgets."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise found no review records, rating trend or negative reviews for the Noggin Boss products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for Noggin Boss in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Ad clicks converted at 2.9% this week, so the listing page and its reviews are where most sales are won or lost."
+  ],
+  "recommendations": [
+    ["Ads", "Raise bids on branded exact ($24 for $300) and “novelty hats” exact (SP, $14 for $150).", "Ads team", "This week"],
+    ["Ads", "Cut “giant hat” exact (SP) and “oversize hat” broad: $112 combined, no sales.", "Ads team", "This week"],
+    ["Ads", "Lower bids on the Black fitted cap category exact campaigns running 68–72% ACoS ($107 and $102 spend).", "Ads team", "This week"],
+    ["Ads", "Review the 8 negative-keyword candidates, starting with “noggin boss giant hat” on SB ($27, 22 clicks, no sales).", "Ads team", "This week"],
+    ["Ads", "Pause competitor product targets: $17, no sales.", "Ads team", "This week"],
+    ["Listings", "Work through the 223 actionable alerts (128 critical), images first.", "Account team", "Next week"],
+    ["Account health", "Turn on review tracking in Sellerise so the deck shows ratings per hat.", "Account team", "Next week"]
+  ],
+  "position": [
+    "December is $5,399 through Dec 20, pacing to about $8.4K vs November's $4,141.",
+    "This week slowed to $2,062 as Christmas delivery windows closed, but ACoS improved to 54.5% from 75.0%."
+  ],
+  "next_steps": [
+    "Shift budget to branded and converting exact terms.",
+    "Cut no-sale category targets.",
+    "Plan post-Christmas budgets.",
+    "Clear critical listing alerts."
+  ],
+  "data_ask": [
+    "Inventory sheet page for Noggin Boss.",
+    "January promo and coupon plan.",
+    "Review tracking turned on in Sellerise.",
+    "Category / brand impression share (Brand Analytics)."
+  ]
+}
