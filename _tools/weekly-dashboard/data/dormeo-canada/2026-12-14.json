@@ -1,0 +1,229 @@
+{
+ "_source": "Flagship MCP, brand Dormeo CA, native CAD. Totals/daily = amazon_get_sales_summary ordered product sales (Total Sales = productSales; revenue = productSales, salesTaxes = 0). Ads: amazon_get_ads_summary returned no data (Dormeo CA ad profile not mapped yet), so all PPC fields are 0 for both weeks. Per-ASIN = amazon_get_sales_by_asin. All 7 days present; Dec 20 not final. Pulled 2026-12-22.",
+ "week": {
+  "start": "2026-12-14",
+  "end": "2026-12-20"
+ },
+ "prevWeek": {
+  "start": "2026-12-07",
+  "end": "2026-12-13"
+ },
+ "current": {
+  "revenue": 60607.13,
+  "productSales": 60607.13,
+  "salesTaxes": 0,
+  "units": 138,
+  "ppcSpend": 0,
+  "ppcSales": 0,
+  "ppcClicks": 0,
+  "ppcImpressions": 0,
+  "ppcOrders": 0
+ },
+ "prev": {
+  "revenue": 48017.92,
+  "productSales": 48017.92,
+  "salesTaxes": 0,
+  "units": 102,
+  "ppcSpend": 0,
+  "ppcSales": 0,
+  "ppcClicks": 0,
+  "ppcImpressions": 0,
+  "ppcOrders": 0
+ },
+ "daily": [
+  {
+   "date": "2026-12-14",
+   "revenue": 10305.95,
+   "salesTaxes": 0,
+   "productSales": 10305.95
+  },
+  {
+   "date": "2026-12-15",
+   "revenue": 9164.98,
+   "salesTaxes": 0,
+   "productSales": 9164.98
+  },
+  {
+   "date": "2026-12-16",
+   "revenue": 3907.27,
+   "salesTaxes": 0,
+   "productSales": 3907.27
+  },
+  {
+   "date": "2026-12-17",
+   "revenue": 10440.99,
+   "salesTaxes": 0,
+   "productSales": 10440.99
+  },
+  {
+   "date": "2026-12-18",
+   "revenue": 7400.96,
+   "salesTaxes": 0,
+   "productSales": 7400.96
+  },
+  {
+   "date": "2026-12-19",
+   "revenue": 10903.99,
+   "salesTaxes": 0,
+   "productSales": 10903.99
+  },
+  {
+   "date": "2026-12-20",
+   "revenue": 8482.99,
+   "salesTaxes": 0,
+   "productSales": 8482.99
+  }
+ ],
+ "insights": [
+  "**Weekly Highlights \u2014** Dormeo Canada grew total sales 26.2% to $60,607 on 138 units in Week 51, with Sat Dec 19 the peak day at $10,903. The King topper rose 30.8% to $10,965, the RV Short Queen tripled to $1,662 (+200.0%), and the Queen led at $26,038 (+14.6%).",
+  "**Metrics to Watch \u2014** Traffic growth outpaced conversion this week: Queen sessions rose 20.0% to 1285 with CVR at 3.7% (-4.5%), and the Twin topper's sessions jumped 55.3% to 500 while CVR eased to 1.4%. Sales still grew on both SKUs (+14.6% and +16.7%), and we are focusing on turning the added King and Twin traffic into orders.",
+  "**Ad Spend Efficiency \u2014** Ad data for Dormeo Canada is not yet connected in our reporting feed, so ROAS, ACOS and TACoS are not shown this week; all $60,607 is reported as organic (+26.2% WoW). We are mapping the CA ad profile so next week's report includes full PPC metrics.",
+  "**Actions This Week \u2014** We will complete the Canada ad-profile connection to restore ROAS and TACoS tracking. We will prioritize the King topper (1251 sessions at a 1.4% CVR) with tighter, high-intent ad targeting, and build on the RV Short Queen's +200.0% lift with dedicated keyword coverage."
+ ],
+ "products": [
+  {
+   "asin": "B07WFHMD2V",
+   "title": "Dormeo Premium Queen Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 26038,
+    "salesTaxes": 0,
+    "units": 47,
+    "sessions": 1285,
+    "productSales": 26038
+   },
+   "prev": {
+    "revenue": 22714,
+    "salesTaxes": 0,
+    "units": 41,
+    "sessions": 1071,
+    "productSales": 22714
+   }
+  },
+  {
+   "asin": "B07WGH7QNP",
+   "title": "Dormeo Premium King Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 10965,
+    "salesTaxes": 0,
+    "units": 17,
+    "sessions": 1251,
+    "productSales": 10965
+   },
+   "prev": {
+    "revenue": 8385,
+    "salesTaxes": 0,
+    "units": 13,
+    "sessions": 935,
+    "productSales": 8385
+   }
+  },
+  {
+   "asin": "B07WGHV3DS",
+   "title": "Dormeo Premium Full Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 9975,
+    "salesTaxes": 0,
+    "units": 19,
+    "sessions": 657,
+    "productSales": 9975
+   },
+   "prev": {
+    "revenue": 8925,
+    "salesTaxes": 0,
+    "units": 17,
+    "sessions": 604,
+    "productSales": 8925
+   }
+  },
+  {
+   "asin": "B07WJMHJ2P",
+   "title": "Dormeo Premium Twin Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 2786,
+    "salesTaxes": 0,
+    "units": 7,
+    "sessions": 500,
+    "productSales": 2786
+   },
+   "prev": {
+    "revenue": 2388,
+    "salesTaxes": 0,
+    "units": 6,
+    "sessions": 322,
+    "productSales": 2388
+   }
+  },
+  {
+   "asin": "B08W4SLL9P",
+   "title": "Dormeo RV Short Queen Cooling Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 1662,
+    "salesTaxes": 0,
+    "units": 3,
+    "sessions": 125,
+    "productSales": 1662
+   },
+   "prev": {
+    "revenue": 554,
+    "salesTaxes": 0,
+    "units": 1,
+    "sessions": 112,
+    "productSales": 554
+   }
+  },
+  {
+   "asin": "B0DK9Z7CYB",
+   "title": "Dormeo The Essentials Mattress Topper, Queen",
+   "cur": {
+    "revenue": 1552,
+    "salesTaxes": 0,
+    "units": 4,
+    "sessions": 235,
+    "productSales": 1552
+   },
+   "prev": {
+    "revenue": 776,
+    "salesTaxes": 0,
+    "units": 2,
+    "sessions": 198,
+    "productSales": 776
+   }
+  },
+  {
+   "asin": "B09KDRCK2C",
+   "title": "Dormeo Premium Split King Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 1290,
+    "salesTaxes": 0,
+    "units": 2,
+    "sessions": 91,
+    "productSales": 1290
+   },
+   "prev": {
+    "revenue": 645,
+    "salesTaxes": 0,
+    "units": 1,
+    "sessions": 68,
+    "productSales": 645
+   }
+  },
+  {
+   "asin": "B0GHYXC6P2",
+   "title": "Dormeo SnowTek 2\" Cooling Gel Memory Foam Mattress Topper - Queen",
+   "cur": {
+    "revenue": 1120,
+    "salesTaxes": 0,
+    "units": 8,
+    "sessions": 315,
+    "productSales": 1120
+   },
+   "prev": {
+    "revenue": 420,
+    "salesTaxes": 0,
+    "units": 3,
+    "sessions": 314,
+    "productSales": 420
+   }
+  }
+ ]
+}
