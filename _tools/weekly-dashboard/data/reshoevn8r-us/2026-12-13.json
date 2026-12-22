@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"Reshoevn8r US\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "_source": "Flagship MCP (brand \"Reshoevn8r US\"). Totals/daily: amazon_get_sales_summary; ads: amazon_get_ads_summary SP+SB+SD; products: amazon_get_sales_by_asin. Pulled 2026-12-22.",
   "week": {
     "start": "2026-12-13",
     "end": "2026-12-19"
@@ -9,25 +9,25 @@
     "end": "2026-12-12"
   },
   "current": {
-    "revenue": 58285.26,
-    "productSales": 58285.26,
+    "revenue": 58226.94,
+    "productSales": 58226.94,
     "salesTaxes": 0,
-    "units": 1977,
+    "units": 1975,
     "ppcSpend": 4287.91,
-    "ppcSales": 27701.2,
+    "ppcSales": 27943.24,
     "ppcClicks": 4754,
-    "ppcImpressions": 977418,
-    "ppcOrders": 895
+    "ppcImpressions": 976754,
+    "ppcOrders": 903
   },
   "prev": {
-    "revenue": 48866.39,
-    "productSales": 48866.39,
+    "revenue": 48843.51,
+    "productSales": 48843.51,
     "salesTaxes": 0,
-    "units": 1687,
-    "ppcSpend": 4816.14,
-    "ppcSales": 26941.38,
-    "ppcClicks": 5188,
-    "ppcImpressions": 1064827,
+    "units": 1686,
+    "ppcSpend": 4810.45,
+    "ppcSales": 26957.38,
+    "ppcClicks": 5184,
+    "ppcImpressions": 1064763,
     "ppcOrders": 900
   },
   "daily": [
@@ -57,15 +57,15 @@
     },
     {
       "date": "2026-12-17",
-      "revenue": 8032.43,
+      "revenue": 8000.55,
       "salesTaxes": 0,
-      "productSales": 8032.43
+      "productSales": 8000.55
     },
     {
       "date": "2026-12-18",
-      "revenue": 8711.77,
+      "revenue": 8685.33,
       "salesTaxes": 0,
-      "productSales": 8711.77
+      "productSales": 8685.33
     },
     {
       "date": "2026-12-19",
@@ -79,10 +79,10 @@
       "asin": "B08RS7P59K",
       "title": "RESHOEVN8R Signature Kit - Flagship Shoe Cleaner Set, All Materials",
       "cur": {
-        "productSales": 17567.05,
-        "revenue": 17567.05,
+        "productSales": 17621.93,
+        "revenue": 17621.93,
         "salesTaxes": 0,
-        "units": 322,
+        "units": 323,
         "sessions": 1647
       },
       "prev": {
@@ -97,10 +97,10 @@
       "asin": "B08TFDN7F3",
       "title": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
       "cur": {
-        "productSales": 10907.91,
-        "revenue": 10907.91,
+        "productSales": 10930.79,
+        "revenue": 10930.79,
         "salesTaxes": 0,
-        "units": 478,
+        "units": 479,
         "sessions": 1820
       },
       "prev": {
@@ -133,10 +133,10 @@
       "asin": "B0CTGGJ98X",
       "title": "RESHOEVN8R Refresh Kit - Routine Shoe Cleaner Set, All Materials",
       "cur": {
-        "productSales": 4967.04,
-        "revenue": 4967.04,
+        "productSales": 4990.92,
+        "revenue": 4990.92,
         "salesTaxes": 0,
-        "units": 208,
+        "units": 209,
         "sessions": 847
       },
       "prev": {
@@ -151,10 +151,10 @@
       "asin": "B08DNG8XQZ",
       "title": "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care",
       "cur": {
-        "productSales": 3796.3,
-        "revenue": 3796.3,
+        "productSales": 3819.18,
+        "revenue": 3819.18,
         "salesTaxes": 0,
-        "units": 166,
+        "units": 167,
         "sessions": 702
       },
       "prev": {
@@ -187,10 +187,10 @@
       "asin": "B0F5Z1L662",
       "title": "RESHOEVN8R Culture Collab Kit - Limited-Edition Shoe Cleaner Set",
       "cur": {
-        "productSales": 3014.16,
-        "revenue": 3014.16,
+        "productSales": 2987.72,
+        "revenue": 2987.72,
         "salesTaxes": 0,
-        "units": 114,
+        "units": 113,
         "sessions": 1022
       },
       "prev": {
@@ -221,9 +221,9 @@
     }
   ],
   "insights": [
-    "**Weekly Highlights —** Reshoevn8r US delivered $58,285 in total sales, up 19.3% WoW, on 1,977 units. The Signature Kit surged to $17,567 (+73.9%) with CVR up to 19.6%, the Refresh Kit reached $4,967 (+55.2%), and organic revenue jumped 39.5% to $30,584. Sunday, Dec 13 was the peak day at $8,755, with every day of the week above $7,700.",
-    "**Metrics to Watch —** The Essential Kit came in at $5,248 (-47.1%) as its CVR moved to 9.7% on steady sessions (1,385, -0.1%), suggesting shoppers shifted toward the Signature Kit, which more than made up the difference. The Waterproof Shoe Spray held firm at $10,907 (+7.3%). We are reviewing Essential Kit pricing and placement to bring its conversion back up.",
-    "**Ad Spend Efficiency —** ROAS improved to 6.46x from 5.59x as ad spend was trimmed to $4,287 (prior $4,816) while PPC revenue grew 2.8% to $27,701. ACOS is a lean 15.5%, TACoS fell to 7.4% from 9.86%, and ad CVR is 18.83% on a 0.49% ad CTR — an efficient, growth-ready position.",
-    "**Actions This Week —** We will scale budget behind the Signature Kit and Refresh Kit while their conversion is climbing, and review Essential Kit targeting and bids to lift its CVR back above 9.7%. We will also test new ad creative to improve the 0.49% ad CTR and widen reach at the current 15.5% ACOS."
+    "**Weekly Highlights \u2014** Reshoevn8r US delivered 8,226 in total sales, up 19.2% WoW, on 1,975 units. The Signature Kit surged to 7,621 (+74.4%) with CVR at 19.6%, the Refresh Kit reached ,990 (+55.9%), and organic revenue jumped 38.3% to 0,282. Sunday, Dec 13 was the peak day at ,755, with every day of the week above ,700.",
+    "**Metrics to Watch \u2014** The Essential Kit came in at ,248 (-47.1%) due to a stock issue \u2014 this is not a buyer shift to the Signature Kit. The Waterproof Shoe Spray held at 0,930 (+7.6%). We are monitoring stock replenishment and will restore Essential Kit visibility and campaigns once inventory is back.",
+    "**Ad Spend Efficiency \u2014** ROAS improved to 6.52x from 5.60x as ad spend was trimmed to ,287 (prior ,810) while PPC revenue grew 3.7% to 7,943. ACOS is a lean 15.3%, TACoS fell to 7.4% from 9.9%, and ad CVR is 19.0% \u2014 an efficient, growth-ready position.",
+    "**Actions This Week \u2014** We will scale budget behind the Signature Kit and Refresh Kit while their conversion is climbing, and review Essential Kit targeting and bids to lift its CVR back above 9.7%. We will also test new ad creative to improve the 0.49% ad CTR and widen reach at the current 15.5% ACOS."
   ]
 }

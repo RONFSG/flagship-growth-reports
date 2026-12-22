@@ -1,5 +1,5 @@
 {
-  "_source": "Sellerise MCP, account Reshoevn8r - UK, marketplace GB, targetCurrency GBP. Total Sales = Sellerise revenue (gross incl. VAT) stored as productSales, both weeks; daily via get_account_metrics groupBy day (revenue); products via get_products salesProfitSummaryByAsin revenue. W51 2026-12-13 to 2026-12-19. Pulled 2026-12-21.",
+  "_source": "Flagship MCP (brand \"Reshoevn8r UK\") for sales/products (pulled 2026-12-22). Ads (ppcSales, ppcSpend) from Sellerise W51 \u2014 no UK ads profile in Flagship MCP.",
   "week": {
     "start": "2026-12-13",
     "end": "2026-12-19"
@@ -9,10 +9,10 @@
     "end": "2026-12-12"
   },
   "current": {
-    "revenue": 2727.76,
-    "productSales": 2727.76,
+    "revenue": 2710.25,
+    "productSales": 2710.25,
     "salesTaxes": 0,
-    "units": 98,
+    "units": 97,
     "ppcSpend": 663.21,
     "ppcSales": 1152.34,
     "ppcClicks": 497,
@@ -33,15 +33,15 @@
   "daily": [
     {
       "date": "2026-12-13",
-      "revenue": 454.72,
+      "revenue": 441.73,
       "salesTaxes": 0,
-      "productSales": 454.72
+      "productSales": 441.73
     },
     {
       "date": "2026-12-14",
-      "revenue": 377.06,
+      "revenue": 374.23,
       "salesTaxes": 0,
-      "productSales": 377.06
+      "productSales": 374.23
     },
     {
       "date": "2026-12-15",
@@ -51,21 +51,21 @@
     },
     {
       "date": "2026-12-16",
-      "revenue": 654.53,
+      "revenue": 652.03,
       "salesTaxes": 0,
-      "productSales": 654.53
+      "productSales": 652.03
     },
     {
       "date": "2026-12-17",
-      "revenue": 230.02,
+      "revenue": 228.6,
       "salesTaxes": 0,
-      "productSales": 230.02
+      "productSales": 228.6
     },
     {
       "date": "2026-12-18",
-      "revenue": 352.21,
+      "revenue": 354.44,
       "salesTaxes": 0,
-      "productSales": 352.21
+      "productSales": 354.44
     },
     {
       "date": "2026-12-19",
@@ -79,11 +79,11 @@
       "asin": "B08CSXXX5M",
       "title": "RESHOEVN8R Essential Kit - Shoe Cleaner Set for Sneakers & Leather",
       "cur": {
-        "revenue": 900.62,
-        "productSales": 900.62,
+        "productSales": 828.88,
+        "revenue": 828.88,
         "salesTaxes": 0,
-        "units": 28,
-        "sessions": 247
+        "units": 26,
+        "sessions": 202
       },
       "prev": {
         "revenue": 669.48,
@@ -97,11 +97,11 @@
       "asin": "B08RS7P59K",
       "title": "RESHOEVN8R Shoe Cleaner Kit - Sneakers, Mesh, Canvas, Suede, Knit, Leather",
       "cur": {
-        "revenue": 689.85,
-        "productSales": 689.85,
+        "productSales": 551.88,
+        "revenue": 551.88,
         "salesTaxes": 0,
-        "units": 15,
-        "sessions": 188
+        "units": 12,
+        "sessions": 148
       },
       "prev": {
         "revenue": 552.97,
@@ -115,11 +115,11 @@
       "asin": "B0FCKD54WY",
       "title": "RESHOEVN8R All-Natural Sneaker Cleaning Solution, 16oz Bottle",
       "cur": {
-        "revenue": 381.44,
-        "productSales": 381.44,
+        "productSales": 336.01,
+        "revenue": 336.01,
         "salesTaxes": 0,
-        "units": 15,
-        "sessions": 90
+        "units": 13,
+        "sessions": 78
       },
       "prev": {
         "revenue": 280.8,
@@ -133,11 +133,11 @@
       "asin": "B08DNG8XQZ",
       "title": "RESHOEVN8R All-Natural Shoe Cleaning Solution, 8oz - Sneaker Care",
       "cur": {
-        "revenue": 300.19,
-        "productSales": 300.19,
+        "productSales": 226.24,
+        "revenue": 226.24,
         "salesTaxes": 0,
-        "units": 16,
-        "sessions": 82
+        "units": 12,
+        "sessions": 65
       },
       "prev": {
         "revenue": 341.83,
@@ -151,11 +151,11 @@
       "asin": "B0CTGGJ98X",
       "title": "RESHOEVN8R Refresh Kit - Routine Shoe Cleaner Set, All Materials",
       "cur": {
-        "revenue": 161.54,
-        "productSales": 161.54,
+        "productSales": 139.16,
+        "revenue": 139.16,
         "salesTaxes": 0,
-        "units": 8,
-        "sessions": 115
+        "units": 7,
+        "sessions": 100
       },
       "prev": {
         "revenue": 99.4,
@@ -169,11 +169,11 @@
       "asin": "B08H5XPWQD",
       "title": "RESHOEVN8R Dry Suede Kit - Nubuck & Suede Cleaner Set",
       "cur": {
-        "revenue": 99.4,
-        "productSales": 99.4,
+        "productSales": 59.64,
+        "revenue": 59.64,
         "salesTaxes": 0,
-        "units": 5,
-        "sessions": 62
+        "units": 3,
+        "sessions": 54
       },
       "prev": {
         "revenue": 44.75,
@@ -184,32 +184,14 @@
       }
     },
     {
-      "asin": "B08TFDN7F3",
-      "title": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
-      "cur": {
-        "revenue": 75.52,
-        "productSales": 75.52,
-        "salesTaxes": 0,
-        "units": 4,
-        "sessions": 21
-      },
-      "prev": {
-        "revenue": 18.88,
-        "productSales": 18.88,
-        "salesTaxes": 0,
-        "units": 1,
-        "sessions": 34
-      }
-    },
-    {
       "asin": "B0FS38VB88",
       "title": "RESHOEVN8R Laundry Sheets - Eco-Friendly Shoe Wash Detergent",
       "cur": {
-        "revenue": 65.95,
-        "productSales": 65.95,
+        "productSales": 53.19,
+        "revenue": 53.19,
         "salesTaxes": 0,
-        "units": 4,
-        "sessions": 20
+        "units": 3,
+        "sessions": 15
       },
       "prev": {
         "revenue": 17.88,
@@ -218,12 +200,30 @@
         "units": 1,
         "sessions": 20
       }
+    },
+    {
+      "asin": "B08TFDN7F3",
+      "title": "RESHOEVN8R Waterproof Shoe Spray - Rain & Stain Protector, 6.5oz",
+      "cur": {
+        "productSales": 37.76,
+        "revenue": 37.76,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 18
+      },
+      "prev": {
+        "revenue": 18.88,
+        "productSales": 18.88,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 34
+      }
     }
   ],
   "insights": [
-    "**Weekly Highlights —** Reshoevn8r UK grew total sales 25.6% to £2,727 on 98 units. The Essential Kit led at £900 (+34.5%), the Shoe Cleaner Kit reached £689 (+24.8%), and the 16oz Cleaning Solution rose to £381 (+35.8%). Organic revenue climbed 29.8% to £1,575, and Wednesday, Dec 16 was the peak day at £654.",
-    "**Metrics to Watch —** The 8oz Cleaning Solution eased to £300 (-12.2%) on 35.4% fewer sessions, though its CVR improved to 19.5%, so shoppers who find it are buying. Ad CTR remains low at 0.14% on 346,820 impressions. We are adding visibility to the 8oz Solution to turn its strong conversion into more volume.",
-    "**Ad Spend Efficiency —** ROAS edged up to 1.74x from 1.71x and TACoS improved to 24.3% from 25.81% as PPC revenue rose 20.4% to £1,152 on £663 of spend. ACOS sits at 57.6% with 9.86% ad CVR, so we are focusing spend on the converting kits to keep efficiency moving the right way.",
-    "**Actions This Week —** We will raise bids on the 8oz Cleaning Solution to recover its sessions while its CVR is 19.5%, and scale the Essential Kit and Shoe Cleaner Kit campaigns behind their growth. We will also test new ad creative to lift the 0.14% ad CTR and cut terms running above the 57.6% ACOS."
+    "**Weekly Highlights \u2014** Reshoevn8r UK grew total sales 24.8% to \u00a32,710 on 97 units. The Essential Kit led at \u00a3828 (+23.8%), the Shoe Cleaner Kit reached \u00a3551 (+0.0%), and the 16oz Cleaning Solution rose to \u00a3336 (+19.7%). Wednesday, Dec 16 was the peak day at \u00a3652.",
+    "**Metrics to Watch \u2014** The 8oz Cleaning Solution eased to \u00a3226 (-33.8%) on fewer sessions (65 vs 127 prior), though CVR improved \u2014 shoppers who find it are buying. Ad CTR remains low at 0.14%. We are adding visibility to the 8oz Solution to build its session count back up.",
+    "**Ad Spend Efficiency \u2014** PPC revenue at \u00a31,152 on \u00a3663 spend (1.74x ROAS), ACOS 57.6%, TACoS 24.5%. We are focusing spend on converting kits to keep efficiency moving the right way.",
+    "**Actions This Week \u2014** We will raise bids on the 8oz Cleaning Solution to recover its sessions while its CVR is 19.5%, and scale the Essential Kit and Shoe Cleaner Kit campaigns behind their growth. We will also test new ad creative to lift the 0.14% ad CTR and cut terms running above the 57.6% ACOS."
   ]
 }
