@@ -1,0 +1,402 @@
+{
+ "_source": "Sellerise MCP, account Reshoevn8r, marketplace CA, pulled 2026-12-28 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 5269.55,
+   "units": 118,
+   "orders": 113,
+   "impressions": 389940,
+   "clicks": 1072,
+   "refundUnits": 8,
+   "refundRate": 7.08,
+   "spend": 1287.71,
+   "adSales": 2872.61,
+   "acos": 44.83,
+   "tacos": 24.44
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 5293.23,
+   "units": 113,
+   "orders": 112,
+   "impressions": 325441,
+   "clicks": 900,
+   "refundUnits": 11,
+   "refundRate": 9.82,
+   "spend": 1298.15,
+   "adSales": 2502.34,
+   "acos": 51.88,
+   "tacos": 24.52
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 3875.7,
+   "units": 71,
+   "orders": 70,
+   "impressions": 235299,
+   "clicks": 502,
+   "refundUnits": 6,
+   "refundRate": 8.57,
+   "spend": 730.24,
+   "adSales": 1931.61,
+   "acos": 37.8,
+   "tacos": 18.84
+  },
+  {
+   "label": "Dec 21 – 27",
+   "revenue": 4035.34,
+   "units": 74,
+   "orders": 67,
+   "impressions": 368394,
+   "clicks": 495,
+   "refundUnits": 2,
+   "refundRate": 2.99,
+   "spend": 790.67,
+   "adSales": 2359.68,
+   "acos": 33.51,
+   "tacos": 19.59,
+   "net": 946.1,
+   "refunds": 54.9,
+   "adOrders": 41,
+   "cpc": 1.6,
+   "cvr": 8.28
+  }
+ ],
+ "mtd": {
+  "revenue": 17323.65,
+  "units": 342,
+  "orders": 330,
+  "spend": 3826.4,
+  "adSales": 10143.87,
+  "acos": 37.72,
+  "tacos": 22.09,
+  "refundRate": 7.58,
+  "through": "2026-12-27",
+  "days": 27
+ },
+ "mtdLY": {
+  "revenue": 12158.09,
+  "units": 281,
+  "orders": 269,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 2.6
+ },
+ "daily": [
+  [
+   "2026-12-14",
+   589.38,
+   112.11,
+   322.31,
+   11,
+   7
+  ],
+  [
+   "2026-12-15",
+   622.61,
+   159.08,
+   421.44,
+   12,
+   8
+  ],
+  [
+   "2026-12-16",
+   451.92,
+   72.37,
+   190.48,
+   9,
+   3
+  ],
+  [
+   "2026-12-17",
+   654.41,
+   93.53,
+   303.46,
+   11,
+   6
+  ],
+  [
+   "2026-12-18",
+   363.99,
+   85.43,
+   55.3,
+   6,
+   1
+  ],
+  [
+   "2026-12-19",
+   461.63,
+   104.53,
+   263.62,
+   10,
+   6
+  ],
+  [
+   "2026-12-20",
+   731.76,
+   103.19,
+   375,
+   11,
+   6
+  ],
+  [
+   "2026-12-21",
+   1069.26,
+   134.94,
+   813.36,
+   16,
+   13
+  ],
+  [
+   "2026-12-22",
+   540.98,
+   100.74,
+   462.91,
+   10,
+   8
+  ],
+  [
+   "2026-12-23",
+   994.54,
+   85.28,
+   373,
+   15,
+   7
+  ],
+  [
+   "2026-12-24",
+   330.77,
+   92.34,
+   184.52,
+   4,
+   2
+  ],
+  [
+   "2026-12-25",
+   195.84,
+   89.31,
+   33.88,
+   4,
+   1
+  ],
+  [
+   "2026-12-26",
+   508.57,
+   181.95,
+   234.66,
+   10,
+   5
+  ],
+  [
+   "2026-12-27",
+   395.38,
+   106.11,
+   257.35,
+   8,
+   5
+  ]
+ ],
+ "searchTerms": {
+  "total": 99,
+  "winners": 3,
+  "harvest": 2,
+  "negative": 2,
+  "noPurchase": 2,
+  "rows": [
+   [
+    "reshoev8r",
+    "SP",
+    4516,
+    38,
+    5,
+    31.7,
+    374.82
+   ],
+   [
+    "reshoevn8r shoe cleaner kit",
+    "SP",
+    25,
+    6,
+    3,
+    8.48,
+    170.4
+   ],
+   [
+    "reshoev8r",
+    "SB",
+    21,
+    2,
+    1,
+    1.38,
+    79.88
+   ],
+   [
+    "reshoevn8r shoe cleaner kit",
+    "SB",
+    50,
+    2,
+    1,
+    2.96,
+    55.3
+   ],
+   [
+    "reshoevnator",
+    "SB",
+    24052,
+    13,
+    0,
+    18.8,
+    0
+   ],
+   [
+    "reshoevn8r",
+    "SP",
+    41,
+    6,
+    0,
+    1.78,
+    0
+   ],
+   [
+    "reshoevn8r shoe cleaner",
+    "SP",
+    288,
+    5,
+    0,
+    5.38,
+    0
+   ]
+  ],
+  "category": [
+   [
+    "best sneaker cleaner",
+    "SP",
+    4,
+    1,
+    1,
+    1.5,
+    221.2
+   ],
+   [
+    "shoe cleaning brush",
+    "SB",
+    9,
+    1,
+    2,
+    0.68,
+    85.29
+   ],
+   [
+    "shoes cleaning kit",
+    "SP",
+    14,
+    4,
+    1,
+    6.69,
+    79.88
+   ],
+   [
+    "jason mark",
+    "SB",
+    2,
+    1,
+    1,
+    1.03,
+    79.88
+   ],
+   [
+    "shoe cleaning kit crep",
+    "SP",
+    76,
+    3,
+    1,
+    10.53,
+    55.3
+   ]
+  ]
+ },
+ "targets": {
+  "total": 322,
+  "winners": 18,
+  "needsAttention": 62,
+  "highAcos": 1,
+  "noSales": 2,
+  "lowCtr": 20,
+  "rows": [
+   [
+    "sneaker cleaner",
+    "Phrase",
+    "Category",
+    23.08,
+    29.99,
+    76.96,
+    10,
+    1
+   ],
+   [
+    "reshoevnator",
+    "Phrase",
+    "Brand",
+    18.8,
+    0,
+    null,
+    13,
+    0
+   ],
+   [
+    "sneaker cleaner",
+    "Phrase",
+    "Category",
+    16.5,
+    248.08,
+    6.65,
+    8,
+    2
+   ],
+   [
+    "shoe cleaner kit",
+    "Phrase",
+    "Category",
+    15.58,
+    0,
+    null,
+    8,
+    0
+   ],
+   [
+    "shoe cleaning kit",
+    "Phrase",
+    "Category",
+    13.37,
+    0,
+    null,
+    6,
+    0
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 42,
+  "actionable": 15,
+  "critical": 11,
+  "warning": 4,
+  "byType": {
+   "Buy Box lost": 8,
+   "Listing images": 8,
+   "Buy Box gained": 7,
+   "Listing price": 6,
+   "Inactive": 4,
+   "Low stock": 2,
+   "Out of stock": 2,
+   "Hijacker liquidation": 2,
+   "Hijacker": 2,
+   "Dimensions": 1
+  }
+ }
+}

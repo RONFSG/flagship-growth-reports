@@ -1,0 +1,72 @@
+{
+  "_week": "2026-12-21 to 2026-12-27 (Week 52). Written from this week's numbers.",
+  "week_story": [
+    "Revenue rose 4.1% to $4,035 while orders slipped from 70 to 67 in Christmas week.",
+    "Monday (Dec 21) was the best day at $1,069 (13 orders); Christmas Day was the low at $196 (1 order).",
+    "Shoe Cleaner Kits grew 14.6% to $3,213 (51 units vs 42). Waterproof Shoe Spray sold nothing ($403 last week)."
+  ],
+  "refunds_title": "Refund rate down",
+  "refunds": [
+    "Refunds were $55 (2.99% refund rate) vs $51 (8.57%) last week. Gift returns usually arrive in early January."
+  ],
+  "pacing_reco": "December is 42.5% ahead of last year after 27 days ($17,324 vs $12,158) and pacing to about $19.9K, below November's $24.5K. Waterproof Shoe Spray is the stock risk on the inventory sheet: 29 available, nothing inbound.",
+  "ads_context": [
+    "Spend rose 8.3% to $791 and ad sales rose 22.2% to $2,360, so ACoS improved from 37.8% to 33.5%.",
+    "TACoS was 19.6% (18.8% last week). Net payout rose 1.6% to $946."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $320 spent (up from $171) for $1,389 in sales (23.0% ACoS) and 25 orders.",
+    "Category keywords: $268 (down from $349) for $583 (45.9% ACoS). Competitor targeting: $98 for $215."
+  ],
+  "bid_moves": [
+    "Lower SP “sneaker cleaner” phrase: $23 spent for $30 (77% ACoS).",
+    "Add “reshoevnator” as a negative or fix the SB ad: 24,052 impressions, 13 clicks, no sales ($19).",
+    "Review the 48 campaigns that spent $267 with no sales."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders.",
+    "Last week: 0 coupon orders."
+  ],
+  "promotions": [
+    "This week: 9 promotion orders and $44.50 in promotional discounts (vs 6 orders and $34.84 last week).",
+    "Subscribe & Save orders: 0 (vs 1)."
+  ],
+  "events": [
+    "Boxing Week runs into early January; keep the top kits funded through it.",
+    "New Year: Dec 31–Jan 1, then gift-card spending and returns.",
+    "Priority: restock Waterproof Shoe Spray (29 available, 0 inbound)."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for the Reshoevn8r Canada products over the last 90 days.",
+    "That means the review tracker isn't pulling for this marketplace, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for Reshoevn8r Canada in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Sellerise shows 15 actionable alerts (11 critical) in 30 days: Buy Box lost (8), 2 out of stock and 4 hijacker alerts."
+  ],
+  "recommendations": [
+    ["Inventory", "Restock Waterproof Shoe Spray: 29 available on the sheet, 0 inbound, and no sales this week (12 units last week).", "Account team", "This week"],
+    ["Inventory", "Send Odor Eliminator stock: 1 unit available on the sheet, 0 inbound.", "Account team", "This week"],
+    ["Ads", "Keep branded keywords funded: $1,389 in sales at 23.0% ACoS for 25 orders.", "Ads team", "Through Jan 3"],
+    ["Ads", "Lower SP “sneaker cleaner” phrase (77% ACoS) and fix or negate SB “reshoevnator” (13 clicks, no sales).", "Ads team", "This week"],
+    ["Ads", "Pause or trim the 48 no-sale campaigns ($267 this week).", "Ads team", "This week"],
+    ["Account health", "Check the 8 Buy Box losses and 4 hijacker alerts in Sellerise.", "Account team", "This week"]
+  ],
+  "position": [
+    "Week 52 came in at $4,035, up 4.1%, with ACoS down to 33.5% and TACoS at 19.6%.",
+    "December is 42.5% ahead of last year to date and pacing to about $19.9K."
+  ],
+  "next_steps": [
+    "Restock Waterproof Shoe Spray and Odor Eliminator.",
+    "Trim no-sale and high-ACoS category spend.",
+    "Resolve Buy Box and hijacker alerts.",
+    "Plan January promotions."
+  ],
+  "data_ask": [
+    "Waterproof Shoe Spray restock date.",
+    "Updated inventory sheet.",
+    "January deal and coupon plan.",
+    "Review tracking turned on in Sellerise."
+  ]
+}
