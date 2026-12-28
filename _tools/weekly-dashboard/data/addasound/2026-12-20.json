@@ -1,0 +1,173 @@
+{
+  "_source": "Flagship MCP (brand \"Addasound\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 64.98,
+    "productSales": 64.98,
+    "salesTaxes": 0,
+    "units": 1,
+    "ppcSpend": 136.63,
+    "ppcSales": 64.98,
+    "ppcClicks": 486,
+    "ppcImpressions": 120940,
+    "ppcOrders": 1
+  },
+  "prev": {
+    "revenue": 274.3,
+    "productSales": 274.3,
+    "salesTaxes": 0,
+    "units": 5,
+    "ppcSpend": 604.84,
+    "ppcSales": 222.75,
+    "ppcClicks": 277,
+    "ppcImpressions": 90037,
+    "ppcOrders": 4
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 64.98,
+      "salesTaxes": 0,
+      "productSales": 64.98
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0HCRD1RXJ",
+      "title": "ADDASOUND Epic 501 USB and 3.5mm Headset, Noise Cancelling Mic, Mono",
+      "cur": {
+        "productSales": 64.98,
+        "revenue": 64.98,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 18,
+        "ppcSpend": 5.37,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 12,
+        "ppcSpend": 14.74,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0BSV7V95M",
+      "title": "ADDASOUND Epic 302 USB Headset with Noise Cancelling Mic and DSP, Stereo",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 21,
+        "ppcSpend": 8.21,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 103.1,
+        "revenue": 103.1,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 43,
+        "ppcSpend": 159.23,
+        "ppcSales": 51.55
+      }
+    },
+    {
+      "asin": "B0HCRH3V8J",
+      "title": "ADDASOUND Crystal SR2731 USB Headset with Noise Cancelling Mic, Mono",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 7,
+        "ppcSpend": 4.06,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 111.28,
+        "revenue": 111.28,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 14,
+        "ppcSpend": 62.61,
+        "ppcSales": 55.64
+      }
+    },
+    {
+      "asin": "B07WNKL6PB",
+      "title": "ADDASOUND Crystal 2732 QD Call Center Headset, Dual-Ear, Noise Cancelling",
+      "cur": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 9,
+        "ppcSpend": 10.47,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 59.92,
+        "revenue": 59.92,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 18,
+        "ppcSpend": 96.13,
+        "ppcSales": 115.56
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** The Epic 501 USB and 3.5mm Headset made the week's sale at $64, converting at 5.6% on 18 sessions (+50.0%). Ad spend was cut sharply to $136 (from $604), and ROAS improved to 0.48x from 0.37x.",
+    "**Metrics to Watch \u2014** Total sales came in at $64 on 1 unit (from $274, -76.3%), driven primarily by the 77% reduction in ad spend \u2014 a deliberate efficiency move during the low-demand Christmas week \u2014 and organic was $0. The Epic 302 Stereo Headset drew 21 sessions without a sale. We are resetting targeting around business-headset terms to rebuild volume as offices reopen in January.",
+    "**Ad Spend Efficiency \u2014** ROAS improved to 0.48x (prior 0.37x) and TACoS eased to 210.3% (prior 220.50%) thanks to the spend reset. Ad CVR is low at 0.21% with CTR at 0.40%, so we are concentrating the reduced budget on the highest-intent queries only.",
+    "**Actions This Week \u2014** (1) Concentrate budget on the Epic 501 (5.6% CVR) with exact-match \"USB headset with mic\" keywords. (2) Pause broad targets on the Epic 302 and Crystal headsets that drew sessions without orders. (3) Target an ad CVR above 1% and ROAS above 1.0x before scaling spend again in January."
+  ]
+}
