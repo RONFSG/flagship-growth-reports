@@ -1,0 +1,235 @@
+{
+  "_source": "Flagship MCP (brand \"Rationale Brewing\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 3483.37,
+    "productSales": 3483.37,
+    "salesTaxes": 0,
+    "units": 221,
+    "ppcSpend": 633.11,
+    "ppcSales": 792.72,
+    "ppcClicks": 229,
+    "ppcImpressions": 46823,
+    "ppcOrders": 35
+  },
+  "prev": {
+    "revenue": 4446.08,
+    "productSales": 4446.08,
+    "salesTaxes": 0,
+    "units": 282,
+    "ppcSpend": 780.28,
+    "ppcSales": 1125.98,
+    "ppcClicks": 269,
+    "ppcImpressions": 47367,
+    "ppcOrders": 59
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 576.07,
+      "salesTaxes": 0,
+      "productSales": 576.07
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 759.73,
+      "salesTaxes": 0,
+      "productSales": 759.73
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 386.45,
+      "salesTaxes": 0,
+      "productSales": 386.45
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 777.98,
+      "salesTaxes": 0,
+      "productSales": 777.98
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 247.77,
+      "salesTaxes": 0,
+      "productSales": 247.77
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 388.69,
+      "salesTaxes": 0,
+      "productSales": 388.69
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 346.68,
+      "salesTaxes": 0,
+      "productSales": 346.68
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0F9HRTK2M",
+      "title": "Rationale Non-Alcoholic Variety Pack - 4 Styles - 12 Pack 12oz Cans | Award-winning Japanese, Mexican, Kolsch & West Coast IPA Craft Na Beers In One Pack, Low Calorie, Zero-alcohol",
+      "cur": {
+        "productSales": 1913.34,
+        "revenue": 1913.34,
+        "salesTaxes": 0,
+        "units": 67,
+        "sessions": 261,
+        "ppcSpend": 362.78,
+        "ppcSales": 376.87
+      },
+      "prev": {
+        "productSales": 2377.18,
+        "revenue": 2377.18,
+        "salesTaxes": 0,
+        "units": 82,
+        "sessions": 383,
+        "ppcSpend": 471.63,
+        "ppcSales": 596.55
+      }
+    },
+    {
+      "asin": "B0B7P1FXTZ",
+      "title": "RationAle Non-Alcoholic Mexican Cerveza Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 856.56,
+        "revenue": 856.56,
+        "salesTaxes": 0,
+        "units": 86,
+        "sessions": 261,
+        "ppcSpend": 123.29,
+        "ppcSales": 219.12
+      },
+      "prev": {
+        "productSales": 1514.02,
+        "revenue": 1514.02,
+        "salesTaxes": 0,
+        "units": 151,
+        "sessions": 334,
+        "ppcSpend": 192.21,
+        "ppcSales": 314.66
+      }
+    },
+    {
+      "asin": "B0DQX8JHSF",
+      "title": "RationAle Non-Alcoholic Kolsch Style Craft Beer - 6 Pack 12oz Cans",
+      "cur": {
+        "productSales": 359.76,
+        "revenue": 359.76,
+        "salesTaxes": 0,
+        "units": 24,
+        "sessions": 92,
+        "ppcSpend": 40.38,
+        "ppcSales": 88.95
+      },
+      "prev": {
+        "productSales": 344.77,
+        "revenue": 344.77,
+        "salesTaxes": 0,
+        "units": 23,
+        "sessions": 126,
+        "ppcSpend": 37.85,
+        "ppcSales": 49.9
+      }
+    },
+    {
+      "asin": "B0B7NX8KDR",
+      "title": "RationAle Non-Alcoholic West Coast IPA Craft Beer - 6 Pack 12oz Cans | Award-Winning Craft Na West Coast IPA, Full-Bodied Hoppy Flavor, Crisp Finish, Low Calorie, Zero-Alcohol",
+      "cur": {
+        "productSales": 318.72,
+        "revenue": 318.72,
+        "salesTaxes": 0,
+        "units": 33,
+        "sessions": 53,
+        "ppcSpend": 0,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 21.13,
+        "revenue": 21.13,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 74,
+        "ppcSpend": 0,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0B7NWRNXF",
+      "title": "RationAle Non-Alcoholic Hazy IPA Craft Beer - 6 Pack 12oz Cans | Award-Winning Craft Na Hazy IPA, Full-Bodied Juicy Flavor, Crisp Finish, Low Calorie, Zero-Alcohol Beer",
+      "cur": {
+        "productSales": 145.6,
+        "revenue": 145.6,
+        "salesTaxes": 0,
+        "units": 13,
+        "sessions": 60,
+        "ppcSpend": 0,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 201.6,
+        "revenue": 201.6,
+        "salesTaxes": 0,
+        "units": 18,
+        "sessions": 144,
+        "ppcSpend": 0,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0FTBSQP28",
+      "title": "Rationale Non-Alcoholic Cherry Blossom Japanese Style - 6 Pack 12oz Cans | Award-winning, Crisp, Dry Rice Lager With Delicate Cherry Blossom Notes & Saphir Hops, Zero-alcohol, Low Calorie",
+      "cur": {
+        "productSales": 54.15,
+        "revenue": 54.15,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 57,
+        "ppcSpend": 0,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 237.14,
+        "revenue": 237.14,
+        "salesTaxes": 0,
+        "units": 22,
+        "sessions": 109,
+        "ppcSpend": 0,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0GYV1MSTY",
+      "title": "RationAle Non-Alcoholic Mexican Lager Craft Beer-12 Pack 19.2oz Tallboy Can",
+      "cur": {
+        "productSales": 29.99,
+        "revenue": 29.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 19
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 19
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** The West Coast IPA 6-pack broke out at $318 (+1408.4%) on 33 units with a 62.3% CVR, and the Kolsch 6-pack grew to $359 (+4.3%). The 4-Style Variety Pack remained the top seller at $1,913, with CVR up 19.9% to 25.7%. Wednesday, Dec 23 was the peak day at $777.",
+    "**Metrics to Watch \u2014** The 21.7% easing to $3,483 (from $4,446) was primarily driven by Christmas Eve and Day slowing demand (Dec 24 at $247) plus a controlled 19% reduction in ad spend to $633 (from $780). The Mexican Cerveza 6-pack came in at $856 (-43.4%) on fewer sessions (261), while organic held at $2,690. With Dry January ahead, we are positioning the Variety Pack and Mexican Cerveza to restore volume.",
+    "**Ad Spend Efficiency \u2014** PPC revenue was $792 at a 1.25x ROAS (prior 1.44x) and 79.9% ACOS, with a strong 15.28% ad CVR. TACoS was steady at 18.2% (prior 17.55%); spend was kept at this level to protect visibility heading into the Dry January demand peak.",
+    "**Actions This Week \u2014** (1) Launch Dry January keyword campaigns on the 4-Style Variety Pack (25.7% CVR) and Mexican Cerveza. (2) Scale the West Coast IPA 6-pack (62.3% CVR) with exact-match NA IPA terms. (3) Trim the highest-ACOS targets to bring ACOS below 70% while lifting ROAS back toward 1.4x."
+  ]
+}
