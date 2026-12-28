@@ -1,0 +1,449 @@
+{
+ "_source": "Sellerise MCP, account Opopop, marketplace US, pulled 2026-12-28 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 106787.58,
+   "units": 3408,
+   "orders": 3121,
+   "impressions": 941032,
+   "clicks": 9150,
+   "refundUnits": 72,
+   "refundRate": 2.31,
+   "spend": 11737.49,
+   "adSales": 47143.13,
+   "acos": 24.9,
+   "tacos": 10.99
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 185109.09,
+   "units": 5802,
+   "orders": 5236,
+   "impressions": 870684,
+   "clicks": 10605,
+   "refundUnits": 67,
+   "refundRate": 1.28,
+   "spend": 13544.73,
+   "adSales": 68324.25,
+   "acos": 19.82,
+   "tacos": 7.32
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 144474.42,
+   "units": 4217,
+   "orders": 4001,
+   "impressions": 1250656,
+   "clicks": 13663,
+   "refundUnits": 121,
+   "refundRate": 3.02,
+   "spend": 18925.03,
+   "adSales": 63123.23,
+   "acos": 29.98,
+   "tacos": 13.1
+  },
+  {
+   "label": "Dec 21 – 27",
+   "revenue": 59094.18,
+   "units": 1729,
+   "orders": 1641,
+   "impressions": 1012778,
+   "clicks": 7701,
+   "refundUnits": 83,
+   "refundRate": 5.06,
+   "spend": 10153.8,
+   "adSales": 31544.93,
+   "acos": 32.19,
+   "tacos": 17.18,
+   "net": 26000.86,
+   "refunds": 1511.18,
+   "adOrders": 924,
+   "cpc": 1.32,
+   "cvr": 12.0
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-27",
+  "days": 27,
+  "revenue": 475507.71,
+  "units": 14355,
+  "orders": 13277,
+  "spend": 52525.13,
+  "adSales": 213988.08,
+  "acos": 24.55,
+  "tacos": 11.05,
+  "refundRate": 2.48
+ },
+ "mtdLY": {
+  "through": "2025-12-27",
+  "days": 27,
+  "revenue": 1067732.82,
+  "units": 32834,
+  "orders": 29238,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 1.28
+ },
+ "daily": [
+  [
+   "2026-12-14",
+   21862.19,
+   1941.59,
+   8112.58,
+   591,
+   224
+  ],
+  [
+   "2026-12-15",
+   21957.27,
+   2661.34,
+   8847.59,
+   599,
+   248
+  ],
+  [
+   "2026-12-16",
+   26370.84,
+   2585.1,
+   10723.96,
+   718,
+   302
+  ],
+  [
+   "2026-12-17",
+   22176.56,
+   2917.77,
+   10990.84,
+   627,
+   321
+  ],
+  [
+   "2026-12-18",
+   17233.84,
+   2975.83,
+   8354.59,
+   487,
+   242
+  ],
+  [
+   "2026-12-19",
+   19780.29,
+   2983.05,
+   8772.41,
+   548,
+   246
+  ],
+  [
+   "2026-12-20",
+   15093.43,
+   2860.35,
+   7321.26,
+   431,
+   218
+  ],
+  [
+   "2026-12-21",
+   10479.96,
+   2474.23,
+   6966.21,
+   292,
+   203
+  ],
+  [
+   "2026-12-22",
+   8391.71,
+   2090.42,
+   5667.65,
+   235,
+   168
+  ],
+  [
+   "2026-12-23",
+   7519.55,
+   1554.91,
+   4742.67,
+   214,
+   142
+  ],
+  [
+   "2026-12-24",
+   6774.12,
+   1398.64,
+   5126.51,
+   179,
+   133
+  ],
+  [
+   "2026-12-25",
+   8342.94,
+   1503.64,
+   4558.53,
+   229,
+   136
+  ],
+  [
+   "2026-12-26",
+   9484.54,
+   600.97,
+   2531.85,
+   257,
+   81
+  ],
+  [
+   "2026-12-27",
+   8101.36,
+   530.99,
+   1951.51,
+   235,
+   61
+  ]
+ ],
+ "searchTerms": {
+  "total": 809,
+  "winners": 21,
+  "harvest": 10,
+  "negative": 6,
+  "noPurchase": 6,
+  "rows": [
+   [
+    "opopop popcorn",
+    "SB",
+    17065,
+    723,
+    135,
+    2021.89,
+    4849.8
+   ],
+   [
+    "opopop popcorn",
+    "SP",
+    19384,
+    731,
+    84,
+    883.62,
+    3092.14
+   ],
+   [
+    "opopop",
+    "SP",
+    10426,
+    268,
+    45,
+    433.31,
+    1656.5
+   ],
+   [
+    "opopop",
+    "SB",
+    5275,
+    263,
+    31,
+    862.81,
+    1065.14
+   ],
+   [
+    "opopop popcorn bowl",
+    "SP",
+    242,
+    30,
+    12,
+    16.56,
+    358.87
+   ],
+   [
+    "opopop bowl",
+    "SP",
+    252,
+    20,
+    9,
+    10.14,
+    226.91
+   ],
+   [
+    "opopop microwave popcorn",
+    "SB",
+    705,
+    31,
+    6,
+    96.54,
+    199.95
+   ],
+   [
+    "opopop starter kit",
+    "SB",
+    10,
+    3,
+    5,
+    7.72,
+    156.95
+   ]
+  ],
+  "category": [
+   [
+    "popcorn",
+    "SP",
+    85233,
+    322,
+    13,
+    344.99,
+    483.86
+   ],
+   [
+    "silicone popcorn popper microwave",
+    "SP",
+    8986,
+    72,
+    7,
+    57.48,
+    178.93
+   ],
+   [
+    "microwave popcorn bowl",
+    "SP",
+    3267,
+    38,
+    7,
+    35.88,
+    164.33
+   ],
+   [
+    "flavored popcorn variety pack",
+    "SP",
+    2593,
+    37,
+    4,
+    24.41,
+    159.96
+   ],
+   [
+    "popcorn microwave",
+    "SB",
+    2193,
+    31,
+    4,
+    60.21,
+    144.96
+   ]
+  ]
+ },
+ "targets": {
+  "total": 1110,
+  "winners": 68,
+  "needsAttention": 176,
+  "highAcos": 34,
+  "noSales": 7,
+  "lowCtr": 40,
+  "rows": [
+   [
+    "opopop popcorn (SB)",
+    "Exact",
+    "Brand",
+    467.89,
+    776.59,
+    60.25,
+    188,
+    21
+   ],
+   [
+    "opopop (SB)",
+    "Exact",
+    "Brand",
+    425.37,
+    524.8,
+    81.05,
+    133,
+    15
+   ],
+   [
+    "opopop",
+    "Exact",
+    "Brand",
+    391.74,
+    1520.54,
+    25.76,
+    221,
+    41
+   ],
+   [
+    "opopop popcorn",
+    "Exact",
+    "Brand",
+    342.9,
+    1374.64,
+    24.94,
+    309,
+    35
+   ],
+   [
+    "opopop (SB)",
+    "Phrase",
+    "Brand",
+    299.17,
+    356.9,
+    83.82,
+    109,
+    10
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "periodReviews": 0,
+  "note": "No new reviews dated in the last 90 days for the 5 review ASINs Sellerise tracks; current listing ratings shown",
+  "ratings": [
+   [
+    "B0B75YMMZJ",
+    4.3
+   ],
+   [
+    "B09W453CR8",
+    4.3
+   ],
+   [
+    "B0B6YZ6L56",
+    3.9
+   ],
+   [
+    "B0DMBNGWVL",
+    4.2
+   ],
+   [
+    "B0HCQ4ZY5Y",
+    4.6
+   ]
+  ]
+ },
+ "alerts": {
+  "total": 684,
+  "actionable": 260,
+  "critical": 225,
+  "warning": 35,
+  "byType": {
+   "Buy Box lost": 193,
+   "Buy Box gained": 191,
+   "Listing images": 104,
+   "Inactive": 64,
+   "Listing price": 25,
+   "Hijacker": 16,
+   "Hijacker (liquidation)": 14,
+   "Low inventory fee": 13,
+   "Reimbursable units": 12,
+   "Negative feedback": 8,
+   "Rating star gain": 7,
+   "Out of stock": 7,
+   "Days of supply": 6,
+   "Rating drop": 5,
+   "Rating star drop": 4,
+   "Low stock": 4,
+   "Parent ASIN changed": 3,
+   "Stranded": 2,
+   "Category": 2,
+   "Child ASINs changed": 2,
+   "Dimensions": 1,
+   "Bullets": 1
+  }
+ }
+}

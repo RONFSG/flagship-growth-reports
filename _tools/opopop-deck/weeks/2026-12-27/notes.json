@@ -1,0 +1,111 @@
+{
+ "_week": "2026-12-21 to 2026-12-27 (Week 52). Written from this week's numbers.",
+ "week_story": [
+  "Christmas week: sales fell 59% to $59,094 from $144,474 as gift demand ended.",
+  "Monday Dec 21 was the top day ($10,480) and Thursday Dec 24 the lowest ($6,774); Saturday recovered to $9,485.",
+  "The Kit fell 56% to $27,883 and the Popper 55% to $12,232; every flavor sachet fell 61–69%."
+ ],
+ "refunds_title": "Refund rate up to 5.1%",
+ "refunds": [
+  "Refund money was $1,511 vs $2,007 last week, but on far fewer orders (rate 5.1% vs 3.0%).",
+  "The Popper had 25 refunded units ($536); Butter Pop bags had 38 ($430) against 1 sold."
+ ],
+ "pacing_reco": "December is $475,508 through Dec 27 vs $1,067,733 for the same days last year (55% behind); at $17,611 a day it paces to about $546.0K vs $1.10M last December.",
+ "ads_context": [
+  "Ad spend fell 46% to $10,154 and ad sales 50% to $31,545, so ACoS rose to 32.2% from 30.0% and ROAS slipped to 3.1 from 3.3.",
+  "Spend dropped to $601 on Saturday and $531 on Sunday from $2,474 on Monday; TACoS rose to 17.2% from 13.1%."
+ ],
+ "ads_strategy": [
+  "Brand defense: $1,851 (−49%) at 15.9% ACoS, 336 orders. Branded keywords: $4,198 (−49%) at 38.8%, 304 orders.",
+  "Category keywords: $1,998 (−47%) at 60.6% ACoS, 110 orders. Auto: $409 at 44.2%. Competitor: $235 at 21.9%.",
+  "Sponsored Brands ran at 49.7% and SB Video at 70.1% ACoS; Sponsored Products ran at 22.7%."
+ ],
+ "bid_moves": [
+  "Scale defense product targets: brand/multi $909 for $5,417 (16.8%) and Kits + Popper $424 for $4,128 (10.3%).",
+  "Lower Flavor-Wrapped branded bids: one exact campaign spent $513 for $728 (70.5%), a phrase one $448 for $560 (80.0%).",
+  "Cut 32 no-sale campaigns ($230 this week)."
+ ],
+ "coupons": [
+  "This week: no coupon redemptions.",
+  "Last week: no coupon redemptions.",
+  "December to date: 2 coupon redemptions."
+ ],
+ "promotions": [
+  "This week: 29 promotion orders and $72 in promotional discounts (vs 17 orders and $45 last week).",
+  "9 Subscribe & Save orders this week (24 last week)."
+ ],
+ "events": [
+  "Christmas: Dec 25. Post-holiday demand set in from Monday.",
+  "New Year: Jan 1. January promotions and deals: to confirm with the account team.",
+  "Priority: keep spend matched to post-holiday demand."
+ ],
+ "reviews_title": "No new reviews in 90 days",
+ "reviews_body": [
+  "Sellerise found no reviews dated in the last 90 days for the 5 review ASINs it tracks.",
+  "Current ratings: Flavor-Wrapped 4.6, Popper 4.3, Pop Cups 4.3, Popcorn bags 4.2, Gift Set 3.9."
+ ],
+ "reviews_reco": [
+  "Check that review requests are running for the Flavor-Wrapped line (1,232 units this week).",
+  "Read Popper and Butter Pop bag return reasons: 63 units came back between them."
+ ],
+ "recommendations": [
+  [
+   "Ads",
+   "Lower branded SB bids: “opopop” exact ran at 81.1% and phrase at 83.8% ACoS.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Trim category keywords running at 60.6% ACoS (SP “popcorn” exact $331 for $404).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Keep defense product targets funded (15.9% ACoS, 336 orders) and pause the 32 no-sale campaigns ($230).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Add the 10 harvestable search terms as exact keywords; review the 6 negative candidates.",
+   "Ads team",
+   "Next week"
+  ],
+  [
+   "Account health",
+   "Look into Popper refunds (25 units, $536) and the 30 hijacker alerts in 30 days.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Inventory sheet still shows the Popper at 0 available (1,934 inbound) though it sold 484 units: refresh the sheet.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Restock Pop Cups 6-Packs and the Gift Set, both at 0 units with nothing inbound.",
+   "Account team",
+   "Next week"
+  ]
+ ],
+ "position": [
+  "December is $475.5K through Dec 27, above all of November ($261.5K) but 55% behind last year.",
+  "Christmas week fell to $59.1K; ad spend fell 46% but ACoS rose to 32.2%."
+ ],
+ "next_steps": [
+  "Trim branded SB and category bids.",
+  "Keep defense campaigns funded.",
+  "Check Popper refunds and hijackers.",
+  "Plan January promotions."
+ ],
+ "data_ask": [
+  "Inventory sheet update with current FBA stock.",
+  "Pop Cups 6-Pack and Gift Set restock plan.",
+  "January deal and coupon plan.",
+  "Popper and Kit inbound ETAs."
+ ]
+}
