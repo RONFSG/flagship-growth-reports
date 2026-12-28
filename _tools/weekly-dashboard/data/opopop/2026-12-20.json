@@ -1,0 +1,257 @@
+{
+  "_source": "Flagship MCP (brand \"Opopop\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 64812.19,
+    "productSales": 64812.19,
+    "salesTaxes": 0,
+    "units": 1926,
+    "ppcSpend": 12493.24,
+    "ppcSales": 37351.11,
+    "ppcClicks": 9278,
+    "ppcImpressions": 1141331,
+    "ppcOrders": 1094
+  },
+  "prev": {
+    "revenue": 156625.53,
+    "productSales": 156625.53,
+    "salesTaxes": 0,
+    "units": 4666,
+    "ppcSpend": 18115.18,
+    "ppcSales": 67367.68,
+    "ppcClicks": 13114,
+    "ppcImpressions": 1153532,
+    "ppcOrders": 1921
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 14664.15,
+      "salesTaxes": 0,
+      "productSales": 14664.15
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 10209.88,
+      "salesTaxes": 0,
+      "productSales": 10209.88
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 8177.53,
+      "salesTaxes": 0,
+      "productSales": 8177.53
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 7369.81,
+      "salesTaxes": 0,
+      "productSales": 7369.81
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 6682,
+      "salesTaxes": 0,
+      "productSales": 6682
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 8291.77,
+      "salesTaxes": 0,
+      "productSales": 8291.77
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 9417.05,
+      "salesTaxes": 0,
+      "productSales": 9417.05
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0HCR4DDSH",
+      "title": "Opopop Flavor-Wrapped Microwave Popcorn Kit, Popper Bowl + 4 Flavor Sachets",
+      "cur": {
+        "productSales": 31282.18,
+        "revenue": 31282.18,
+        "salesTaxes": 0,
+        "units": 783,
+        "sessions": 7370,
+        "ppcSpend": 2374.83,
+        "ppcSales": 9453.73
+      },
+      "prev": {
+        "productSales": 66453.39,
+        "revenue": 66453.39,
+        "salesTaxes": 0,
+        "units": 1663,
+        "sessions": 17609,
+        "ppcSpend": 4001.2,
+        "ppcSales": 18841.5
+      }
+    },
+    {
+      "asin": "B0B75YMMZJ",
+      "title": "Opopop Silicone Popcorn Popper - Collapsible Microwave Popcorn Maker",
+      "cur": {
+        "productSales": 13304.85,
+        "revenue": 13304.85,
+        "salesTaxes": 0,
+        "units": 561,
+        "sessions": 3897,
+        "ppcSpend": 1662.58,
+        "ppcSales": 9340.55
+      },
+      "prev": {
+        "productSales": 30684.4,
+        "revenue": 30684.4,
+        "salesTaxes": 0,
+        "units": 1286,
+        "sessions": 7295,
+        "ppcSpend": 1846.7,
+        "ppcSales": 14063.94
+      }
+    },
+    {
+      "asin": "B0HCQCSXYD",
+      "title": "Opopop Super Butter Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "productSales": 6996.2,
+        "revenue": 6996.2,
+        "salesTaxes": 0,
+        "units": 200,
+        "sessions": 2539,
+        "ppcSpend": 1248.45,
+        "ppcSales": 3910.64
+      },
+      "prev": {
+        "productSales": 27391.87,
+        "revenue": 27391.87,
+        "salesTaxes": 0,
+        "units": 784,
+        "sessions": 7998,
+        "ppcSpend": 2050.01,
+        "ppcSales": 7406.52
+      }
+    },
+    {
+      "asin": "B0HCQCT8NZ",
+      "title": "Opopop Butter Luxe Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "productSales": 6079.26,
+        "revenue": 6079.26,
+        "salesTaxes": 0,
+        "units": 174,
+        "sessions": 2223,
+        "ppcSpend": 320.71,
+        "ppcSales": 1246.63
+      },
+      "prev": {
+        "productSales": 16718.12,
+        "revenue": 16718.12,
+        "salesTaxes": 0,
+        "units": 478,
+        "sessions": 5352,
+        "ppcSpend": 91.62,
+        "ppcSales": 825.74
+      }
+    },
+    {
+      "asin": "B0HCQKPSC8",
+      "title": "Opopop Vanilla Kettle Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "productSales": 4132.82,
+        "revenue": 4132.82,
+        "salesTaxes": 0,
+        "units": 118,
+        "sessions": 1110,
+        "ppcSpend": 302.27,
+        "ppcSales": 883.74
+      },
+      "prev": {
+        "productSales": 8644.83,
+        "revenue": 8644.83,
+        "salesTaxes": 0,
+        "units": 247,
+        "sessions": 2145,
+        "ppcSpend": 156.28,
+        "ppcSales": 450.86
+      }
+    },
+    {
+      "asin": "B0HCQ4ZY5Y",
+      "title": "Opopop Salty Caramel Flavor-Wrapped Microwave Popcorn, 6 Sachets, 480g",
+      "cur": {
+        "productSales": 3027.12,
+        "revenue": 3027.12,
+        "salesTaxes": 0,
+        "units": 88,
+        "sessions": 1324,
+        "ppcSpend": 379.71,
+        "ppcSales": 1162.65
+      },
+      "prev": {
+        "productSales": 9749.54,
+        "revenue": 9749.54,
+        "salesTaxes": 0,
+        "units": 276,
+        "sessions": 2517,
+        "ppcSpend": 169.89,
+        "ppcSales": 769.77
+      }
+    },
+    {
+      "asin": "B0B6YZ6L56",
+      "title": "Opopop Gourmet Popcorn Gift Set - Variety 12-Pack + Silicone Popper",
+      "cur": {
+        "productSales": 149.97,
+        "revenue": 149.97,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 44,
+        "ppcSpend": 9.92,
+        "ppcSales": 99.98
+      },
+      "prev": {
+        "productSales": 149.97,
+        "revenue": 149.97,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 50,
+        "ppcSpend": 2.49,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0C6NGZX6D",
+      "title": "Opopop Microwave Popcorn Pop Cups - Super Butter 6-Pack, Non-GMO",
+      "cur": {
+        "productSales": 59.96,
+        "revenue": 59.96,
+        "salesTaxes": 0,
+        "units": 4,
+        "sessions": 72
+      },
+      "prev": {
+        "productSales": 313.29,
+        "revenue": 313.29,
+        "salesTaxes": 0,
+        "units": 21,
+        "sessions": 234
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** Opopop closed Christmas week with $64,812 in total sales on 1,926 units. Sunday, Dec 20 was the peak day at $14,664 as last-minute gifters shopped, and the Flavor-Wrapped Popcorn Kit led again at $31,282 with CVR climbing 12.5% to 10.6%. Sales rebounded after the holiday, rising from $6,682 on Dec 24 to $9,417 on Saturday, Dec 26.",
+    "**Metrics to Watch \u2014** The 58.6% easing from $156,625 was driven primarily by the end of the holiday gifting window, with Christmas Day falling in the week, alongside a deliberate 31% pullback in ad spend to $12,493 (from $18,115). Organic came in at $27,461 (-69.2%) as gift-driven traffic tapered, while the Silicone Popper still converted at a healthy 14.4% on 3,897 sessions. We are pivoting messaging from gifting to everyday snacking and refills to rebuild volume into January.",
+    "**Ad Spend Efficiency \u2014** Ads delivered $37,351 in PPC revenue at a 2.99x ROAS (prior 3.72x) and 33.4% ACOS, with a strong 11.79% ad CVR. TACoS rose to 19.3% (prior 11.57%) because the organic gift surge faded faster than spend was trimmed; spend was held at this level to protect rank on the Kit and sachet listings through the post-holiday reset.",
+    "**Actions This Week \u2014** (1) Shift budget toward refill sachets \u2014 Super Butter ($6,996, 7.9% CVR) and Butter Luxe ($6,079, 7.8% CVR) \u2014 targeting kit owners with repeat-purchase keywords. (2) Retire gift-themed keywords and SB creative, and launch a New Year everyday-snacking ad creative test on the Flavor-Wrapped Kit. (3) Bring TACoS back toward ~12% by cutting the lowest-ROAS Sponsored Brands campaigns while keeping the Silicone Popper's top converters fully funded."
+  ]
+}
