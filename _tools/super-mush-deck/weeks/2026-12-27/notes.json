@@ -1,0 +1,111 @@
+{
+ "_week": "2026-12-21 to 2026-12-27 (Week 52). Written from this week's numbers.",
+ "week_story": [
+  "Christmas week: sales fell 17% to $10,392 from $12,479, on 378 orders (457 last week).",
+  "Tuesday Dec 22 was the top day ($1,845) and Thursday Dec 24 the lowest ($977); Sunday recovered to $1,691.",
+  "Daily Sleep, the top item, held at $4,126 (−6%) and Passion at $2,397 (−7%); Energy fell 37% to $883."
+ ],
+ "refunds_title": "Refunds steady at 6 units",
+ "refunds": [
+  "6 units were refunded ($116) vs 6 ($91) last week.",
+  "The rate was 1.6% vs 1.3% on fewer orders."
+ ],
+ "pacing_reco": "December is $37,348 through Dec 27 vs $31,774 for the same days last year (18% ahead); at $1,383 a day it paces to about $42.9K vs $36.1K last December and $39.3K in November.",
+ "ads_context": [
+  "Ad spend fell 43% to $2,208 and ad sales 45% to $2,007, so ACoS rose to 110.0% from 104.8%; ROAS was 0.91 vs 0.95.",
+  "Spend fell to about $100 a day from Christmas Day; TACoS improved to 21.2% from 30.8% and net payout rose 25% to $4,608."
+ ],
+ "ads_strategy": [
+  "Category keywords: $1,239 (−50%) at 163.9% ACoS, 32 orders. Auto: $378 at 177.4%, 8 orders.",
+  "Branded keywords: $275 at 36.5% ACoS, 27 orders: the only strategy near break-even.",
+  "Sponsored Products ran at 131.6% ACoS; Sponsored Brands at 38.2%."
+ ],
+ "bid_moves": [
+  "Scale a 60-count branded exact campaign: $22.75 for $107.97 (21.1%).",
+  "Cut or lower “creatine gummies” exact ($298 for $50) and “mushroom gummies” exact ($263 for $102).",
+  "Pause 46 no-sale campaigns ($417 this week)."
+ ],
+ "coupons": [
+  "This week: 11 coupon orders.",
+  "Last week: 17 coupon orders.",
+  "December to date: 42 coupon orders."
+ ],
+ "promotions": [
+  "This week: 54 promotion orders and $306 in promotional discounts (vs 84 orders and $523 last week).",
+  "119 Subscribe & Save orders this week (130 last week)."
+ ],
+ "events": [
+  "Christmas: Dec 25. Sales dipped around the holiday and recovered by Sunday.",
+  "New Year wellness demand starts Jan 1: plan January deals and coupons with the account team.",
+  "Priority: the 10-count gummies have about 4.7 weeks of available stock."
+ ],
+ "reviews_title": "Review data not available",
+ "reviews_body": [
+  "Sellerise blocked the review request for SuperMush: review insights are switched off for AI tools in this account's Sellerise settings.",
+  "So this slide has no star rating, review count or negative-review data this week."
+ ],
+ "reviews_reco": [
+  "Turn on review insights for AI tools in Sellerise (Settings → AI Integrations → Permission Control).",
+  "Sellerise logged 2 star-rating drops and 1 negative-feedback alert in the last 30 days: check them in Seller Central."
+ ],
+ "recommendations": [
+  [
+   "Ads",
+   "Cut “creatine gummies” exact ($298 for $50, 597% ACoS) and lower “mushroom gummies” exact (257%).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Pause the 46 campaigns with spend and no sales ($417 this week).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Lower auto bids: $378 at 177.4% ACoS for 8 orders.",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Move budget to branded keywords (36.5% ACoS, 27 orders) and Sponsored Brands (38.2%).",
+   "Ads team",
+   "Next week"
+  ],
+  [
+   "Inventory",
+   "Plan a 10-count restock: about 4.7 weeks available, nothing inbound.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Account health",
+   "Review the 7 title and 7 listing price alerts and 9 reimbursable-unit alerts from the last 30 days.",
+   "Account team",
+   "Next week"
+  ],
+  [
+   "Data",
+   "Switch on review insights and Search Query Performance for AI tools in Sellerise.",
+   "Account team",
+   "This week"
+  ]
+ ],
+ "position": [
+  "December is $37.3K through Dec 27, 18% ahead of last year and pacing to $42.9K.",
+  "Christmas week fell 17% to $10.4K; ad spend fell 43% but ACoS was still 110.0%."
+ ],
+ "next_steps": [
+  "Cut category keywords above 150% ACoS.",
+  "Pause the 46 no-sale campaigns.",
+  "Plan the 10-count restock.",
+  "Set January promotions."
+ ],
+ "data_ask": [
+  "Sellerise review insights switched on for AI tools.",
+  "Search Query Performance access switched on for AI tools.",
+  "10-count and Daily Greens inbound plan.",
+  "January promotion plan."
+ ]
+}
