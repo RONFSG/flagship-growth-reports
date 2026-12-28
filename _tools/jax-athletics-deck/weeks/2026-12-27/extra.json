@@ -1,0 +1,416 @@
+{
+ "_source": "Sellerise MCP, account JAX Atheltics, marketplace US, pulled 2026-12-28 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 8076.21,
+   "units": 140,
+   "orders": 140,
+   "impressions": 305508,
+   "clicks": 1502,
+   "refundUnits": 8,
+   "refundRate": 5.71,
+   "spend": 1353.3,
+   "adSales": 3157.11,
+   "acos": 42.87,
+   "tacos": 16.76
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 11086.62,
+   "units": 259,
+   "orders": 254,
+   "impressions": 318398,
+   "clicks": 2064,
+   "refundUnits": 13,
+   "refundRate": 5.12,
+   "spend": 2051.43,
+   "adSales": 4874.81,
+   "acos": 42.08,
+   "tacos": 18.5
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 13717.41,
+   "units": 309,
+   "orders": 302,
+   "impressions": 355388,
+   "clicks": 2717,
+   "refundUnits": 9,
+   "refundRate": 2.98,
+   "spend": 2227.77,
+   "adSales": 8242.09,
+   "acos": 27.03,
+   "tacos": 16.24
+  },
+  {
+   "label": "Dec 21 – 27",
+   "revenue": 6550.19,
+   "units": 141,
+   "orders": 141,
+   "impressions": 315890,
+   "clicks": 2345,
+   "refundUnits": 14,
+   "refundRate": 9.93,
+   "spend": 1749.73,
+   "adSales": 3874.81,
+   "acos": 45.16,
+   "tacos": 26.71,
+   "net": 2740.55,
+   "refunds": 483.36,
+   "adOrders": 87,
+   "cpc": 0.75,
+   "cvr": 3.71
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-27",
+  "days": 27,
+  "revenue": 36249.53,
+  "units": 773,
+  "orders": 761,
+  "spend": 6902.73,
+  "adSales": 20753.81,
+  "acos": 33.26,
+  "tacos": 19.04,
+  "refundRate": 5.78
+ },
+ "mtdLY": {
+  "revenue": 103088.97,
+  "units": 1822,
+  "orders": 1804,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 3.82
+ },
+ "daily": [
+  [
+   "2026-12-14",
+   2037.94,
+   392.86,
+   967.48,
+   49,
+   25
+  ],
+  [
+   "2026-12-15",
+   1168.88,
+   332.07,
+   627.47,
+   26,
+   14
+  ],
+  [
+   "2026-12-16",
+   1492.09,
+   224.6,
+   1032.47,
+   34,
+   27
+  ],
+  [
+   "2026-12-17",
+   2250.67,
+   297.78,
+   1522.4,
+   48,
+   31
+  ],
+  [
+   "2026-12-18",
+   2914.12,
+   322.08,
+   1734.88,
+   57,
+   36
+  ],
+  [
+   "2026-12-19",
+   2068.24,
+   323.14,
+   1204.94,
+   48,
+   30
+  ],
+  [
+   "2026-12-20",
+   1785.47,
+   335.24,
+   1152.45,
+   40,
+   26
+  ],
+  [
+   "2026-12-21",
+   1267.66,
+   303.95,
+   754.98,
+   29,
+   18
+  ],
+  [
+   "2026-12-22",
+   1010.99,
+   259.62,
+   747.49,
+   24,
+   19
+  ],
+  [
+   "2026-12-23",
+   768.18,
+   212.57,
+   282.48,
+   18,
+   7
+  ],
+  [
+   "2026-12-24",
+   410.32,
+   165.35,
+   287.48,
+   9,
+   6
+  ],
+  [
+   "2026-12-25",
+   1445.93,
+   317.37,
+   857.43,
+   26,
+   16
+  ],
+  [
+   "2026-12-26",
+   814.11,
+   232.05,
+   459.98,
+   16,
+   10
+  ],
+  [
+   "2026-12-27",
+   833,
+   258.82,
+   484.97,
+   19,
+   11
+  ]
+ ],
+ "searchTerms": {
+  "total": 337,
+  "winners": 7,
+  "harvest": 1,
+  "negative": 5,
+  "noPurchase": 7,
+  "rows": [
+   [
+    "jax batting gloves",
+    "SP",
+    17131,
+    269,
+    20,
+    259.26,
+    934.95
+   ],
+   [
+    "jax batting gloves",
+    "SB",
+    1275,
+    50,
+    7,
+    93.64,
+    417.46
+   ],
+   [
+    "jax batting gloves youth",
+    "SB",
+    253,
+    20,
+    5,
+    35.63,
+    227.49
+   ],
+   [
+    "jax batting gloves youth",
+    "SP",
+    1271,
+    30,
+    6,
+    29.12,
+    217.5
+   ],
+   [
+    "jax pro cuff batting gloves",
+    "SP",
+    106,
+    13,
+    3,
+    9.08,
+    179.98
+   ],
+   [
+    "jax athletics batting gloves",
+    "SB",
+    5412,
+    5,
+    2,
+    8.54,
+    80
+   ],
+   [
+    "jax batting gloves long cuff",
+    "SB",
+    8,
+    2,
+    1,
+    1.22,
+    40
+   ],
+   [
+    "jax+batting",
+    "SB",
+    2,
+    1,
+    1,
+    1.68,
+    40
+   ]
+  ],
+  "category": [
+   [
+    "baseball batting gloves",
+    "SP",
+    24406,
+    137,
+    6,
+    158.23,
+    294.98
+   ],
+   [
+    "batting gloves",
+    "SP",
+    19114,
+    109,
+    4,
+    97.94,
+    135
+   ],
+   [
+    "bruce bolt batting gloves",
+    "SP",
+    8765,
+    58,
+    3,
+    54.56,
+    115
+   ],
+   [
+    "batting gloves",
+    "SB",
+    1618,
+    14,
+    3,
+    14.23,
+    115
+   ],
+   [
+    "motivate sportz batting gloves",
+    "SP",
+    5,
+    1,
+    1,
+    1,
+    40
+   ]
+  ]
+ },
+ "targets": {
+  "total": 110,
+  "winners": 14,
+  "needsAttention": 33,
+  "highAcos": 8,
+  "noSales": 6,
+  "lowCtr": 8,
+  "rows": [
+   [
+    "batting gloves",
+    "Phrase",
+    "Category",
+    197.88,
+    190,
+    104.15,
+    181,
+    5
+   ],
+   [
+    "baseball batting gloves",
+    "Exact",
+    "Category",
+    129.97,
+    257.48,
+    50.48,
+    116,
+    5
+   ],
+   [
+    "audiences-likely-interested-in-ad (SD)",
+    "Audience",
+    "Category",
+    82.64,
+    79.99,
+    103.31,
+    549,
+    1
+   ],
+   [
+    "batting gloves",
+    "Exact",
+    "Category",
+    98.51,
+    135,
+    72.97,
+    110,
+    4
+   ],
+   [
+    "bruce bolt batting gloves",
+    "Phrase",
+    "Category",
+    68.51,
+    115,
+    59.57,
+    74,
+    3
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 4417,
+  "actionable": 455,
+  "critical": 103,
+  "warning": 352,
+  "byType": {
+   "Listing price": 1857,
+   "Listing images": 1388,
+   "Title": 357,
+   "Parent ASIN changed": 345,
+   "Inactive": 199,
+   "Buy Box lost": 102,
+   "Buy Box gained": 84,
+   "Bullets": 27,
+   "Category": 23,
+   "Description": 14,
+   "Child ASINs changed": 7,
+   "Badge gained": 6,
+   "Title differentiation": 5,
+   "Badge lost": 2,
+   "Suppressed": 1
+  }
+ }
+}
