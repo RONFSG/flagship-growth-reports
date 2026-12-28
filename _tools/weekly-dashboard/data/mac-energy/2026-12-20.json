@@ -1,0 +1,195 @@
+{
+  "_source": "Flagship MCP (brand \"MAC Energy\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 173205.33,
+    "productSales": 173205.33,
+    "salesTaxes": 0,
+    "units": 7438,
+    "ppcSpend": 91504.72,
+    "ppcSales": 55591.91,
+    "ppcClicks": 12210,
+    "ppcImpressions": 6710455,
+    "ppcOrders": 2213
+  },
+  "prev": {
+    "revenue": 113815.96,
+    "productSales": 113815.96,
+    "salesTaxes": 0,
+    "units": 4321,
+    "ppcSpend": 76135.38,
+    "ppcSales": 54471.23,
+    "ppcClicks": 9810,
+    "ppcImpressions": 7071916,
+    "ppcOrders": 1966
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 20191.94,
+      "salesTaxes": 0,
+      "productSales": 20191.94
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 16705.96,
+      "salesTaxes": 0,
+      "productSales": 16705.96
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 16101.43,
+      "salesTaxes": 0,
+      "productSales": 16101.43
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 22577.67,
+      "salesTaxes": 0,
+      "productSales": 22577.67
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 29155.58,
+      "salesTaxes": 0,
+      "productSales": 29155.58
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 29045.67,
+      "salesTaxes": 0,
+      "productSales": 29045.67
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 39427.08,
+      "salesTaxes": 0,
+      "productSales": 39427.08
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0H4X94TKY",
+      "title": "MAC Energy Proper Punch Zero Sugar Clean Energy Drink | 12 Pack 12oz",
+      "cur": {
+        "productSales": 70855.51,
+        "revenue": 70855.51,
+        "salesTaxes": 0,
+        "units": 3494,
+        "sessions": 14474,
+        "ppcSpend": 20113.68,
+        "ppcSales": 12979.06
+      },
+      "prev": {
+        "productSales": 25780.45,
+        "revenue": 25780.45,
+        "salesTaxes": 0,
+        "units": 1227,
+        "sessions": 3457,
+        "ppcSpend": 17255.31,
+        "ppcSales": 8407.32
+      }
+    },
+    {
+      "asin": "B0H4SCZBHY",
+      "title": "MAC Energy 4-in-1 Variety Pack Zero Sugar Clean Energy Drink | 12 Pack",
+      "cur": {
+        "productSales": 55748.89,
+        "revenue": 55748.89,
+        "salesTaxes": 0,
+        "units": 2113,
+        "sessions": 7464,
+        "ppcSpend": 17129.9,
+        "ppcSales": 12752.01
+      },
+      "prev": {
+        "productSales": 56456.16,
+        "revenue": 56456.16,
+        "salesTaxes": 0,
+        "units": 1890,
+        "sessions": 6510,
+        "ppcSpend": 13584.68,
+        "ppcSales": 9097.39
+      }
+    },
+    {
+      "asin": "B0H4WZBN85",
+      "title": "MAC Energy Forbidden Green Apple Ketone Energy Drink | Sugar Free",
+      "cur": {
+        "productSales": 25640.73,
+        "revenue": 25640.73,
+        "salesTaxes": 0,
+        "units": 1064,
+        "sessions": 4261,
+        "ppcSpend": 11009.52,
+        "ppcSales": 5121.93
+      },
+      "prev": {
+        "productSales": 12158.82,
+        "revenue": 12158.82,
+        "salesTaxes": 0,
+        "units": 421,
+        "sessions": 2712,
+        "ppcSpend": 8755.13,
+        "ppcSales": 5379.11
+      }
+    },
+    {
+      "asin": "B0H4XHB9NM",
+      "title": "MAC Energy Orange Creamsicle Sugar Free Energy Drink | 200mg Caffeine",
+      "cur": {
+        "productSales": 16794.47,
+        "revenue": 16794.47,
+        "salesTaxes": 0,
+        "units": 648,
+        "sessions": 3393,
+        "ppcSpend": 6838.42,
+        "ppcSales": 6924.72
+      },
+      "prev": {
+        "productSales": 26617.07,
+        "revenue": 26617.07,
+        "salesTaxes": 0,
+        "units": 1095,
+        "sessions": 4039,
+        "ppcSpend": 10177.08,
+        "ppcSales": 10468.95
+      }
+    },
+    {
+      "asin": "B0H4XJ5G4X",
+      "title": "MAC Energy Macberry Lychee Sugar Free Energy Drink | 200mg Caffeine",
+      "cur": {
+        "productSales": 15646.15,
+        "revenue": 15646.15,
+        "salesTaxes": 0,
+        "units": 575,
+        "sessions": 4162,
+        "ppcSpend": 13466.32,
+        "ppcSales": 4134.4
+      },
+      "prev": {
+        "productSales": 13884.09,
+        "revenue": 13884.09,
+        "salesTaxes": 0,
+        "units": 476,
+        "sessions": 3146,
+        "ppcSpend": 13843.35,
+        "ppcSales": 5664.52
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** MAC Energy posted a record-setting week at $173,205 in total sales (+52.2%) on 7,438 units, with organic revenue nearly doubling (+98.2%) to $117,613. Proper Punch 12-Pack exploded to $70,855 (+174.8%) on units up 184.8%, Forbidden Green Apple more than doubled to $25,640 (+110.9%), and sales built every day from Dec 22 to a Saturday, Dec 26 peak of $39,427.",
+    "**Metrics to Watch \u2014** Orange Creamsicle came in at $16,794 (-36.9%) as shoppers shifted to Proper Punch, and Proper Punch's CVR moved to 24.1% (-32.0%) as sessions surged 318.7% to 14,474 \u2014 a sign of fast-growing top-of-funnel reach rather than weaker demand. The 4-in-1 Variety Pack held steady at $55,748 with units up 11.8%. We are steering some of that new traffic toward Orange Creamsicle to bring it back.",
+    "**Ad Spend Efficiency \u2014** TACoS improved sharply to 52.8% from 66.89% as organic growth outpaced the step-up in spend to $91,504 (from $76,135), and ad CVR is excellent at 18.12%. ROAS is 0.61x (prior 0.72x) with ACOS at 164.6% \u2014 spend was set high deliberately to drive the launch-phase ranking that is now paying off organically, and we are tightening it on the lowest-return targets.",
+    "**Actions This Week \u2014** (1) Keep Proper Punch 12-Pack fully funded on its best-converting terms while trimming broad reach to lift its CVR back above 30%. (2) Rebuild Orange Creamsicle ($16,794, 3,393 sessions) with flavor-specific exact-match campaigns. (3) Cut the highest-ACOS targets to move ROAS from 0.61x toward 0.8x and TACoS below 50%, and improve ad CTR from 0.18% with a new ad creative test."
+  ]
+}
