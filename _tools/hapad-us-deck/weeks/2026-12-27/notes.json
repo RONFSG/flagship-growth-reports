@@ -1,0 +1,73 @@
+{
+  "_week": "2026-12-21 to 2026-12-27 (Week 52). Written from this week's numbers.",
+  "week_story": [
+    "Christmas week: sales fell 17% to $12,837 (from $15,495), with the dip on Dec 23-25 ($1,802, $1,296, $1,248 a day).",
+    "Metatarsal Pads, the biggest line, did $6,630 vs $7,976 (-17%); Morton's Neuroma Pads (-44%) and Long. Arch Pads (-40%) fell hardest.",
+    "Metatarsal Bars (+7%) and the Posting Heel Wedge (+6%) grew."
+  ],
+  "refunds_title": "Refunds eased",
+  "refunds": [
+    "Refunds were $894 on 50 units (7.3% refund rate), down from $960 and 8.7% last week."
+  ],
+  "pacing_reco": "December is $58.8K through the 27th, 75% ahead of the same days last year ($33.5K), and pacing to about $67.5K.",
+  "ads_context": [
+    "Ad spend fell 7% to $2,951 but ad sales fell 8% to $5,261, so ACoS held at 56.1%.",
+    "Total sales fell faster than ads, so TACoS rose from 20.5% to 23.0%. Sunday ran at 100% ACoS ($404 spend, $404 ad sales)."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $1,118 spend, $2,646 sales, 112 orders (42.2% ACoS).",
+    "Category keywords: $994 for $1,438 (69.1% ACoS); auto: $694 for $1,057 (65.6%). Competitor targeting lost money (132% ACoS)."
+  ],
+  "bid_moves": [
+    "Keep funding “hapad” (phrase): $317 spent for $1,479 and 53 orders (4.7x).",
+    "Lower “metatarsal pad” (SB exact, $144 for $84) and “hapad metatarsal bars” (SB broad, $231 for $250).",
+    "Pause the 30 no-sale targets ($140 this week)."
+  ],
+  "coupons": [
+    "This week: no coupon orders, the same as last week.",
+    "A coupon on the Metatarsal Pad 5/16\" could help the slow post-holiday weeks."
+  ],
+  "promotions": [
+    "This week: 106 promotion orders and $203 in promotional discounts (vs 142 orders and $272 last week).",
+    "Promotion use dropped with holiday traffic; offers are cheap to keep running."
+  ],
+  "events": [
+    "No sales event this week; Christmas Eve and Christmas Day were the slowest days.",
+    "Next: New Year and January resolution shoppers; keep branded terms funded.",
+    "Watch Scaphoid Pads stock (about 4 weeks available, 302 inbound)."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for Hapad US over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for Hapad US in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Read the newest 1-3 star reviews on Morton's Neuroma and Long. Arch Pads, the two lines that fell most."
+  ],
+  "recommendations": [
+    ["Ads", "Lower bids on “metatarsal pad” (SB exact) and “hapad metatarsal bars” (SB broad); both lost money this week.", "Ads team", "This week"],
+    ["Ads", "Pause the 30 no-sale targets ($140) and the competitor targets running at 132% ACoS.", "Ads team", "This week"],
+    ["Ads", "Add the 8 harvest-ready searches as exact keywords and negate the 2 no-sale terms after review.", "Ads team", "This week"],
+    ["Ads", "Keep budget on “hapad” phrase (4.7x) and branded exact through January.", "Ads team", "Ongoing"],
+    ["Inventory", "Confirm the 302 Scaphoid Pads inbound; about 4 weeks available at FBA.", "Account team", "This week"],
+    ["Marketing", "Plan a January coupon on the Metatarsal Pad 5/16\" to lift post-holiday sales.", "Account team", "By Jan 5"],
+    ["Account health", "Review the 62 Buy Box lost and 63 listing price alerts from the last 30 days.", "Account team", "Next week"]
+  ],
+  "position": [
+    "December is 75% ahead of last year to date and pacing to about $67.5K.",
+    "This week slowed to $12.8K with the Christmas dip across most lines."
+  ],
+  "next_steps": [
+    "Cut losing SB and no-sale targets.",
+    "Harvest the 8 converting searches.",
+    "Protect Scaphoid Pads stock.",
+    "Set a January coupon plan."
+  ],
+  "data_ask": [
+    "January coupon and promotion plan.",
+    "Scaphoid Pads inbound ETA.",
+    "Review tracking turned on in Sellerise.",
+    "Search Query Performance for the 5/16\" pad (none loaded for this week)."
+  ]
+}
