@@ -1,0 +1,381 @@
+{
+ "_source": "Sellerise MCP, account CaddyO, marketplace US, pulled 2026-12-28 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 3520.0,
+   "units": 114,
+   "orders": 101,
+   "impressions": 196039,
+   "clicks": 649,
+   "refundUnits": 5,
+   "refundRate": 4.95,
+   "spend": 940.61,
+   "adSales": 1762.27,
+   "acos": 53.37,
+   "tacos": 26.72
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 3458.92,
+   "units": 107,
+   "orders": 91,
+   "impressions": 183404,
+   "clicks": 626,
+   "refundUnits": 3,
+   "refundRate": 3.3,
+   "spend": 849.01,
+   "adSales": 1706.35,
+   "acos": 49.76,
+   "tacos": 24.55
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 4602.93,
+   "units": 147,
+   "orders": 128,
+   "impressions": 163897,
+   "clicks": 582,
+   "refundUnits": 6,
+   "refundRate": 4.69,
+   "spend": 792.49,
+   "adSales": 2813.46,
+   "acos": 28.17,
+   "tacos": 17.22
+  },
+  {
+   "label": "Dec 21 – 27",
+   "revenue": 1748.9,
+   "units": 52,
+   "orders": 50,
+   "impressions": 161857,
+   "clicks": 532,
+   "refundUnits": 2,
+   "refundRate": 4.0,
+   "spend": 727.1,
+   "adSales": 1117.86,
+   "acos": 65.04,
+   "tacos": 41.57,
+   "net": 50.9,
+   "refunds": 54.62,
+   "adOrders": 32,
+   "cpc": 1.37,
+   "cvr": 6.02
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-27",
+  "days": 27,
+  "revenue": 12228.19,
+  "units": 378,
+  "orders": 334,
+  "spend": 3134.66,
+  "adSales": 7207.32,
+  "acos": 43.49,
+  "tacos": 25.63,
+  "refundRate": 4.19
+ },
+ "mtdLY": {
+  "revenue": 2385.85,
+  "units": 89,
+  "orders": 74,
+  "spend": 0
+ },
+ "daily": [
+  [
+   "2026-12-14",
+   602.4,
+   112.16,
+   286.55,
+   17,
+   9
+  ],
+  [
+   "2026-12-15",
+   971.31,
+   112.06,
+   628.95,
+   27,
+   13
+  ],
+  [
+   "2026-12-16",
+   306.29,
+   119.25,
+   269.06,
+   10,
+   9
+  ],
+  [
+   "2026-12-17",
+   628.99,
+   115.06,
+   352.96,
+   19,
+   11
+  ],
+  [
+   "2026-12-18",
+   613.26,
+   112.37,
+   543.68,
+   18,
+   15
+  ],
+  [
+   "2026-12-19",
+   678.56,
+   111.91,
+   347.4,
+   16,
+   8
+  ],
+  [
+   "2026-12-20",
+   802.12,
+   109.68,
+   384.86,
+   21,
+   11
+  ],
+  [
+   "2026-12-21",
+   476.28,
+   114.08,
+   315.03,
+   14,
+   10
+  ],
+  [
+   "2026-12-22",
+   410.27,
+   108.91,
+   265.64,
+   11,
+   7
+  ],
+  [
+   "2026-12-23",
+   111.64,
+   93.63,
+   141.33,
+   3,
+   3
+  ],
+  [
+   "2026-12-24",
+   142.12,
+   97.36,
+   0,
+   4,
+   0
+  ],
+  [
+   "2026-12-25",
+   94.28,
+   103.05,
+   66.41,
+   4,
+   2
+  ],
+  [
+   "2026-12-26",
+   208.03,
+   108.09,
+   155.75,
+   5,
+   5
+  ],
+  [
+   "2026-12-27",
+   306.28,
+   101.98,
+   173.7,
+   9,
+   5
+  ]
+ ],
+ "searchTerms": {
+  "total": 175,
+  "winners": 3,
+  "harvest": 2,
+  "negative": 2,
+  "noPurchase": 2,
+  "rows": [
+   [
+    "icube",
+    "SP",
+    27,
+    3,
+    1,
+    2.29,
+    57.9
+   ],
+   [
+    "icube wrapsulator",
+    "SP",
+    900,
+    3,
+    0,
+    8.98,
+    0
+   ],
+   [
+    "caddyo",
+    "SP",
+    1,
+    1,
+    0,
+    1.48,
+    0
+   ]
+  ],
+  "category": [
+   [
+    "double bottle wine carrier",
+    "SB",
+    2,
+    1,
+    2,
+    1.92,
+    74.92
+   ],
+   [
+    "wine chiller travel bag",
+    "SB",
+    1,
+    1,
+    2,
+    1.22,
+    74.92
+   ],
+   [
+    "frozen can koozie",
+    "SP",
+    1,
+    1,
+    2,
+    0.87,
+    57.9
+   ],
+   [
+    "wine chiller",
+    "SB",
+    7,
+    1,
+    1,
+    1.4,
+    39.95
+   ],
+   [
+    "wine gifts",
+    "SP",
+    207,
+    4,
+    1,
+    6.72,
+    37.46
+   ]
+  ]
+ },
+ "targets": {
+  "total": 76,
+  "winners": 8,
+  "needsAttention": 24,
+  "highAcos": 4,
+  "noSales": 6,
+  "lowCtr": 15,
+  "rows": [
+   [
+    "can coolers",
+    "Phrase",
+    "Category",
+    82.55,
+    28.95,
+    285.15,
+    48,
+    1
+   ],
+   [
+    "can cooler (SB)",
+    "Exact",
+    "Category",
+    39.65,
+    0,
+    null,
+    27,
+    0
+   ],
+   [
+    "wine bag",
+    "Phrase",
+    "Category",
+    30.69,
+    74.92,
+    40.96,
+    17,
+    2
+   ],
+   [
+    "koozies",
+    "Exact",
+    "Category",
+    26.81,
+    0,
+    null,
+    12,
+    0
+   ],
+   [
+    "caddy-o wine totem (SB)",
+    "Broad",
+    "Category",
+    19.64,
+    37.46,
+    52.43,
+    12,
+    1
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "periodReviews": 0,
+  "negative": 0,
+  "note": "No reviews dated in the last 90 days; current listing ratings shown",
+  "ratings": [
+   [
+    "B0GS3N2NM3",
+    4.1
+   ],
+   [
+    "B0G3T5N7YB",
+    3.5
+   ],
+   [
+    "B0FWGYCLWB",
+    4.7
+   ]
+  ]
+ },
+ "alerts": {
+  "total": 136,
+  "actionable": 12,
+  "critical": 10,
+  "warning": 2,
+  "byType": {
+   "Listing images": 73,
+   "Listing price": 14,
+   "Title": 13,
+   "Buy Box gained": 9,
+   "Buy Box lost": 8,
+   "Reimbursable units": 7,
+   "Inactive": 5,
+   "Dimensions": 2,
+   "Description": 2,
+   "Out of stock": 1,
+   "Low stock": 1,
+   "Title differentiation": 1
+  }
+ }
+}

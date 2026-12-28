@@ -1,0 +1,107 @@
+{
+ "_week": "2026-12-21 to 2026-12-27 (Week 52). Written fresh from this week's numbers.",
+ "week_story": [
+  "Monday Dec 21 was the best day at $476 and Tuesday added $410; Christmas Day was the low at $94. Sunday recovered to $306.",
+  "Wine & travel totes were the only line up: +58% to $522 (13 units vs 8). Blue fell 72% to $337, other Regular colors 68% to $475, Black 55% to $271, Slim 82% to $144."
+ ],
+ "refunds_title": "Payout squeezed by ad spend",
+ "refunds": [
+  "Refunds were $55 (2 units, 4.0% rate) vs $174 (6 units, 4.69%) last week.",
+  "Net payout fell to $51 from $898 (2.9% margin vs 19.5%) as ad spend stayed near $730 while sales dropped."
+ ],
+ "pacing_reco": "December is at $12,228 through Dec 27 ($453 a day), pacing to about $14.0K vs November's $11,478 and $2,386 for the same days last December. Pull back spend on losing campaigns until post-holiday demand returns.",
+ "ads_context": [
+  "Ad spend fell 8% to $727; ad sales fell 60% to $1,118.",
+  "ACoS rose to 65.0% from 28.2%; TACoS to 41.6% from 17.2%. Ads drove 64% of sales."
+ ],
+ "ads_strategy": [
+  "Category keywords: $313 for $460, 14 orders (68.2% ACoS). Auto: $308 for $335, 11 orders (91.9%).",
+  "Branded keywords: $83 for $323, 8 orders (25.8%). Competitor: $23, no sales."
+ ],
+ "bid_moves": [
+  "Cut the Black Regular auto: $169 for $145 (116.8% ACoS).",
+  "Cut the brand auto ($122 for $116) and “can coolers” phrase ($83 for $29).",
+  "Blue SB video exact slipped to $90 for $174 (51.9%) from last week's best.",
+  "Pause the 10 no-sale campaigns ($79), led by competitor broad ($23)."
+ ],
+ "coupons": [
+  "This week: 0 coupon orders (0 last week)."
+ ],
+ "promotions": [
+  "This week: 10 promotion orders and $22 in discounts (vs 48 orders and $254 last week)."
+ ],
+ "events": [
+  "Christmas week: Dec 23–25 each sold under $150.",
+  "Critical alerts: Buy Box lost on the iCube Duo (Dec 22) and dimension changes on Wrapsulator Regular (Dec 24, 26).",
+  "Leather wine tote has 1 unit left and the nylon tote 0, with nothing inbound."
+ ],
+ "reviews_title": "Few review signals",
+ "reviews_body": [
+  "Listing ratings: 4.1 (sleeve family), 3.5 (Regular family), 4.7 (wine tote family).",
+  "No reviews dated in the last 90 days."
+ ],
+ "reviews_reco": [
+  "Request reviews on December orders.",
+  "Fix the Regular family listing: 3.5 stars is the lowest rating."
+ ],
+ "recommendations": [
+  [
+   "Ads",
+   "Cut bids on Black Regular auto ($169 for $145) and brand auto ($122 for $116).",
+   "Ads team",
+   "Today"
+  ],
+  [
+   "Ads",
+   "Lower “can coolers” phrase ($83 for $29); negate “koozies” and SP “can cooler” (no sales).",
+   "Ads team",
+   "Today"
+  ],
+  [
+   "Ads",
+   "Pause the 10 no-sale campaigns ($79), incl. competitor broad ($23).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Ads",
+   "Add “double bottle wine carrier” and “wine chiller travel bag” as exact (2 orders each).",
+   "Ads team",
+   "This week"
+  ],
+  [
+   "Account health",
+   "Win back the iCube Duo Buy Box; check the Wrapsulator dimension alerts.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Restock the leather (1 unit) and nylon (0) wine totes; totes were the only line up.",
+   "Account team",
+   "This week"
+  ],
+  [
+   "Inventory",
+   "Confirm Black Regular stock (out-of-stock alert Dec 20; sheet shows 96 inbound).",
+   "Account team",
+   "This week"
+  ]
+ ],
+ "position": [
+  "Sales fell 62% to $1,749 over Christmas; December is pacing to about $14.0K.",
+  "ACoS rose to 65.0% and TACoS to 41.6%; payout $51."
+ ],
+ "next_steps": [
+  "Cut losing auto and category bids.",
+  "Pause no-sale campaigns.",
+  "Restock the wine totes.",
+  "Recover the iCube Duo Buy Box."
+ ],
+ "data_ask": [
+  "Inventory sheet with a readable date.",
+  "Wine tote and Black Regular inbound plan.",
+  "COGS per item in Sellerise.",
+  "Review tracking for all ASINs."
+ ]
+}
