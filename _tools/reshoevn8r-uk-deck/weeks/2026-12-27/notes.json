@@ -1,0 +1,72 @@
+{
+  "_week": "2026-12-21 to 2026-12-27 (Week 52). Written from this week's numbers.",
+  "week_story": [
+    "Revenue fell 14.1% to £2,316 and orders fell from 93 to 78 in Christmas week.",
+    "Christmas Eve was the low day at £136; Sunday (Dec 27) was the best at £425 (8 orders).",
+    "Cleaning Kits fell 8.9% to £1,714 (49 units vs 57) and Cleaning Solution 38.3% to £388 (17 vs 28)."
+  ],
+  "refunds_title": "Refunds up",
+  "refunds": [
+    "Refunds were £53 (3.85% refund rate) vs £23 (1.08%) last week: 3 units vs 1. Gift returns usually arrive in early January."
+  ],
+  "pacing_reco": "December is 7.3% ahead of last year after 27 days (£9,043 vs £8,432) and pacing to about £10.4K, below November's £11.7K. Waterproof Shoe Spray and Shoe Trees show 0 available on the inventory sheet, with 144 and 72 inbound.",
+  "ads_context": [
+    "Spend fell 11.8% to £541 and ad sales fell 12.9% to £1,086, so ACoS held near 49.8% (49.2% last week).",
+    "TACoS was 23.4% (22.8% last week). Net payout fell 23.9% to £335."
+  ],
+  "ads_strategy": [
+    "Category keywords: £335 spent for £269 in sales (125% ACoS) and 13 orders.",
+    "Branded keywords: £72 for £472 (15.3% ACoS) and 20 orders. Auto targeting: £20 for £110."
+  ],
+  "bid_moves": [
+    "Lower SP “sneakers cleaning kit” exact (£29 for £32, 91% ACoS) and “sneaker cleaning bag” broad (£27 for £14).",
+    "Pause “sneaker cleaning kit” broad (£29, 12 clicks, no sales) and “shoe cleaning brushes” exact (£20, no sales).",
+    "Review the 50 campaigns that spent £260 with no sales."
+  ],
+  "coupons": [
+    "This week: 0 coupon orders.",
+    "Last week: 0 coupon orders."
+  ],
+  "promotions": [
+    "This week: 11 promotion orders and £23.43 in promotional discounts (vs 10 orders and £20.41 last week).",
+    "Subscribe & Save orders: 1 (vs 2)."
+  ],
+  "events": [
+    "Boxing Day sales run into the New Year; keep the Cleaning Kits funded.",
+    "New Year: Dec 31–Jan 1, then gift-card spending and returns.",
+    "Priority: get Waterproof Shoe Spray (144 inbound) and Shoe Trees (72 inbound) checked in."
+  ],
+  "reviews_title": "No review data in Sellerise",
+  "reviews_body": [
+    "Sellerise returned no review records, rating trend or negative reviews for the Reshoevn8r UK products over the last 90 days.",
+    "That means the review tracker isn't pulling for this account, not that there were no reviews."
+  ],
+  "reviews_reco": [
+    "Turn on review tracking for the UK account in Sellerise (or pull Amazon's Customer Reviews report).",
+    "Sellerise shows 5 actionable alerts (3 critical) in 30 days: 2 Buy Box losses, 2 low stock and 3 inactive listings."
+  ],
+  "recommendations": [
+    ["Ads", "Cut category keyword spend: £335 for £269 in sales (125% ACoS); start with “sneaker cleaning kit” broad and “sneaker cleaning bag” broad.", "Ads team", "This week"],
+    ["Ads", "Move budget to branded keywords: £472 in sales from £72 (15.3% ACoS).", "Ads team", "This week"],
+    ["Ads", "Pause or trim the 50 no-sale campaigns (£260 this week).", "Ads team", "This week"],
+    ["Inventory", "Confirm check-in dates for Waterproof Shoe Spray (144 inbound) and Shoe Trees (72 inbound), both 0 available on the sheet.", "Account team", "This week"],
+    ["Product", "Check why Cleaning Solution fell 38.3% (17 units vs 28).", "Account team", "This week"],
+    ["Account health", "Clear the 3 inactive listings and 2 Buy Box losses in Sellerise alerts.", "Account team", "This week"]
+  ],
+  "position": [
+    "Week 52 came in at £2,316, down 14.1%, with ACoS at 49.8% and TACoS at 23.4%.",
+    "December is 7.3% ahead of last year to date and pacing to about £10.4K."
+  ],
+  "next_steps": [
+    "Cut high-ACoS category spend.",
+    "Shift budget to branded keywords.",
+    "Get Spray and Shoe Trees back in stock.",
+    "Plan January promotions."
+  ],
+  "data_ask": [
+    "Inbound check-in dates for Spray and Shoe Trees.",
+    "Updated inventory sheet.",
+    "January deal and coupon plan.",
+    "Review tracking turned on in Sellerise."
+  ]
+}

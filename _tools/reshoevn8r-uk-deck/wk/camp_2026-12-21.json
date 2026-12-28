@@ -1,0 +1,771 @@
+{
+ "names": {
+  "40623384640674": "Soft Bristle / SP / KW / Shoe Cleaning Brush / Category / Exact / B08HPLCN9V / FSG",
+  "47327207393001": "Sneaker Laundry Bag / SP / KW / Shoe Washing Bag / Category / Broad / B09CX6ZJY1 / FSG",
+  "90739725367739": "Essential Kit / SP / SKW / sneakers cleaning kit / Category / Exact / B08CSXXX5M / FSG",
+  "78018781562992": "Refresh Kit / SBV / KW / suede shoe cleaner / Category / phrase /  B0CTGGJ98X / FSG",
+  "380128083175433": "Refresh Kit / SP / KW / Category / Broad / B0CTGGJ98X / FG",
+  "216141538845495": "Soft Bristle / SP / KW / Shoe Cleaning Brush / Category / Broad / B08HPLCN9V / FSG",
+  "373983268168916": "Signature Kit | SP | PT | Defensive | Brand | B08RS7P59K | FG",
+  "35650756899796": "Repel | SP | KW | spray | Category | Phrase | B08TFDN7F3 | FG",
+  "131765159472619": "Solution / SP / KW / Shoe Cleaning / Category / Phrase / B0FCKD54WY / FSG",
+  "424496462116866": "Essential Kit / SP / KW / reshoev8r / Brand / Exact / B08CSXXX5M / FSG",
+  "393337709626508": "Refresh Kit | SP | KW | Category | LV | Phrase | B0CTGGJ98X | FG",
+  "392198791957007": "Essential Kit | SP | Defensive | Brand | B08CSXXX5M | FG",
+  "411581430222942": "Solution / SP / Defensive / Brand / B08DNG8XQZ / FSG",
+  "227490338532920": "Dry Suede Kit / SP / KW / Shoe Cleaning Brush / Category / Phrase / B08H5XPWQD / FSG",
+  "235063915727924": "Signature Kit / SP / SKW / suede cleaner kit / Category / Exact / B08RS7P59K / FSG",
+  "121650551738489": "Refresh Kit / SBV / KW / suede shoe cleaner / Category / Exact /  B0CTGGJ98X / FSG",
+  "75491914153914": "Soft Bristle / SP / KW / Shoe Cleaning Brush / Category / Phrase / B08HPLCN9V / FSG",
+  "7442363394069": "Solution  / SBV / KW / suede shoe cleaner / Category / Exact / B08DNG8XQZ / FSG",
+  "361743885338170": "Solution / SP / KW / Reshoevn8r / Brand / Exact / B08DNG8XQZ / FSG",
+  "414222541647977": "Original Kit / SP / KW /  suede cleaner / Category / Phrase / B08B5HQXJ5 / FSG",
+  "16725798423980": "Sneaker Laundry Bag / SP / Auto / Category / B09CX6ZJY1 / FSG",
+  "208305552400528": "Repel / SP / SKW / water and stain repellent for shoes / Category / Exact / B08TFDN7F3 / FG",
+  "432014328053070": "Original Kit | SP | Defensive | Brand | B0CTGGJ98X | FG",
+  "23806912696905": "Solution / SP / KW / Reshoevn8r / Brand / Exact / B0FCKD54WY / FSG",
+  "258002454122204": "Solution  / SBV / KW / reshoevn8r / Brand / Exact / B08DNG8XQZ / FSG",
+  "510157304350483": "Sneaker Laundry Bag | SP | KW | Brand | Phrase | B09CX6ZJY1 | FG",
+  "48875174228155": "Nubuck Suede Kit / SP / KW / Shoe Cleaning Kit / Category / Exact / B0BFG3FVZT / FSG",
+  "60775638030379": "Essential Kit / SP / SKW / shoe cleaning kit / Category / Exact / B08CSXXX5M / FSG",
+  "156160603734106": "Dry Suede Kit / SP / Auto / Category / B08H5XPWQD / FSG",
+  "268882685869747": "Solution / SP / KW / suede cleaner / Category / Broad / B08DNG8XQZ / FSG",
+  "537781756284766": "Signature Kit | SP | Auto | Close | Category | B08RS7P59K | FG",
+  "10427114152598": "Solution / SP / KW /  shoe cleaner / Category / Exact / B0FCKD54WY / FSG",
+  "558620971902238": "Refresh Kit / SP / Auto / Category / B0CTGGJ98X /  FSG",
+  "189622605073839": "Solution  / SBV / KW / reshoevn8r / Brand / Phrase / B08DNG8XQZ / FSG",
+  "220595076695581": "Dry Suede Kit / SP / KW / Reshoevn8r / Brand / Phrase / B08H5XPWQD / FSG",
+  "327510558751809": "Essential Kit | SP | KW | Category | HV | Phrase | B08CSXXX5M | FG",
+  "82307064373432": "Shoe Laundry Sheets / SP / KW / Shoe Wash Detergent / Category / Broad / B0FS38VB88 / FSG",
+  "420499578664435": "Essential Kit | SBv | KW | Category | LV | Phrase | B08CSXXX5M | FG",
+  "351465706723384": "Refresh Kit | SP | KW | Category | MV | Phrase | B0CTGGJ98X | FG",
+  "512427373173509": "Repel | SP | KW | Brand | Exact | B08TFDN7F3 | FG",
+  "425712966805857": "Repel | SP | KW | Competitors | UGG | Phrase | B08TFDN7F3 | FG",
+  "23510785186073": "Essential Kit / SP / SKW / shoe cleaner / Category / Exact / B08CSXXX5M / FSG",
+  "346498435118609": "Original Kit / SP / KW / Reshoevn8r / Brand / Phrase / B08B5HQXJ5 / FSG",
+  "363851719974999": "Repel / SP / Defensive / Brand / B08TFDN7F3 / FSG",
+  "189699387648688": "Shoe Laundry Sheets / SP / KW / Reshoevn8r / Brand / Phrase / B0FS38VB88 / FSG",
+  "85880281069095": "Solution / SP / Auto / Category / B08DNG8XQZ / FSG",
+  "85334113276090": "Sneaker Laundry Bag / SBV / KW / reshoevn8r  / Brand / Exact / B09CX6ZJY1 / FSG",
+  "269273990386933": "Solution / SP / KW /  suede cleaner / Category / Broad / B0FCKD54WY / FSG",
+  "370790207940549": "Original Kit / SP / KW / shoe / Category / Phrase / B08B5HQXJ5 / FSG",
+  "48836960159609": "Refresh Kit / SBV / KW / reshoevn8r / brand / Phrase /   B0CTGGJ98X / FSG",
+  "64905299228162": "Signature Kit / SP / SKW / Shoe Cleaner Kit / Category / Exact / B08RS7P59K / FSG",
+  "220947274080227": "Shoe Laundry Sheets / SP / Auto / Category / B0FS38VB88 / FSG",
+  "30376772545593": "Essential Kit / SP / SKW / trainer cleaner kit / Category / Exact / B08CSXXX5M / FSG",
+  "156804014041742": "Signature Kit / SP / SKW / white sneaker cleaner / Category / Exact / B08RS7P59K / FSG",
+  "207392540642293": "Solution / SP / Auto / Category / B0FCKD54WY / FSG",
+  "213272698328666": "Essential Kit | SP | KW | Category | Broad | B08CSXXX5M | FG",
+  "232049744971491": "Sneaker Laundry Bag / SP / KW / Reshoevn8r / Brand / Exact / B09CX6ZJY1 / FSG",
+  "265304059543468": "Nubuck Suede Kit / SP / SKW / suede shoe cleaner / Category / Exact / B0BFG3FVZT / FSG",
+  "197231169842794": "Kit / SP / KW / Competitor ( Crep Protect ) / Exact / Group / FSG",
+  "163905285024292": "Nubuck Suede Kit / SP / KW / Reshoevn8r / Brand / Exact / B0BFG3FVZT / FSG",
+  "380189698814": "Refresh Kit / SD / PT / Competitor (Jason Markk)  / Exact / B0CTGGJ98X / FSG",
+  "243945080811052": "Essential Kit / SP / SKW / white sneaker cleaner / Category / Exact / B08CSXXX5M / FSG",
+  "152199716438573": "Dry Suede Kit / SP / SKW / Gift LY / Category / Exact / Phrase / FSG",
+  "125135782819779": "Solution / SP / KW / Shoe Cleaning / Category / Phrase / B08DNG8XQZ / FSG",
+  "7218215790282": "Dry Suede Kit / SP / KW / Reshoevn8r / Brand / Exact / B08H5XPWQD / FSG",
+  "14455162737137": "Signature Kit / SP / SKW / shoe cleaning kit / Category / Exact / B08RS7P59K / FSG",
+  "90238939300814": "Sneaker Laundry Bag / SP / KW / Reshoevn8r / Brand / Phrase / B09CX6ZJY1 / FSG",
+  "148660921457658": "Shoe Laundry Sheets / SP / KW / Reshoevn8r / Brand / Exact / B0FS38VB88 / FSG",
+  "316712359600718": "Repel | SP | KW | Brand | Phrase | B08TFDN7F3 | FG",
+  "125832059747149": "Soft Bristle / SP / Auto / Category / B08HPLCN9V / FSG",
+  "408465230308342": "Original Kit / SP / Auto / Close / Category / B08B5HQXJ5 / FSG",
+  "12826033472726": "Sneaker Cleaning / SB / KW / Brand / Collection  / Phrase / B08DNG8XQZ / FSG"
+ },
+ "rows": [
+  [
+   "40623384640674",
+   "sp",
+   56.43,
+   0,
+   4157,
+   12,
+   0
+  ],
+  [
+   "47327207393001",
+   "sp",
+   35.4,
+   14.07,
+   3037,
+   21,
+   1
+  ],
+  [
+   "90739725367739",
+   "sp",
+   34,
+   58.87,
+   14096,
+   21,
+   3
+  ],
+  [
+   "78018781562992",
+   "hsaVideo",
+   30.24,
+   66.15,
+   5984,
+   38,
+   3
+  ],
+  [
+   "380128083175433",
+   "sp",
+   29.63,
+   0,
+   22435,
+   13,
+   0
+  ],
+  [
+   "216141538845495",
+   "sp",
+   29.5,
+   53.03,
+   25339,
+   17,
+   3
+  ],
+  [
+   "373983268168916",
+   "sp",
+   23.82,
+   64.89,
+   1719,
+   22,
+   2
+  ],
+  [
+   "35650756899796",
+   "sp",
+   22.19,
+   0,
+   5763,
+   6,
+   0
+  ],
+  [
+   "131765159472619",
+   "sp",
+   21.21,
+   21.57,
+   3831,
+   4,
+   1
+  ],
+  [
+   "424496462116866",
+   "sp",
+   18.45,
+   311.44,
+   2268,
+   27,
+   12
+  ],
+  [
+   "393337709626508",
+   "sp",
+   17.76,
+   16.57,
+   19601,
+   9,
+   1
+  ],
+  [
+   "392198791957007",
+   "sp",
+   13.79,
+   26.57,
+   686,
+   9,
+   1
+  ],
+  [
+   "411581430222942",
+   "sp",
+   12.7,
+   70.62,
+   429,
+   8,
+   3
+  ],
+  [
+   "227490338532920",
+   "sp",
+   12.51,
+   0,
+   8430,
+   8,
+   0
+  ],
+  [
+   "235063915727924",
+   "sp",
+   10.23,
+   0,
+   11035,
+   4,
+   0
+  ],
+  [
+   "121650551738489",
+   "hsaVideo",
+   9.49,
+   0,
+   1388,
+   10,
+   0
+  ],
+  [
+   "75491914153914",
+   "sp",
+   9.46,
+   0,
+   2264,
+   3,
+   0
+  ],
+  [
+   "7442363394069",
+   "hsaVideo",
+   7.8,
+   0,
+   548,
+   8,
+   0
+  ],
+  [
+   "361743885338170",
+   "sp",
+   7.72,
+   37.3,
+   598,
+   9,
+   2
+  ],
+  [
+   "414222541647977",
+   "sp",
+   7,
+   0,
+   4516,
+   6,
+   0
+  ],
+  [
+   "16725798423980",
+   "sp",
+   6.09,
+   0,
+   12076,
+   6,
+   0
+  ],
+  [
+   "208305552400528",
+   "sp",
+   6.06,
+   0,
+   11610,
+   3,
+   0
+  ],
+  [
+   "432014328053070",
+   "sp",
+   5.53,
+   15.73,
+   1017,
+   5,
+   1
+  ],
+  [
+   "23806912696905",
+   "sp",
+   5.47,
+   21.57,
+   1120,
+   7,
+   1
+  ],
+  [
+   "258002454122204",
+   "hsaVideo",
+   5.32,
+   0,
+   768,
+   4,
+   0
+  ],
+  [
+   "510157304350483",
+   "sp",
+   5.08,
+   0,
+   736,
+   3,
+   0
+  ],
+  [
+   "48875174228155",
+   "sp",
+   4.94,
+   0,
+   23379,
+   2,
+   0
+  ],
+  [
+   "60775638030379",
+   "sp",
+   4.59,
+   0,
+   116,
+   4,
+   0
+  ],
+  [
+   "156160603734106",
+   "sp",
+   4.51,
+   54.89,
+   6261,
+   9,
+   2
+  ],
+  [
+   "268882685869747",
+   "sp",
+   4.46,
+   0,
+   3701,
+   5,
+   0
+  ],
+  [
+   "537781756284766",
+   "sp",
+   4.41,
+   38.32,
+   2502,
+   8,
+   1
+  ],
+  [
+   "10427114152598",
+   "sp",
+   4.04,
+   0,
+   3422,
+   1,
+   0
+  ],
+  [
+   "558620971902238",
+   "sp",
+   3.8,
+   54.89,
+   8025,
+   5,
+   2
+  ],
+  [
+   "189622605073839",
+   "hsaVideo",
+   3.7,
+   0,
+   1466,
+   4,
+   0
+  ],
+  [
+   "220595076695581",
+   "sp",
+   3.45,
+   0,
+   2590,
+   6,
+   0
+  ],
+  [
+   "327510558751809",
+   "sp",
+   3.45,
+   0,
+   1020,
+   4,
+   0
+  ],
+  [
+   "82307064373432",
+   "sp",
+   3.42,
+   0,
+   3973,
+   3,
+   0
+  ],
+  [
+   "420499578664435",
+   "hsaVideo",
+   3.15,
+   0,
+   229,
+   3,
+   0
+  ],
+  [
+   "351465706723384",
+   "sp",
+   2.87,
+   0,
+   5593,
+   2,
+   0
+  ],
+  [
+   "512427373173509",
+   "sp",
+   2.82,
+   31.46,
+   626,
+   3,
+   2
+  ],
+  [
+   "425712966805857",
+   "sp",
+   2.45,
+   0,
+   1592,
+   2,
+   0
+  ],
+  [
+   "23510785186073",
+   "sp",
+   2.26,
+   0,
+   5086,
+   2,
+   0
+  ],
+  [
+   "512427373173509",
+   "sp",
+   2.16,
+   15.73,
+   569,
+   2,
+   1
+  ],
+  [
+   "346498435118609",
+   "sp",
+   2.02,
+   0,
+   252,
+   3,
+   0
+  ],
+  [
+   "363851719974999",
+   "sp",
+   1.99,
+   15.73,
+   761,
+   3,
+   1
+  ],
+  [
+   "189699387648688",
+   "sp",
+   1.98,
+   14.9,
+   1352,
+   4,
+   1
+  ],
+  [
+   "85880281069095",
+   "sp",
+   1.85,
+   0,
+   4598,
+   2,
+   0
+  ],
+  [
+   "85334113276090",
+   "hsaVideo",
+   1.84,
+   0,
+   29,
+   1,
+   0
+  ],
+  [
+   "85334113276090",
+   "hsaVideo",
+   1.84,
+   0,
+   21,
+   1,
+   0
+  ],
+  [
+   "269273990386933",
+   "sp",
+   1.82,
+   0,
+   6622,
+   2,
+   0
+  ],
+  [
+   "370790207940549",
+   "sp",
+   1.82,
+   0,
+   2034,
+   2,
+   0
+  ],
+  [
+   "48836960159609",
+   "hsaVideo",
+   1.8,
+   0,
+   674,
+   2,
+   0
+  ],
+  [
+   "64905299228162",
+   "sp",
+   1.67,
+   38.32,
+   2078,
+   2,
+   1
+  ],
+  [
+   "220947274080227",
+   "sp",
+   1.67,
+   0,
+   1191,
+   3,
+   0
+  ],
+  [
+   "30376772545593",
+   "sp",
+   1.59,
+   0,
+   97,
+   1,
+   0
+  ],
+  [
+   "156804014041742",
+   "sp",
+   1.58,
+   0,
+   572,
+   1,
+   0
+  ],
+  [
+   "207392540642293",
+   "sp",
+   1.56,
+   0,
+   895,
+   2,
+   0
+  ],
+  [
+   "213272698328666",
+   "sp",
+   1.34,
+   26.57,
+   467,
+   2,
+   1
+  ],
+  [
+   "232049744971491",
+   "sp",
+   1.33,
+   0,
+   209,
+   1,
+   0
+  ],
+  [
+   "265304059543468",
+   "sp",
+   1.26,
+   0,
+   1434,
+   1,
+   0
+  ],
+  [
+   "197231169842794",
+   "sp",
+   1.13,
+   0,
+   1885,
+   2,
+   0
+  ],
+  [
+   "163905285024292",
+   "sp",
+   1.12,
+   0,
+   35,
+   1,
+   0
+  ],
+  [
+   "380189698814",
+   "sd",
+   1.06,
+   0,
+   1991,
+   1,
+   0
+  ],
+  [
+   "243945080811052",
+   "sp",
+   0.93,
+   0,
+   121,
+   1,
+   0
+  ],
+  [
+   "152199716438573",
+   "sp",
+   0.85,
+   0,
+   1076,
+   1,
+   0
+  ],
+  [
+   "125135782819779",
+   "sp",
+   0.61,
+   0,
+   1662,
+   1,
+   0
+  ],
+  [
+   "7218215790282",
+   "sp",
+   0.49,
+   0,
+   8,
+   1,
+   0
+  ],
+  [
+   "14455162737137",
+   "sp",
+   0.45,
+   16.57,
+   60,
+   1,
+   1
+  ],
+  [
+   "90238939300814",
+   "sp",
+   0.38,
+   0,
+   288,
+   1,
+   0
+  ],
+  [
+   "148660921457658",
+   "sp",
+   0.37,
+   0,
+   448,
+   1,
+   0
+  ],
+  [
+   "316712359600718",
+   "sp",
+   0.37,
+   0,
+   168,
+   1,
+   0
+  ],
+  [
+   "125832059747149",
+   "sp",
+   0.37,
+   0,
+   141,
+   1,
+   0
+  ],
+  [
+   "316712359600718",
+   "sp",
+   0.37,
+   0,
+   115,
+   1,
+   0
+  ],
+  [
+   "408465230308342",
+   "sp",
+   0.19,
+   0,
+   24,
+   1,
+   0
+  ],
+  [
+   "12826033472726",
+   "hsa",
+   0.05,
+   0,
+   261,
+   1,
+   0
+  ],
+  [
+   "12826033472726",
+   "hsa",
+   0.03,
+   0,
+   92,
+   0,
+   0
+  ],
+  [
+   "12826033472726",
+   "hsa",
+   0.02,
+   0,
+   149,
+   0,
+   0
+  ]
+ ]
+}
