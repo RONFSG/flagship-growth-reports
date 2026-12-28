@@ -1,0 +1,424 @@
+{
+ "_source": "Sellerise MCP, account MAC Energy, marketplace US, pulled 2026-12-28 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 111566.02,
+   "units": 4856,
+   "orders": 4534,
+   "impressions": 9719927,
+   "clicks": 11091,
+   "refundUnits": 225,
+   "refundRate": 4.96,
+   "spend": 99179.58,
+   "adSales": 45932.01,
+   "acos": 215.93,
+   "tacos": 88.9
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 92415.03,
+   "units": 3214,
+   "orders": 3069,
+   "impressions": 8226401,
+   "clicks": 10148,
+   "refundUnits": 198,
+   "refundRate": 6.45,
+   "spend": 75202.27,
+   "adSales": 39427.35,
+   "acos": 190.74,
+   "tacos": 81.37
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 130547.76,
+   "units": 5391,
+   "orders": 4976,
+   "impressions": 7178620,
+   "clicks": 10417,
+   "refundUnits": 111,
+   "refundRate": 2.23,
+   "spend": 80450.25,
+   "adSales": 53237.07,
+   "acos": 151.12,
+   "tacos": 61.63
+  },
+  {
+   "label": "Dec 21 – 27",
+   "revenue": 173451.55,
+   "units": 8621,
+   "orders": 8171,
+   "impressions": 6488126,
+   "clicks": 12107,
+   "refundUnits": 99,
+   "refundRate": 1.21,
+   "spend": 89038.33,
+   "adSales": 57005.85,
+   "acos": 156.19,
+   "tacos": 51.33,
+   "net": -39759.06,
+   "refunds": 2076.43,
+   "adOrders": 2305,
+   "cpc": 7.35,
+   "cvr": 19.04
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-27",
+  "days": 27,
+  "revenue": 415166.82,
+  "units": 18252,
+  "orders": 17204,
+  "spend": 310801.64,
+  "adSales": 187605.96,
+  "acos": 165.67,
+  "tacos": 74.86,
+  "refundRate": 3.41
+ },
+ "mtdLY": {
+  "through": "2025-12-27",
+  "days": 27,
+  "revenue": 0,
+  "units": 0,
+  "orders": 0,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 0
+ },
+ "daily": [
+  [
+   "2026-12-14",
+   16135.92,
+   8945.81,
+   7512.26,
+   561,
+   252
+  ],
+  [
+   "2026-12-15",
+   14963.38,
+   8967.06,
+   5859.87,
+   483,
+   206
+  ],
+  [
+   "2026-12-16",
+   15366.07,
+   9892.34,
+   6951.47,
+   507,
+   239
+  ],
+  [
+   "2026-12-17",
+   14065.84,
+   9767.9,
+   5909.35,
+   494,
+   214
+  ],
+  [
+   "2026-12-18",
+   18046.91,
+   11154.28,
+   7641.26,
+   751,
+   271
+  ],
+  [
+   "2026-12-19",
+   28917.37,
+   16547.08,
+   11212,
+   1285,
+   456
+  ],
+  [
+   "2026-12-20",
+   23052.27,
+   15175.78,
+   8150.86,
+   895,
+   312
+  ],
+  [
+   "2026-12-21",
+   14528.51,
+   13307.49,
+   7611.13,
+   602,
+   277
+  ],
+  [
+   "2026-12-22",
+   14529.03,
+   17109.46,
+   7202.72,
+   654,
+   269
+  ],
+  [
+   "2026-12-23",
+   21703.16,
+   12599.43,
+   7614.18,
+   930,
+   316
+  ],
+  [
+   "2026-12-24",
+   24848.6,
+   9565.15,
+   6676.01,
+   1328,
+   280
+  ],
+  [
+   "2026-12-25",
+   25611.68,
+   10622.81,
+   6571.1,
+   1318,
+   281
+  ],
+  [
+   "2026-12-26",
+   35918.58,
+   12587.56,
+   10482.42,
+   1746,
+   429
+  ],
+  [
+   "2026-12-27",
+   36311.99,
+   13246.43,
+   10848.29,
+   1593,
+   453
+  ]
+ ],
+ "searchTerms": {
+  "total": 608,
+  "winners": 12,
+  "harvest": 3,
+  "negative": 2,
+  "noPurchase": 2,
+  "rows": [
+   [
+    "mac energy drink",
+    "SP",
+    14143,
+    502,
+    218,
+    1698.91,
+    6060.54
+   ],
+   [
+    "mac energy drink",
+    "SB",
+    2315,
+    69,
+    36,
+    101.46,
+    1032.55
+   ],
+   [
+    "mac energy",
+    "SP",
+    9338,
+    102,
+    35,
+    463.25,
+    871.14
+   ],
+   [
+    "mac energy drink variety pack",
+    "SP",
+    183,
+    36,
+    18,
+    97.76,
+    529.79
+   ],
+   [
+    "mac energy",
+    "SB",
+    500,
+    27,
+    12,
+    24.28,
+    316.87
+   ],
+   [
+    "mcgregor energy drink",
+    "SP",
+    113,
+    16,
+    8,
+    59.65,
+    226.91
+   ],
+   [
+    "mac energy drinks",
+    "SP",
+    692,
+    14,
+    6,
+    46.57,
+    151.94
+   ],
+   [
+    "macenergy energy drink",
+    "SP",
+    1382,
+    11,
+    4,
+    34.96,
+    117.95
+   ]
+  ],
+  "category": [
+   [
+    "energy drink",
+    "SP",
+    419215,
+    1304,
+    333,
+    17367.13,
+    7997.52
+   ],
+   [
+    "energy drinks",
+    "SP",
+    282064,
+    479,
+    97,
+    5997.65,
+    2406.5
+   ],
+   [
+    "energy drink",
+    "SB",
+    30313,
+    284,
+    96,
+    3223.22,
+    2281.48
+   ],
+   [
+    "energy drinks",
+    "SB",
+    10929,
+    88,
+    19,
+    991.87,
+    438.31
+   ],
+   [
+    "c4 energy drink",
+    "SP",
+    16260,
+    32,
+    13,
+    320.27,
+    349.85
+   ]
+  ]
+ },
+ "targets": {
+  "total": 622,
+  "winners": 22,
+  "needsAttention": 158,
+  "highAcos": 59,
+  "noSales": 1,
+  "lowCtr": 70,
+  "rows": [
+   [
+    "energy drink",
+    "Exact",
+    "Category",
+    8893.39,
+    5380,
+    165.3,
+    798,
+    235
+   ],
+   [
+    "energy drinks",
+    "Phrase",
+    "Category",
+    5095.24,
+    2112.15,
+    241.23,
+    611,
+    83
+   ],
+   [
+    "energy drink",
+    "Exact",
+    "Category",
+    4693.4,
+    1444.44,
+    324.93,
+    221,
+    53
+   ],
+   [
+    "energy drink",
+    "Exact",
+    "Category",
+    4642.33,
+    2121.15,
+    218.86,
+    314,
+    84
+   ],
+   [
+    "energy drinks (SB)",
+    "Exact",
+    "Category",
+    3958.39,
+    2669.81,
+    148.26,
+    349,
+    113
+   ]
+  ]
+ },
+ "reviews": {
+  "available": true,
+  "currentAvgRating": 4.4,
+  "periodReviews": 0,
+  "negative": 0,
+  "note": "Rating shared across the flavors through the Variety Pack listing; no new reviews dated in the last 90 days"
+ },
+ "alerts": {
+  "total": 97,
+  "actionable": 11,
+  "critical": 6,
+  "warning": 5,
+  "byType": {
+   "Reimbursable units": 17,
+   "Listing images": 16,
+   "Listing price": 14,
+   "Badge lost": 11,
+   "Badge gained": 10,
+   "Category": 8,
+   "Title": 5,
+   "Dimensions": 3,
+   "Child asins changed": 2,
+   "Low inventory fee": 2,
+   "Inactive": 2,
+   "Parent asin changed": 2,
+   "Hijacker liquidation": 1,
+   "Hijacker": 1,
+   "Rating star gain": 1,
+   "Rating star drop": 1,
+   "Low stock": 1
+  }
+ }
+}

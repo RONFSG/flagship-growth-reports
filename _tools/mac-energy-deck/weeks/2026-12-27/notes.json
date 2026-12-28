@@ -1,0 +1,74 @@
+{
+  "_week": "2026-12-21 to 2026-12-27 (Week 52). Written from this week's numbers.",
+  "week_story": [
+    "Sales rose 33% to $173,452 (from $130,548) on 8,621 units (+60%); the weekend was the peak ($35,919 Sat, $36,312 Sun).",
+    "Proper Punch led: $68,115 vs $25,798 (+164%). Green Apple doubled to $23,522 (+102%).",
+    "Orange Creamsicle fell 46% to $14,545; the Variety Pack held at $52,493 (-3%) with only 384 units available."
+  ],
+  "refunds_title": "Refunds stayed low",
+  "refunds": [
+    "Refunds were $2,076 on 99 units (1.2% refund rate), down from 2.2% last week."
+  ],
+  "pacing_reco": "December is $415.2K through the 27th and pacing to about $476.7K, below November's $672.1K; there is no last-year history (launched in 2026).",
+  "ads_context": [
+    "Ad spend rose 11% to $89,038; ad sales rose 7% to $57,006, so ACoS went from 151% to 156%.",
+    "Sales grew faster than spend, so TACoS fell from 61.6% to 51.3%. Net payout was still -$39,759 before COGS."
+  ],
+  "ads_strategy": [
+    "Branded keywords: $3,509 spend, $10,101 sales, 373 orders (34.7% ACoS).",
+    "Competitor targeting ($37,458 for $19,414) and category keywords ($21,946 for $10,024) ran near 2x ACoS. SB Video spend jumped to $14,066 at 284% ACoS."
+  ],
+  "bid_moves": [
+    "Lower “energy drink” (SP exact): $18,229 spent for $8,946 in sales.",
+    "Raise “mac energy drink” (phrase): $1,223 for $4,986 and 190 orders (4.1x).",
+    "Pause the 47 no-sale targets ($897 this week)."
+  ],
+  "coupons": [
+    "This week: 1,651 coupon orders (773 last week).",
+    "Subscribe & Save orders: 5,303 (2,491 last week).",
+    "December to date: 3,046 coupon orders and 8,661 Subscribe & Save orders."
+  ],
+  "promotions": [
+    "This week: 1,902 promotion orders and $21.9K in promotional discounts (vs 925 and $11.8K last week).",
+    "Discounting nearly doubled with the unit jump; check it against margin."
+  ],
+  "events": [
+    "Christmas week: sales built through the week and peaked on the weekend.",
+    "Next: New Year and January health resolutions; set January coupons and deals.",
+    "Priority: Variety Pack has 384 units available with 7,022 inbound; Green Apple about 3 weeks, none inbound."
+  ],
+  "reviews_title": "4.4 stars, no new reviews",
+  "reviews_body": [
+    "The flavors share one rating through the Variety Pack listing: 4.4 stars.",
+    "Sellerise shows no new reviews dated in the last 90 days and no negative reviews."
+  ],
+  "reviews_reco": [
+    "With 8,171 orders this week, turn on review requests (Request a Review or Vine) to build review count.",
+    "Watch Orange Creamsicle's drop (-46%) for any rating or listing change."
+  ],
+  "recommendations": [
+    ["Inventory", "Get the 7,022 inbound Variety Pack units checked in; only 384 are available.", "Account team", "This week"],
+    ["Inventory", "Send Green Apple replenishment: about 3 weeks available and nothing inbound while sales doubled.", "Account team", "This week"],
+    ["Ads", "Cut bids on “energy drink” (SP exact, 0.49x) and the competitor targets running near 2x ACoS.", "Ads team", "This week"],
+    ["Ads", "Pull SB Video back from $14,066 (284% ACoS) and pause Sponsored Display remarketing ($1,714 for $294).", "Ads team", "This week"],
+    ["Ads", "Move budget to branded terms: “mac energy drink” phrase (4.1x) and Orange Creamsicle branded phrase (23.8% ACoS).", "Ads team", "This week"],
+    ["Ads", "Pause the 47 no-sale targets ($897) and harvest the 3 converting searches as exact.", "Ads team", "This week"],
+    ["Marketing", "Plan January coupons; promotions cost $21.9K this week.", "Account team", "By Jan 5"]
+  ],
+  "position": [
+    "December is $415.2K to date and pacing to about $476.7K.",
+    "This week grew 33% to $173.5K, led by Proper Punch and Green Apple, but ads still cost more than they return."
+  ],
+  "next_steps": [
+    "Land the Variety Pack inbound; restock Green Apple.",
+    "Cut losing category, competitor and video spend.",
+    "Fund branded terms.",
+    "Set January promotions."
+  ],
+  "data_ask": [
+    "Variety Pack inbound check-in date.",
+    "Green Apple production and shipping plan.",
+    "January coupon and deal plan.",
+    "Search Query Performance for the Variety Pack (none loaded this week)."
+  ]
+}
