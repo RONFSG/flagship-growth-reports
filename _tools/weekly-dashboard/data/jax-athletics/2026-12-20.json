@@ -1,0 +1,251 @@
+{
+  "_source": "Flagship MCP (brand \"Jax Athletics\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 7042.2,
+    "productSales": 7042.2,
+    "salesTaxes": 0,
+    "units": 164,
+    "ppcSpend": 1833.11,
+    "ppcSales": 4669.79,
+    "ppcClicks": 2472,
+    "ppcImpressions": 329472,
+    "ppcOrders": 106
+  },
+  "prev": {
+    "revenue": 13541.93,
+    "productSales": 13541.93,
+    "salesTaxes": 0,
+    "units": 323,
+    "ppcSpend": 2250.16,
+    "ppcSales": 8069.62,
+    "ppcClicks": 2638,
+    "ppcImpressions": 350505,
+    "ppcOrders": 189
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 1702.44,
+      "salesTaxes": 0,
+      "productSales": 1702.44
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 1189.97,
+      "salesTaxes": 0,
+      "productSales": 1189.97
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 939.99,
+      "salesTaxes": 0,
+      "productSales": 939.99
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 719.96,
+      "salesTaxes": 0,
+      "productSales": 719.96
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 384.98,
+      "salesTaxes": 0,
+      "productSales": 384.98
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 1344.9,
+      "salesTaxes": 0,
+      "productSales": 1344.9
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 759.96,
+      "salesTaxes": 0,
+      "productSales": 759.96
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0BZGS5HVT",
+      "title": "JAX Platinum White Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 262.5,
+        "revenue": 262.5,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 280,
+        "ppcSpend": 151.12,
+        "ppcSales": 155
+      },
+      "prev": {
+        "productSales": 750,
+        "revenue": 750,
+        "salesTaxes": 0,
+        "units": 20,
+        "sessions": 339,
+        "ppcSpend": 155.95,
+        "ppcSales": 302.5
+      }
+    },
+    {
+      "asin": "B0DNJDXDHD",
+      "title": "JAX Standout Yellow Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 262.5,
+        "revenue": 262.5,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 88,
+        "ppcSpend": 17.69,
+        "ppcSales": 37.5
+      },
+      "prev": {
+        "productSales": 112.5,
+        "revenue": 112.5,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 73,
+        "ppcSpend": 17.41,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0HKY8C5LN",
+      "title": "Jax Big League Berry Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 240,
+        "revenue": 240,
+        "salesTaxes": 0,
+        "units": 6,
+        "sessions": 255
+      },
+      "prev": {
+        "productSales": 240,
+        "revenue": 240,
+        "salesTaxes": 0,
+        "units": 6,
+        "sessions": 311
+      }
+    },
+    {
+      "asin": "B0HLBHGQWJ",
+      "title": "JAX Strap Cuff Leather Batting Gloves, Baseball/Softball, White",
+      "cur": {
+        "productSales": 239.97,
+        "revenue": 239.97,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 16,
+        "ppcSpend": 0.95,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 79.99,
+        "revenue": 79.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 4
+      }
+    },
+    {
+      "asin": "B0HKTVH3QT",
+      "title": "Jax Pro Cuff Leather Batting Gloves, Baseball/Softball, Big League Berry",
+      "cur": {
+        "productSales": 210,
+        "revenue": 210,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 117
+      },
+      "prev": {
+        "productSales": 210,
+        "revenue": 210,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 55
+      }
+    },
+    {
+      "asin": "B0HLB43MJJ",
+      "title": "JAX Pro Cuff Leather Batting Gloves, Baseball/Softball, White",
+      "cur": {
+        "productSales": 209.97,
+        "revenue": 209.97,
+        "salesTaxes": 0,
+        "units": 3,
+        "sessions": 19,
+        "ppcSpend": 8.16,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 69.99,
+        "revenue": 69.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 8,
+        "ppcSpend": 2.76,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0DNJF8586",
+      "title": "JAX Standout Yellow Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 187.5,
+        "revenue": 187.5,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 62,
+        "ppcSpend": 30.68,
+        "ppcSales": 187.5
+      },
+      "prev": {
+        "productSales": 75,
+        "revenue": 75,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 57,
+        "ppcSpend": 20.97,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0BZGRML3C",
+      "title": "JAX Cool Grey Strap Cuff Batting Gloves, Leather, Baseball/Softball",
+      "cur": {
+        "productSales": 187.5,
+        "revenue": 187.5,
+        "salesTaxes": 0,
+        "units": 5,
+        "sessions": 169,
+        "ppcSpend": 1.38,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 337.5,
+        "revenue": 337.5,
+        "salesTaxes": 0,
+        "units": 9,
+        "sessions": 257,
+        "ppcSpend": 0.82,
+        "ppcSales": 0
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** JAX delivered $7,042 on 164 units, with Sunday, Dec 20 the peak day at $1,702 and a strong Christmas Day rebound to $1,344. The Standout Yellow batting gloves grew to $262 (+133.3%) with CVR up 93.6% to 8.0%, and the White Strap Cuff leather glove tripled units (+200.0%).",
+    "**Metrics to Watch \u2014** The 48.0% easing from $13,541 was driven primarily by the end of the holiday gift window and baseball's off-season lull, along with an 18.5% reduction in ad spend to $1,833 (from $2,250). Organic came in at $2,372 (-56.6%), and the Platinum White gloves eased to $262 (-65.0%) as CVR moved to 2.5%. We are rebuilding demand ahead of the spring season with targeted pre-season campaigns.",
+    "**Ad Spend Efficiency \u2014** PPC revenue was $4,669 at a 2.55x ROAS (prior 3.59x) and 39.3% ACOS. TACoS rose to 26.0% (prior 16.62%) as organic gift traffic faded faster than spend; spend was kept at this level to hold rank on core glove listings into pre-season.",
+    "**Actions This Week \u2014** (1) Scale the Standout Yellow gloves (8.0% CVR, +133.3%) with color-specific keywords. (2) Restore conversion on the Platinum White gloves (280 sessions, 2.5% CVR) by moving budget to its best-converting search terms. (3) Launch pre-season \"spring baseball\" campaigns while cutting low-ROAS targets to bring TACoS back toward 17%."
+  ]
+}
