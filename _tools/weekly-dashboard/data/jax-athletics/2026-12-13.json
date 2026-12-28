@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"Jax Athletics\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin. Total Sales = productSales. Dec 19 sales and all ad days not yet final (attribution still rising). Pulled 2026-12-21.",
+  "_source": "Flagship MCP (brand \"Jax Athletics\"). Pulled 2026-12-29 (ads refreshed).",
   "week": {
     "start": "2026-12-13",
     "end": "2026-12-19"
@@ -13,11 +13,11 @@
     "productSales": 13726.92,
     "salesTaxes": 0,
     "units": 327,
-    "ppcSpend": 2250.92,
-    "ppcSales": 7909.62,
-    "ppcClicks": 2639,
-    "ppcImpressions": 350613,
-    "ppcOrders": 185
+    "ppcSpend": 2250.16,
+    "ppcSales": 8069.62,
+    "ppcClicks": 2638,
+    "ppcImpressions": 350505,
+    "ppcOrders": 189
   },
   "prev": {
     "revenue": 9064.92,
@@ -221,9 +221,9 @@
     }
   ],
   "insights": [
-    "**Weekly Highlights —** JAX Athletics grew total sales 51.4% to $13,726 on 327 units. The Platinum White Strap Cuff glove (B0BZGS5HVT) jumped to $750 (+185.7%), the Cool Grey Strap Cuff grew to $337 (+50.0%), and organic revenue rose 48.9% to $5,817. Friday, Dec 18 was the peak day at $2,819.",
-    "**Metrics to Watch —** The Cherry Red Strap Cuff eased to $262 (-30.0%) and the Graphite Grey held flat at $600 as its CVR moved to 3.7% on 43.3% more sessions. Ad CVR is 7.01%, so conversion is the main lever. We are focusing on turning the extra Graphite Grey traffic into orders.",
-    "**Ad Spend Efficiency —** ROAS improved to 3.51x from 2.73x and TACoS fell to 16.4% from 20.87% as PPC revenue grew 53.4% to $7,909 on $2,250 of spend. ACOS is 28.5% on a 0.75% ad CTR, giving us room to keep scaling.",
-    "**Actions This Week —** We will scale budget behind the Platinum White Strap Cuff gloves while ROAS is 3.51x, and refine Graphite Grey targeting to lift its 3.7% CVR. We will also refresh Cherry Red Strap Cuff keywords to restore its volume."
+    "**Weekly Highlights \u2014** JAX Athletics grew total sales 51.4% to $13,726 on 327 units. The Platinum White Strap Cuff glove (B0BZGS5HVT) jumped to $750 (+185.7%), the Cool Grey Strap Cuff grew to $337 (+50.0%), and organic revenue rose 48.9% to $5,817. Friday, Dec 18 was the peak day at $2,819.",
+    "**Metrics to Watch \u2014** The Cherry Red Strap Cuff eased to $262 (-30.0%) and the Graphite Grey held flat at $600 as its CVR moved to 3.7% on 43.3% more sessions. Ad CVR is 7.01%, so conversion is the main lever. We are focusing on turning the extra Graphite Grey traffic into orders.",
+    "**Ad Spend Efficiency \u2014** ROAS improved to 3.59x from 2.73x and TACoS fell to 16.4% from 20.87% as PPC revenue grew 56.5% to $8,069 on $2,250 of spend. ACOS is 27.9% on a 0.75% ad CTR, giving us room to keep scaling.",
+    "**Actions This Week \u2014** We will scale budget behind the Platinum White Strap Cuff gloves while ROAS is 3.51x, and refine Graphite Grey targeting to lift its 3.7% CVR. We will also refresh Cherry Red Strap Cuff keywords to restore its volume."
   ]
 }
