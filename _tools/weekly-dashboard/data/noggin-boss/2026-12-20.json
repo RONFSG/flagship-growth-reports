@@ -1,0 +1,261 @@
+{
+  "_source": "Flagship MCP (brand \"Noggin Boss\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 749.9,
+    "productSales": 749.9,
+    "salesTaxes": 0,
+    "units": 10,
+    "ppcSpend": 513.36,
+    "ppcSales": 374.95,
+    "ppcClicks": 411,
+    "ppcImpressions": 50296,
+    "ppcOrders": 5
+  },
+  "prev": {
+    "revenue": 2859.62,
+    "productSales": 2859.62,
+    "salesTaxes": 0,
+    "units": 38,
+    "ppcSpend": 761.13,
+    "ppcSales": 1799.76,
+    "ppcClicks": 639,
+    "ppcImpressions": 73402,
+    "ppcOrders": 22
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 74.99,
+      "salesTaxes": 0,
+      "productSales": 74.99
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 449.94,
+      "salesTaxes": 0,
+      "productSales": 449.94
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 149.98,
+      "salesTaxes": 0,
+      "productSales": 149.98
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 74.99,
+      "salesTaxes": 0,
+      "productSales": 74.99
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0FSPQMVVY",
+      "title": "Noggin Boss Blank Fitted Baseball Cap - Black, Structured for Teams",
+      "cur": {
+        "productSales": 149.98,
+        "revenue": 149.98,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 124,
+        "ppcSpend": 112.92,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 599.92,
+        "revenue": 599.92,
+        "salesTaxes": 0,
+        "units": 8,
+        "sessions": 194,
+        "ppcSpend": 155.3,
+        "ppcSales": 149.98
+      }
+    },
+    {
+      "asin": "B0HNL9G87H",
+      "title": "Noggin Boss Oversized Blank Hat, Royal, Giant Baseball Cap for Men",
+      "cur": {
+        "productSales": 149.98,
+        "revenue": 149.98,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 39,
+        "ppcSpend": 25.41,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 149.98,
+        "revenue": 149.98,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 48,
+        "ppcSpend": 24.79,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0HNLTJ26B",
+      "title": "Noggin Boss Blank Oversized Hat, Camo, Funny Giant Cap for Game Day",
+      "cur": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 18,
+        "ppcSpend": 0.89,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 6,
+        "ppcSpend": 1.16,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0HNM5HTZQ",
+      "title": "Noggin Boss Blank Oversized Hat, Camo, Funny Giant Cap for Game Day",
+      "cur": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 82,
+        "ppcSpend": 54.34,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 91,
+        "ppcSpend": 57.4,
+        "ppcSales": 74.99
+      }
+    },
+    {
+      "asin": "B0HNM568J6",
+      "title": "Noggin Boss Blank Oversized Hat, Brown, Funny Giant Cap for Game Day",
+      "cur": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 15,
+        "ppcSpend": 3.7,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 30,
+        "ppcSpend": 7.04,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0HNM6HBQY",
+      "title": "Noggin Boss Blank Oversized Hat, Gold, Funny Giant Cap for Game Day",
+      "cur": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 8,
+        "ppcSpend": 0,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 10,
+        "ppcSpend": 2.05,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0HNL9TMNT",
+      "title": "Noggin Boss Oversized Blank Hat, Royal, Giant Baseball Cap for Men",
+      "cur": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 15,
+        "ppcSpend": 1.38,
+        "ppcSales": 74.99
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 20,
+        "ppcSpend": 7.29,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0HNMC1VNZ",
+      "title": "Noggin Boss Plain Red Crazy Party Hat, Big Novelty Cap for Adults",
+      "cur": {
+        "productSales": 74.99,
+        "revenue": 74.99,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 27,
+        "ppcSpend": 1.86,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 299.96,
+        "revenue": 299.96,
+        "salesTaxes": 0,
+        "units": 4,
+        "sessions": 48,
+        "ppcSpend": 6.54,
+        "ppcSales": 74.99
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** The Oversized Royal Hat sold 2 units for $149 at a 5.1% CVR (+23.1%), and the Camo Oversized Hat (B0HNLTJ26B) tripled its sessions (+200.0%). Monday, Dec 21 was the peak day at $449, and ad CTR held a solid 0.82%.",
+    "**Metrics to Watch \u2014** The 73.8% easing to $749 (from $2,859) was primarily driven by the end of the holiday gift window, with no sales on Dec 23, 25 and 26, alongside a 33% reduction in ad spend to $513 (from $761). The Black Fitted Cap came in at $149 (-75.0%) as its CVR moved to 1.6% on 124 sessions, while organic contributed $374. We are rebuilding demand around game-day and novelty-gift terms for January.",
+    "**Ad Spend Efficiency \u2014** PPC revenue was $374 at a 0.73x ROAS (prior 2.36x) and 136.9% ACOS, with TACoS at 68.5% (prior 26.62%). Clicks kept coming (0.82% CTR) but ad CVR fell to 1.22% post-holiday, so we are correcting by pausing gift-intent targets that no longer convert.",
+    "**Actions This Week \u2014** (1) Shift budget to the Oversized Royal (5.1% CVR) and Brown (6.7% CVR) hats with \"oversized hat for big heads\" keywords. (2) Cut bids on the Black Fitted Cap's low-converting targets (124 sessions, 1.6% CVR). (3) Pause non-converting gift keywords to bring ACOS back below 60% and ROAS above 1.5x."
+  ]
+}
