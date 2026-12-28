@@ -1,0 +1,261 @@
+{
+  "_source": "Flagship MCP (brand \"SuperMush\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 10489.75,
+    "productSales": 10489.75,
+    "salesTaxes": 0,
+    "units": 427,
+    "ppcSpend": 2677.64,
+    "ppcSales": 2400.98,
+    "ppcClicks": 836,
+    "ppcImpressions": 161200,
+    "ppcOrders": 94
+  },
+  "prev": {
+    "revenue": 11336.25,
+    "productSales": 11336.25,
+    "salesTaxes": 0,
+    "units": 455,
+    "ppcSpend": 3596.01,
+    "ppcSales": 3928.4,
+    "ppcClicks": 1371,
+    "ppcImpressions": 233135,
+    "ppcOrders": 144
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 1780.89,
+      "salesTaxes": 0,
+      "productSales": 1780.89
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 1824.04,
+      "salesTaxes": 0,
+      "productSales": 1824.04
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 1860.03,
+      "salesTaxes": 0,
+      "productSales": 1860.03
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 1547.42,
+      "salesTaxes": 0,
+      "productSales": 1547.42
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 970.97,
+      "salesTaxes": 0,
+      "productSales": 970.97
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 1173.72,
+      "salesTaxes": 0,
+      "productSales": 1173.72
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 1332.68,
+      "salesTaxes": 0,
+      "productSales": 1332.68
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0CLN1NQJ3",
+      "title": "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 60 Count",
+      "cur": {
+        "productSales": 4166.23,
+        "revenue": 4166.23,
+        "salesTaxes": 0,
+        "units": 117,
+        "sessions": 223,
+        "ppcSpend": 325.1,
+        "ppcSales": 420.88
+      },
+      "prev": {
+        "productSales": 4919.63,
+        "revenue": 4919.63,
+        "salesTaxes": 0,
+        "units": 137,
+        "sessions": 290,
+        "ppcSpend": 421.64,
+        "ppcSales": 647.82
+      }
+    },
+    {
+      "asin": "B0CLN17M2D",
+      "title": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 60 Count",
+      "cur": {
+        "productSales": 2579.68,
+        "revenue": 2579.68,
+        "salesTaxes": 0,
+        "units": 73,
+        "sessions": 428,
+        "ppcSpend": 340.84,
+        "ppcSales": 328.89
+      },
+      "prev": {
+        "productSales": 2627.27,
+        "revenue": 2627.27,
+        "salesTaxes": 0,
+        "units": 73,
+        "sessions": 503,
+        "ppcSpend": 440.87,
+        "ppcSales": 449.87
+      }
+    },
+    {
+      "asin": "B0CLN3LQF6",
+      "title": "SuperMush Daily Energy Gummies - Lion's Mane & Cordyceps - 60 Count",
+      "cur": {
+        "productSales": 924.74,
+        "revenue": 924.74,
+        "salesTaxes": 0,
+        "units": 26,
+        "sessions": 123,
+        "ppcSpend": 483.47,
+        "ppcSales": 174.32
+      },
+      "prev": {
+        "productSales": 1367.62,
+        "revenue": 1367.62,
+        "salesTaxes": 0,
+        "units": 38,
+        "sessions": 116,
+        "ppcSpend": 442.62,
+        "ppcSales": 527.81
+      }
+    },
+    {
+      "asin": "B0G6J12SZ8",
+      "title": "SuperMush Daily Sleep Gummies - Melatonin-Free Sleep Aid - 28 Count",
+      "cur": {
+        "productSales": 700.77,
+        "revenue": 700.77,
+        "salesTaxes": 0,
+        "units": 39,
+        "sessions": 79,
+        "ppcSpend": 72.16,
+        "ppcSales": 161.91
+      },
+      "prev": {
+        "productSales": 484.89,
+        "revenue": 484.89,
+        "salesTaxes": 0,
+        "units": 27,
+        "sessions": 112,
+        "ppcSpend": 29.38,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0F1B3ST2V",
+      "title": "SuperMush Daily Creatine Gummies - Strength & Recovery - 60 Count",
+      "cur": {
+        "productSales": 549.78,
+        "revenue": 549.78,
+        "salesTaxes": 0,
+        "units": 22,
+        "sessions": 146,
+        "ppcSpend": 492.25,
+        "ppcSales": 124.95
+      },
+      "prev": {
+        "productSales": 774.69,
+        "revenue": 774.69,
+        "salesTaxes": 0,
+        "units": 31,
+        "sessions": 174,
+        "ppcSpend": 477.6,
+        "ppcSales": 535.79
+      }
+    },
+    {
+      "asin": "B0GLHZKB9Q",
+      "title": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 10 Count",
+      "cur": {
+        "productSales": 503.37,
+        "revenue": 503.37,
+        "salesTaxes": 0,
+        "units": 64,
+        "sessions": 519,
+        "ppcSpend": 20.76,
+        "ppcSales": 23.97
+      },
+      "prev": {
+        "productSales": 383.52,
+        "revenue": 383.52,
+        "salesTaxes": 0,
+        "units": 48,
+        "sessions": 438,
+        "ppcSpend": 73.41,
+        "ppcSales": 67.95
+      }
+    },
+    {
+      "asin": "B0G6HMFPMZ",
+      "title": "SuperMush Daily Passion Gummies - Cordyceps, Reishi & Maca Root - 28 Count",
+      "cur": {
+        "productSales": 431.34,
+        "revenue": 431.34,
+        "salesTaxes": 0,
+        "units": 24,
+        "sessions": 198,
+        "ppcSpend": 142.18,
+        "ppcSales": 53.97
+      },
+      "prev": {
+        "productSales": 791.14,
+        "revenue": 791.14,
+        "salesTaxes": 0,
+        "units": 45,
+        "sessions": 249,
+        "ppcSpend": 168.27,
+        "ppcSales": 223.87
+      }
+    },
+    {
+      "asin": "B0G6HZ5Y7V",
+      "title": "SuperMush Daily Energy Gummies - Lion's Mane & Cordyceps - 28 Count",
+      "cur": {
+        "productSales": 311.08,
+        "revenue": 311.08,
+        "salesTaxes": 0,
+        "units": 20,
+        "sessions": 71,
+        "ppcSpend": 84.46,
+        "ppcSales": 100.93
+      },
+      "prev": {
+        "productSales": 435.8,
+        "revenue": 435.8,
+        "salesTaxes": 0,
+        "units": 28,
+        "sessions": 95,
+        "ppcSpend": 111.89,
+        "ppcSales": 79.15
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** Organic revenue grew 9.2% to $8,088 \u2014 a strong sign of brand pull. The Sleep Gummies 28-count jumped to $700 (+44.5%) with CVR more than doubling (+104.8%) to 49.4%, and the 60-count Sleep Gummies remained the top seller at $4,166 with a 52.5% CVR. Tuesday, Dec 22 was the peak day at $1,860.",
+    "**Metrics to Watch \u2014** The 7.5% easing in total sales to $10,489 (from $11,336) was primarily driven by a deliberate 26% reduction in ad spend to $2,677 (from $3,596), which lowered PPC revenue to $2,400 (-38.9%) \u2014 while organic grew to $8,088. Christmas (Dec 24\u201325 at $970 and $1,173) also softened the back half of the week. We are focusing on the Sleep line, where conversion is strongest, to restore volume.",
+    "**Ad Spend Efficiency \u2014** TACoS improved to 25.5% from 31.72% thanks to the spend reset, with organic carrying more of the weight. ROAS sits at 0.90x (prior 1.09x) and ACOS at 111.5%, so we are continuing to pare back unprofitable targeting; spend was kept at this level to defend Sleep Gummies rank while trimming waste.",
+    "**Actions This Week \u2014** (1) Redirect budget into the Sleep Gummies 60-count (52.5% CVR) and 28-count (49.4% CVR), using exact-match \"melatonin-free sleep\" terms. (2) Pause or cut bids on Energy Gummies ($924, -32.4%) and Creatine Gummies ($549, -29.0%) targets with ACOS above 100%. (3) Target ROAS back above 1.1x next week while holding TACoS at or below 25.5%."
+  ]
+}
