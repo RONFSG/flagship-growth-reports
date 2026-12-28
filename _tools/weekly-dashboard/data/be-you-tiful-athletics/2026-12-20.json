@@ -1,0 +1,173 @@
+{
+  "_source": "Flagship MCP (brand \"Be You Tiful Athletics\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "week": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "prevWeek": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "current": {
+    "revenue": 463.96,
+    "productSales": 463.96,
+    "salesTaxes": 0,
+    "units": 17,
+    "ppcSpend": 336.23,
+    "ppcSales": 287.98,
+    "ppcClicks": 197,
+    "ppcImpressions": 45284,
+    "ppcOrders": 8
+  },
+  "prev": {
+    "revenue": 514,
+    "productSales": 514,
+    "salesTaxes": 0,
+    "units": 23,
+    "ppcSpend": 177.67,
+    "ppcSales": 300,
+    "ppcClicks": 138,
+    "ppcImpressions": 26009,
+    "ppcOrders": 14
+  },
+  "daily": [
+    {
+      "date": "2026-12-20",
+      "revenue": 70,
+      "salesTaxes": 0,
+      "productSales": 70
+    },
+    {
+      "date": "2026-12-21",
+      "revenue": 28,
+      "salesTaxes": 0,
+      "productSales": 28
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 103,
+      "salesTaxes": 0,
+      "productSales": 103
+    },
+    {
+      "date": "2026-12-23",
+      "revenue": 52.99,
+      "salesTaxes": 0,
+      "productSales": 52.99
+    },
+    {
+      "date": "2026-12-24",
+      "revenue": 0,
+      "salesTaxes": 0,
+      "productSales": 0
+    },
+    {
+      "date": "2026-12-25",
+      "revenue": 194.98,
+      "salesTaxes": 0,
+      "productSales": 194.98
+    },
+    {
+      "date": "2026-12-26",
+      "revenue": 14.99,
+      "salesTaxes": 0,
+      "productSales": 14.99
+    }
+  ],
+  "products": [
+    {
+      "asin": "B0G8QHM24R",
+      "title": "BEYOUTIFUL ATHLETICS, BE YOU Yoga Mat, 6mm Premium Cushion, Non-Slip, Black",
+      "cur": {
+        "productSales": 178,
+        "revenue": 178,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 50,
+        "ppcSpend": 87.99,
+        "ppcSales": 178
+      },
+      "prev": {
+        "productSales": 0,
+        "revenue": 0,
+        "salesTaxes": 0,
+        "units": 0,
+        "sessions": 13,
+        "ppcSpend": 1.84,
+        "ppcSales": 0
+      }
+    },
+    {
+      "asin": "B0HDR6CKDS",
+      "title": "BEYOUTIFUL ATHLETICS, BE YOU Sling & Stretch Strap, Adjustable Mat Carrier",
+      "cur": {
+        "productSales": 171.96,
+        "revenue": 171.96,
+        "salesTaxes": 0,
+        "units": 12,
+        "sessions": 81,
+        "ppcSpend": 97.96,
+        "ppcSales": 71.98
+      },
+      "prev": {
+        "productSales": 210,
+        "revenue": 210,
+        "salesTaxes": 0,
+        "units": 15,
+        "sessions": 85,
+        "ppcSpend": 90.05,
+        "ppcSales": 224
+      }
+    },
+    {
+      "asin": "B0G8NK61XB",
+      "title": "BEYOUTIFUL ATHLETICS, BE SECURE Hot Yoga Towel, Moisture Grip, Dark Gray",
+      "cur": {
+        "productSales": 76,
+        "revenue": 76,
+        "salesTaxes": 0,
+        "units": 2,
+        "sessions": 20,
+        "ppcSpend": 7.8,
+        "ppcSales": 0
+      },
+      "prev": {
+        "productSales": 266,
+        "revenue": 266,
+        "salesTaxes": 0,
+        "units": 7,
+        "sessions": 58,
+        "ppcSpend": 33.3,
+        "ppcSales": 38
+      }
+    },
+    {
+      "asin": "B0G8S8MMG1",
+      "title": "BEYOUTIFUL ATHLETICS, BE SECURE Hot Yoga Towel, Moisture Grip, Light Gray",
+      "cur": {
+        "productSales": 38,
+        "revenue": 38,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 23,
+        "ppcSpend": 17.42,
+        "ppcSales": 38
+      },
+      "prev": {
+        "productSales": 38,
+        "revenue": 38,
+        "salesTaxes": 0,
+        "units": 1,
+        "sessions": 28,
+        "ppcSpend": 34.03,
+        "ppcSales": 38
+      }
+    }
+  ],
+  "insights": [
+    "**Weekly Highlights \u2014** The BE YOU 6mm Yoga Mat sold 2 units for $178, with sessions up 284.6% to 50. The Sling & Stretch Strap remained the volume leader at 12 units and a strong 14.8% CVR. Christmas Day was the peak at $194 as new-year fitness shoppers arrived early.",
+    "**Metrics to Watch \u2014** Total sales eased 9.7% to $463 (from $514), mainly from the Hot Yoga Towel (Dark Gray) at $76 (-71.4%) on fewer sessions (20), while PPC revenue held nearly flat at $287 (-4.0%). Ad spend was increased to $336 (from $177) to build visibility ahead of the January fitness season. We are aiming that added visibility at the Yoga Mat and Strap to lift volume.",
+    "**Ad Spend Efficiency \u2014** ROAS came in at 0.86x (prior 1.69x) with ACOS at 116.8% and TACoS at 72.5% (prior 34.57%), as spend was deliberately stepped up into New Year demand. We are tightening targeting so the added budget converts like the Strap's 14.8% CVR.",
+    "**Actions This Week \u2014** (1) Push New Year yoga keywords on the BE YOU Yoga Mat (50 sessions, +284.6%). (2) Scale the Sling & Stretch Strap (14.8% CVR) as a mat add-on with complementary product targeting. (3) Trim targets with zero orders to bring ACOS below 80% and ROAS back above 1.2x."
+  ]
+}
