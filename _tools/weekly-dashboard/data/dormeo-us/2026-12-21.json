@@ -1,0 +1,229 @@
+{
+ "_source": "Flagship MCP, brand Dormeo US, USD. Totals/daily = amazon_get_sales_summary ordered product sales (Total Sales = productSales; Flagship has no revenue/tax split, so revenue = productSales, salesTaxes = 0). PPC = amazon_get_ads_summary (SP+SB+SD). Per-ASIN = amazon_get_sales_by_asin. All 7 days present; Dec 27 sales and all ad attribution for both weeks not final yet. Prior week re-pulled (now finalized). Pulled 2026-12-29.",
+ "week": {
+  "start": "2026-12-21",
+  "end": "2026-12-27"
+ },
+ "prevWeek": {
+  "start": "2026-12-14",
+  "end": "2026-12-20"
+ },
+ "current": {
+  "revenue": 85431.94,
+  "productSales": 85431.94,
+  "salesTaxes": 0,
+  "units": 237,
+  "ppcSpend": 5290.51,
+  "ppcSales": 35608.43,
+  "ppcClicks": 3763,
+  "ppcImpressions": 734096,
+  "ppcOrders": 98
+ },
+ "prev": {
+  "revenue": 88408.62,
+  "productSales": 88408.62,
+  "salesTaxes": 0,
+  "units": 230,
+  "ppcSpend": 4882.91,
+  "ppcSales": 39034.7,
+  "ppcClicks": 2911,
+  "ppcImpressions": 472994,
+  "ppcOrders": 105
+ },
+ "daily": [
+  {
+   "date": "2026-12-21",
+   "revenue": 10458.53,
+   "salesTaxes": 0,
+   "productSales": 10458.53
+  },
+  {
+   "date": "2026-12-22",
+   "revenue": 10737.98,
+   "salesTaxes": 0,
+   "productSales": 10737.98
+  },
+  {
+   "date": "2026-12-23",
+   "revenue": 10767.8,
+   "salesTaxes": 0,
+   "productSales": 10767.8
+  },
+  {
+   "date": "2026-12-24",
+   "revenue": 9977.04,
+   "salesTaxes": 0,
+   "productSales": 9977.04
+  },
+  {
+   "date": "2026-12-25",
+   "revenue": 7743.25,
+   "salesTaxes": 0,
+   "productSales": 7743.25
+  },
+  {
+   "date": "2026-12-26",
+   "revenue": 19993.54,
+   "salesTaxes": 0,
+   "productSales": 19993.54
+  },
+  {
+   "date": "2026-12-27",
+   "revenue": 15753.8,
+   "salesTaxes": 0,
+   "productSales": 15753.8
+  }
+ ],
+ "insights": [
+  "**Weekly Highlights \u2014** Dormeo US closed Christmas week with a strong post-holiday surge: Sat Dec 26 was the peak day at $19,993 and Sun Dec 27 added $15,753. The Queen topper held the top spot at $39,038 on 104 units (+4.0%) with sessions up 47.9% to 3750, while the California King grew 12.6% to $6,133 and the Twin rose 16.8% to $5,936.",
+  "**Metrics to Watch \u2014** Total sales eased 3.4% to $85,431, driven primarily by the Christmas Day lull (Fri Dec 25 at $7,743) and PPC revenue still settling at $35,608 (-8.8%) as attribution windows close. Organic held firm and grew 0.9% to $49,823. The King topper dipped 32.3% to $14,350 as its CVR eased to 2.6% despite sessions up 30.4% to 1211, and we are focused on converting that higher post-holiday traffic to bring King volume back.",
+  "**Ad Spend Efficiency \u2014** We leaned into holiday demand with ad spend of $5,290 (prior $4,882), delivering $35,608 in PPC revenue at 6.73x ROAS and a 14.9% ACOS. TACoS sits at 6.2% (prior 5.52%) with ad CTR at 0.51% and ad CVR at 2.60%; ROAS should firm up as late-week ad attribution finalizes, and we are trimming low-converting holiday bids to restore it toward 7.99x.",
+  "**Actions This Week \u2014** We will shift budget toward the Queen topper's top converting keywords to capture its 47.9% session lift and lift its 2.8% CVR, and tighten King topper bids to high-intent search terms to rebuild CVR from 2.6%. We will also scale the California King and Twin campaigns (+12.6% and +16.8%) into the post-holiday sales window and test new ad creative to lift ad CTR above 0.51%."
+ ],
+ "products": [
+  {
+   "asin": "B07WFHMD2V",
+   "title": "Dormeo Premium Queen Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 39038.16,
+    "salesTaxes": 0,
+    "units": 104,
+    "sessions": 3750,
+    "productSales": 39038.16
+   },
+   "prev": {
+    "revenue": 39501,
+    "salesTaxes": 0,
+    "units": 100,
+    "sessions": 2535,
+    "productSales": 39501
+   }
+  },
+  {
+   "asin": "B07WGH7QNP",
+   "title": "Dormeo Premium King Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 14350.05,
+    "salesTaxes": 0,
+    "units": 31,
+    "sessions": 1211,
+    "productSales": 14350.05
+   },
+   "prev": {
+    "revenue": 21210.75,
+    "salesTaxes": 0,
+    "units": 43,
+    "sessions": 929,
+    "productSales": 21210.75
+   }
+  },
+  {
+   "asin": "B07WGHV3DS",
+   "title": "Dormeo Premium Full Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 10262.56,
+    "salesTaxes": 0,
+    "units": 28,
+    "sessions": 877,
+    "productSales": 10262.56
+   },
+   "prev": {
+    "revenue": 11760,
+    "salesTaxes": 0,
+    "units": 30,
+    "sessions": 719,
+    "productSales": 11760
+   }
+  },
+  {
+   "asin": "B07WGHBD5W",
+   "title": "Dormeo Premium California King Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 6133.05,
+    "salesTaxes": 0,
+    "units": 13,
+    "sessions": 327,
+    "productSales": 6133.05
+   },
+   "prev": {
+    "revenue": 5445,
+    "salesTaxes": 0,
+    "units": 11,
+    "sessions": 221,
+    "productSales": 5445
+   }
+  },
+  {
+   "asin": "B07WJMHJ2P",
+   "title": "Dormeo Premium Twin Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 5936.2,
+    "salesTaxes": 0,
+    "units": 21,
+    "sessions": 533,
+    "productSales": 5936.2
+   },
+   "prev": {
+    "revenue": 5083,
+    "salesTaxes": 0,
+    "units": 17,
+    "sessions": 398,
+    "productSales": 5083
+   }
+  },
+  {
+   "asin": "B07WHHQBQX",
+   "title": "Dormeo Premium Twin XL Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 3952,
+    "salesTaxes": 0,
+    "units": 13,
+    "sessions": 277,
+    "productSales": 3952
+   },
+   "prev": {
+    "revenue": 3250,
+    "salesTaxes": 0,
+    "units": 10,
+    "sessions": 261,
+    "productSales": 3250
+   }
+  },
+  {
+   "asin": "B09KDRCK2C",
+   "title": "Dormeo Premium Split King Breathable Mattress Topper - Octaspring",
+   "cur": {
+    "revenue": 3222.45,
+    "salesTaxes": 0,
+    "units": 7,
+    "sessions": 174,
+    "productSales": 3222.45
+   },
+   "prev": {
+    "revenue": 990,
+    "salesTaxes": 0,
+    "units": 2,
+    "sessions": 119,
+    "productSales": 990
+   }
+  },
+  {
+   "asin": "B0DK9XZGB1",
+   "title": "Dormeo The Essentials King Mattress Topper - Octacell 2-Inch",
+   "cur": {
+    "revenue": 1299.96,
+    "salesTaxes": 0,
+    "units": 4,
+    "sessions": 247,
+    "productSales": 1299.96
+   },
+   "prev": {
+    "revenue": 974.97,
+    "salesTaxes": 0,
+    "units": 3,
+    "sessions": 257,
+    "productSales": 974.97
+   }
+  }
+ ]
+}
