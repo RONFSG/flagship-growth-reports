@@ -1,0 +1,72 @@
+{
+"_week": "2026-12-21 to 2026-12-27 (Week 52). Written from that week's numbers.",
+"week_story": [
+"Christmas week shape: Mon–Thu ran $10.6K–$11.3K a day, Christmas Day was the low at $8.1K, then Dec 26 was the best day at $20.8K and 55 orders.",
+"King fell 34% to $14.9K (31 units vs 43). Twin & XL rose 16% to $10.4K and Cal/Split/RV 30% to $9.5K; Queen held at $40.5K (103 units)."
+],
+"refunds_title": "Refunds steady",
+"refunds": [
+"Refunds were $4,839 (vs $4,214). Net payout fell 11% to $56.1K as revenue dipped and ad spend rose."
+],
+"pacing_reco": "December is at $326.1K through Dec 27, 19% behind the same days last year ($403.7K). Keep the post-holiday push on Queen and King through Dec 31.",
+"ads_context": [
+"Ad spend rose 7% to $5,524 while ad sales fell 9% to $36,286.",
+"ACoS rose to 15.2% (from 13.0%) and TACoS to 6.2% (from 5.4%). Impressions rose to 762K from 482K."
+],
+"ads_strategy": [
+"Branded keywords returned $19,955 on $2,181 (10.9% ACoS, 53 orders); their spend fell 19%.",
+"Category keywords spent $1,779 (up 20%) for $5,933 (30.0% ACoS). Auto targeting more than doubled to $321 and returned $3,761 (8.5% ACoS)."
+],
+"bid_moves": [
+"Lower the bid on “mattress toppers” (phrase): $654 for 4 orders (46% ACoS), up from $87 last week.",
+"Lower or pause Sponsored Brands “queen mattress topper” (exact): $348 for $198 in sales.",
+"Raise budget on Queen auto ($208 → $3,172, 6.6% ACoS) and Queen “mattress topper queen” phrase ($115 → $2,676)."
+],
+"coupons": [
+"This week: no coupon orders (none the week before either).",
+"December to date: 76 coupon orders, all in the first week of the month."
+],
+"promotions": [
+"This week: 10 promotion orders and $65 in promotional discounts (vs 7 orders and $49 last week).",
+"December to date: 31 promotion orders and $2,906 in promotional discounts."
+],
+"events": [
+"New Year sleep sales run through Jan 1; January is a reset month for bedding demand.",
+"MLK Day sales: Jan 18, 2027. Presidents' Day sales: Feb 15, 2027.",
+"Priority: decide on a January coupon for Queen and King now."
+],
+"reviews_title": "No new reviews in Sellerise",
+"reviews_body": [
+"Sellerise shows 0 reviews dated in the last 90 days for the Dormeo US products, so there is no rating trend to show.",
+"Current listing ratings: Essentials topper 4.4, Premium topper 4.2, SnowTek sheets 4.6, Twin XL protector 3.8, SnowTek topper 3.6."
+],
+"reviews_reco": [
+"Turn on review tracking for Dormeo US in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show new reviews per line.",
+"SnowTek topper (3.6) and the Twin XL protector (3.8) are the lowest-rated listings; read their newest 1–3 star reviews."
+],
+"recommendations": [
+["Inventory", "The inventory sheet hasn't been updated since last week: it still shows 17 of 23 selling SKUs out of stock. Get the new sheet update and confirm inbound.", "Account team", "This week"],
+["Ads", "Lower the bid on the “mattress toppers” phrase target ($654, 46% ACoS) and pause SB “queen mattress topper” exact ($348 for $198).", "Ads team", "This week"],
+["Ads", "Pause the SnowTek & Essentials category exact campaign ($239, no sales) and Streaming TV ($138, no sales).", "Ads team", "This week"],
+["Ads", "Move budget to Queen auto and Queen category phrase: 6.6% and 4.3% ACoS with 15 orders between them.", "Ads team", "This week"],
+["Ads", "Add the 2 converting search terms as exact keywords and negate the 10 no-sale terms after review.", "Ads team", "This week"],
+["Marketing", "Set a Queen and King coupon for January: no coupon orders for three weeks.", "Account team", "By Jan 4"],
+["Account health", "Clear the 32 critical Sellerise alerts, incl. 11 out-of-stock alerts.", "Account team", "Next week"]
+],
+"position": [
+"Revenue dipped 7% to $89.5K over Christmas; Dec 26 was the best day of the month so far at $20.8K.",
+"December is at $326.1K through Dec 27, 19% behind last year, pacing to about $374K."
+],
+"next_steps": [
+"Trim the generic and SB category spend.",
+"Fund Queen auto and category phrase.",
+"Set a January coupon on Queen and King.",
+"Get the new inventory sheet update."
+],
+"data_ask": [
+"January deal and coupon plan.",
+"This week's inventory sheet update (with its date).",
+"Review tracking turned on in Sellerise.",
+"Category / brand impression share (Brand Analytics)."
+]
+}
