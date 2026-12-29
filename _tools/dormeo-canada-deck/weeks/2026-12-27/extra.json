@@ -1,0 +1,417 @@
+{
+ "_source": "Sellerise MCP, account Dormeo, marketplace CA, pulled 2026-12-29 (Monday-Sunday weeks; 4-week table from the saved weekly totals)",
+ "weeks": [
+  {
+   "label": "Nov 30 – Dec 6",
+   "revenue": 55136.62,
+   "units": 121,
+   "orders": 121,
+   "impressions": 945459,
+   "clicks": 4147,
+   "refundUnits": 16,
+   "refundRate": 13.22,
+   "spend": 7878.12,
+   "adSales": 36686.83,
+   "acos": 21.47,
+   "tacos": 14.29
+  },
+  {
+   "label": "Dec 7 – 13",
+   "revenue": 53732.41,
+   "units": 102,
+   "orders": 102,
+   "impressions": 591125,
+   "clicks": 3008,
+   "refundUnits": 18,
+   "refundRate": 17.65,
+   "spend": 4802.19,
+   "adSales": 32642.95,
+   "acos": 14.71,
+   "tacos": 8.94
+  },
+  {
+   "label": "Dec 14 – 20",
+   "revenue": 68279.25,
+   "units": 138,
+   "orders": 136,
+   "impressions": 741103,
+   "clicks": 4071,
+   "refundUnits": 9,
+   "refundRate": 6.62,
+   "spend": 7236.75,
+   "adSales": 43599.9,
+   "acos": 16.6,
+   "tacos": 10.6
+  },
+  {
+   "label": "Dec 21 – 27",
+   "revenue": 62739.51,
+   "units": 136,
+   "orders": 133,
+   "impressions": 835138,
+   "clicks": 4728,
+   "refundUnits": 11,
+   "refundRate": 8.27,
+   "spend": 5600.81,
+   "adSales": 36981.32,
+   "acos": 15.14,
+   "tacos": 8.93,
+   "net": 36854.55,
+   "refunds": 2239.87,
+   "adOrders": 84,
+   "cpc": 1.18,
+   "cvr": 1.78
+  }
+ ],
+ "mtd": {
+  "through": "2026-12-27",
+  "days": 27,
+  "revenue": 218683.49,
+  "units": 449,
+  "orders": 444,
+  "spend": 23993.12,
+  "adSales": 141657.83,
+  "acos": 16.94,
+  "tacos": 10.97,
+  "refundRate": 11.94
+ },
+ "mtdLY": {
+  "through": "2025-12-27",
+  "days": 27,
+  "revenue": 260093.95,
+  "units": 502,
+  "orders": 488,
+  "spend": 0,
+  "adSales": 0,
+  "acos": 0,
+  "tacos": 0,
+  "refundRate": 13.11
+ },
+ "daily": [
+  [
+   "2026-12-14",
+   11569.73,
+   873.55,
+   7632.98,
+   25,
+   18
+  ],
+  [
+   "2026-12-15",
+   10304.48,
+   1006.89,
+   7931.98,
+   20,
+   17
+  ],
+  [
+   "2026-12-16",
+   4401.42,
+   940.98,
+   3906.98,
+   13,
+   12
+  ],
+  [
+   "2026-12-17",
+   11650.89,
+   892.08,
+   5560.99,
+   21,
+   11
+  ],
+  [
+   "2026-12-18",
+   8392.15,
+   944.76,
+   5612.98,
+   17,
+   11
+  ],
+  [
+   "2026-12-19",
+   12391.53,
+   1390.87,
+   8190,
+   22,
+   16
+  ],
+  [
+   "2026-12-20",
+   9569.05,
+   1187.62,
+   4763.99,
+   18,
+   11
+  ],
+  [
+   "2026-12-21",
+   7440.48,
+   982.13,
+   6734.38,
+   17,
+   17
+  ],
+  [
+   "2026-12-22",
+   9823.43,
+   966.07,
+   5270.78,
+   21,
+   13
+  ],
+  [
+   "2026-12-23",
+   3879.81,
+   1026.68,
+   2525.43,
+   11,
+   5
+  ],
+  [
+   "2026-12-24",
+   6913.38,
+   784.88,
+   3691.72,
+   16,
+   9
+  ],
+  [
+   "2026-12-25",
+   6638.1,
+   760.91,
+   6916.3,
+   13,
+   13
+  ],
+  [
+   "2026-12-26",
+   16321.6,
+   783.38,
+   8043.14,
+   31,
+   18
+  ],
+  [
+   "2026-12-27",
+   11722.71,
+   296.76,
+   3799.57,
+   24,
+   9
+  ]
+ ],
+ "searchTerms": {
+  "total": 471,
+  "winners": 8,
+  "harvest": 2,
+  "negative": 15,
+  "noPurchase": 20,
+  "rows": [
+   [
+    "dormeo mattress topper",
+    "SP",
+    27790,
+    282,
+    13,
+    433.83,
+    5030.2
+   ],
+   [
+    "dormeo mattress topper queen",
+    "SP",
+    10660,
+    263,
+    6,
+    294.87,
+    2340.88
+   ],
+   [
+    "dormeo mattress topper king",
+    "SP",
+    4242,
+    56,
+    3,
+    149.03,
+    1570.77
+   ],
+   [
+    "dormeo",
+    "SP",
+    1949,
+    78,
+    4,
+    58.1,
+    1498.92
+   ],
+   [
+    "dormeo mattress topper canada",
+    "SP",
+    534,
+    10,
+    2,
+    10.26,
+    1160.22
+   ],
+   [
+    "dormeo mattress topper queen size",
+    "SP",
+    87,
+    4,
+    2,
+    5.1,
+    1030.44
+   ],
+   [
+    "dormeo pillows",
+    "SP",
+    1976,
+    15,
+    3,
+    12.23,
+    905.97
+   ],
+   [
+    "dormeo mattress topper",
+    "SB",
+    1044,
+    57,
+    1,
+    402.75,
+    742.14
+   ]
+  ],
+  "category": [
+   [
+    "mattress topper",
+    "SP",
+    64045,
+    296,
+    3,
+    615.62,
+    1630.29
+   ],
+   [
+    "dinero mattress topper",
+    "SP",
+    4,
+    2,
+    2,
+    2.19,
+    1040.22
+   ],
+   [
+    "natural latex mattress topper",
+    "SP",
+    19,
+    3,
+    1,
+    4.5,
+    645
+   ],
+   [
+    "king mattress topper",
+    "SP",
+    422,
+    13,
+    1,
+    31.77,
+    599.85
+   ],
+   [
+    "mattress topper queen size firm",
+    "SB",
+    3,
+    1,
+    1,
+    3.02,
+    554
+   ]
+  ]
+ },
+ "targets": {
+  "total": 557,
+  "winners": 28,
+  "needsAttention": 121,
+  "highAcos": 2,
+  "noSales": 16,
+  "lowCtr": 29,
+  "rows": [
+   [
+    "mattress topper",
+    "Exact",
+    "Category",
+    301.64,
+    515.22,
+    58.55,
+    138,
+    1
+   ],
+   [
+    "mattress +topper",
+    "Exact",
+    "Category",
+    292.25,
+    515.22,
+    56.72,
+    131,
+    1
+   ],
+   [
+    "dormeo mattress toppers queen",
+    "Exact",
+    "Brand",
+    216.13,
+    2060.88,
+    10.49,
+    216,
+    4
+   ],
+   [
+    "dormeo",
+    "Phrase",
+    "Brand",
+    212.72,
+    1753.7,
+    12.13,
+    242,
+    3
+   ],
+   [
+    "mattress +topper",
+    "Phrase",
+    "Category",
+    207.69,
+    2070.66,
+    10.03,
+    153,
+    4
+   ]
+  ]
+ },
+ "reviews": {
+  "available": false
+ },
+ "alerts": {
+  "total": 154,
+  "actionable": 19,
+  "critical": 14,
+  "warning": 5,
+  "byType": {
+   "Listing price": 52,
+   "Listing images": 29,
+   "Title": 18,
+   "Title differentiation": 10,
+   "Inactive": 10,
+   "Buy Box gained": 10,
+   "Buy Box lost": 9,
+   "Out of stock": 4,
+   "Reimbursable units": 4,
+   "Dimensions": 2,
+   "Hijacker (liquidation)": 2,
+   "Hijacker": 2,
+   "Stranded": 1,
+   "Child ASINs changed": 1
+  }
+ }
+}

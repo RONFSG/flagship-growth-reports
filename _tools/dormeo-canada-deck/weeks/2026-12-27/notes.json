@@ -1,0 +1,72 @@
+{
+"_week": "2026-12-21 to 2026-12-27 (Week 52, Monday–Sunday), Dormeo Canada, CAD. Written from that week's numbers.",
+"week_story": [
+"Boxing Day led the week: Dec 26 brought $16.3K, the best day, and Sunday added $11.7K. Wednesday Dec 23 was the low at $3.9K.",
+"Twin & XL more than doubled to $10.0K (24 units vs 9), led by the Twin XL topper ($6.2K vs $0.9K). Queen fell 13% to $25.0K (43 units) and Full 37% to $7.1K."
+],
+"refunds_title": "Refunds edged up",
+"refunds": [
+"Refunds were $2,240 (vs $2,041). Net payout slipped 3% to $36.9K as ad spend came down."
+],
+"pacing_reco": "December is at $218.7K through Dec 27, 16% behind the same days last year ($260.1K). Keep Boxing Week offers on Queen and King live through Dec 31.",
+"ads_context": [
+"Ad spend fell 23% to $5,601 and ad sales fell 15% to $36,981.",
+"ACoS improved to 15.1% (from 16.6%) and TACoS to 8.9% (from 10.6%)."
+],
+"ads_strategy": [
+"Branded keywords brought $22,153 on $2,345 (10.6% ACoS, 53 orders); their spend fell 35%.",
+"Category keywords spent $1,142 for $5,161 (22.1% ACoS). Streaming TV spent $344 for $1,486 (3 orders) after a week with no sales."
+],
+"bid_moves": [
+"Lower the bid on “mattress topper” (exact): $302 for $515 this week (58.6% ACoS), after $4,368 the week before.",
+"Lower bids on the Full category “mattress +topper” (exact): $292 for $515 (1 order).",
+"Raise budget on “mattress +topper” (phrase, $208 → $2,071) and King branded exact ($221 → $3,056)."
+],
+"coupons": [
+"This week: no coupon orders (none the week before either).",
+"December to date: 31 coupon orders, all in the first week of the month."
+],
+"promotions": [
+"This week: 8 promotion orders and $37 in promotional discounts (vs 16 orders and $92 last week).",
+"December to date: 55 promotion orders and $1,810 in promotional discounts."
+],
+"events": [
+"Boxing Week sales run through Dec 31.",
+"New Year's Day: Jan 1. January is a reset month for bedding demand.",
+"Priority: decide on a January coupon for Queen and King now."
+],
+"reviews_title": "No review data in Sellerise",
+"reviews_body": [
+"Sellerise returned no review records for Dormeo Canada over the last 90 days.",
+"That means review tracking isn't pulling for this marketplace, not that there were no reviews."
+],
+"reviews_reco": [
+"Turn on review tracking for Dormeo Canada in Sellerise (or pull Amazon's Customer Reviews report) so the deck can show star rating and review count per line.",
+"Clear the 2 hijacker and 2 liquidation-hijacker alerts still open in Sellerise."
+],
+"recommendations": [
+["Inventory", "The inventory sheet hasn't been updated since last week: it still shows Queen at 0 available and 253 inbound, yet Queen sold 43 units. Get the new sheet update.", "Account team", "This week"],
+["Inventory", "Twin & XL sold 24 units against 82 available on the sheet; confirm its 130 inbound units are checked in.", "Account team", "This week"],
+["Ads", "Lower bids on the two “mattress topper” exact targets: $594 together for $1,030 in sales.", "Ads team", "This week"],
+["Ads", "Pause the remarketing audience campaign ($125, no sales).", "Ads team", "This week"],
+["Ads", "Move budget to “mattress +topper” phrase (10.0% ACoS) and King branded exact (7.2% ACoS, 6 orders).", "Ads team", "This week"],
+["Marketing", "Set a Queen and King coupon for January: no coupon orders for three weeks.", "Account team", "By Jan 4"],
+["Account health", "Clear the 14 critical Sellerise alerts, incl. the hijacker alerts.", "Account team", "This week"]
+],
+"position": [
+"Revenue dipped 8% to $62.7K over Christmas, with Boxing Day the best day; ACoS improved to 15.1% on 23% less spend.",
+"December is at $218.7K through Dec 27, 16% behind last year, pacing to about $251K."
+],
+"next_steps": [
+"Keep Boxing Week offers live to Dec 31.",
+"Trim the exact “mattress topper” targets.",
+"Set a January coupon on Queen and King.",
+"Get the new inventory sheet update."
+],
+"data_ask": [
+"January deal and coupon plan.",
+"This week's inventory sheet update (Queen still shows 0 available).",
+"Review tracking turned on in Sellerise.",
+"Category / brand impression share (Brand Analytics)."
+]
+}
