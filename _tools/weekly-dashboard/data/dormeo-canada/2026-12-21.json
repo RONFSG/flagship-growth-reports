@@ -1,5 +1,5 @@
 {
- "_source": "Flagship MCP, brand Dormeo CA, native CAD. Totals/daily = amazon_get_sales_summary ordered product sales (Total Sales = productSales; revenue = productSales, salesTaxes = 0). Ads: amazon_get_ads_summary returned no data (Dormeo CA ad profile not mapped yet), so all PPC fields are 0 for both weeks. Per-ASIN = amazon_get_sales_by_asin. All 7 days present; Dec 27 not final. Prior week re-pulled (now finalized). Pulled 2026-12-29.",
+ "_source": "Flagship MCP, brand Dormeo CA, native CAD. Totals/daily = amazon_get_sales_summary ordered product sales (Total Sales = productSales; revenue = productSales, salesTaxes = 0). Per-ASIN = amazon_get_sales_by_asin. PPC = Sellerise get_account_metrics (accountSearch Dormeo, marketplace CA, CAD, Mon-Sun dates, SP 7d attribution) because Flagship has no Dormeo CA ad profile mapped; Sellerise productSales matched Flagship exactly for both weeks. All 7 days present; Dec 27 not final. Pulled 2026-12-29.",
  "week": {
   "start": "2026-12-21",
   "end": "2026-12-27"
@@ -13,22 +13,22 @@
   "productSales": 55927.58,
   "salesTaxes": 0,
   "units": 136,
-  "ppcSpend": 0,
-  "ppcSales": 0,
-  "ppcClicks": 0,
-  "ppcImpressions": 0,
-  "ppcOrders": 0
+  "ppcSpend": 5600.81,
+  "ppcSales": 36981.32,
+  "ppcClicks": 4728,
+  "ppcImpressions": 835127,
+  "ppcOrders": 84
  },
  "prev": {
   "revenue": 60607.13,
   "productSales": 60607.13,
   "salesTaxes": 0,
   "units": 138,
-  "ppcSpend": 0,
-  "ppcSales": 0,
-  "ppcClicks": 0,
-  "ppcImpressions": 0,
-  "ppcOrders": 0
+  "ppcSpend": 7216.8,
+  "ppcSales": 44394.41,
+  "ppcClicks": 4060,
+  "ppcImpressions": 739443,
+  "ppcOrders": 98
  },
  "daily": [
   {
@@ -75,10 +75,10 @@
   }
  ],
  "insights": [
-  "**Weekly Highlights \u2014** Dormeo Canada finished Christmas week with a strong Boxing Day surge: Sat Dec 26 was the peak day at $14,349 and Sun Dec 27 followed at $10,649. The Twin XL topper broke out to $5,566 (+597.5%) on 15 units with CVR up to 2.9%, the Twin rose 21.6% to $3,386 on sessions up 56.4%, and the Queen led the line at $22,309 on 43 units.",
-  "**Metrics to Watch \u2014** Total sales eased 7.7% to $55,927, driven mainly by quieter pre-Christmas days (Wed Dec 23 at $3,397) rather than weaker demand: Queen sessions grew 11.8% to 1437 and King sessions held at 1266 (+1.2%). The Full topper dipped 37.1% to $6,273 as its CVR eased to 1.7% while sessions rose 9.3% to 718, and we are focused on converting that added traffic to bring Full and Queen volume back.",
-  "**Ad Spend Efficiency \u2014** Ad data for Dormeo Canada is not yet connected in our reporting feed, so ROAS, ACOS and TACoS are not shown this week; all $55,927 is reported as organic (-7.7% WoW). We are mapping the CA ad profile so upcoming reports include full PPC metrics.",
-  "**Actions This Week \u2014** We will complete the Canada ad-profile connection to restore ROAS and TACoS tracking. We will build on the Twin XL's +597.5% lift with dedicated keyword coverage, and tighten targeting on the Full topper (718 sessions at a 1.7% CVR) and King topper (1266 sessions at a 1.3% CVR) to high-intent search terms to lift conversion into the post-holiday window."
+  "**Weekly Highlights \u2014** Dormeo Canada finished Christmas week with a strong Boxing Day surge: Sat Dec 26 was the peak day at $14,349 and Sun Dec 27 followed at $10,649. Organic revenue grew 16.9% to $18,946, the Twin XL topper broke out to $5,566 (+597.5%) on 15 units, and the Twin rose 21.6% to $3,386 on sessions up 56.4%.",
+  "**Metrics to Watch \u2014** The 7.7% easing in total sales to $55,927 was driven primarily by a leaner ad budget \u2014 spend of $5,600 versus $7,216 \u2014 which brought PPC revenue to $36,981 (-16.7%), while organic revenue climbed 16.9% to $18,946. The Full topper dipped 37.1% to $6,273 as its CVR eased to 1.7% on sessions up 9.3% to 718, and we are refocusing spend on the Queen and Full toppers to bring volume back.",
+  "**Ad Spend Efficiency \u2014** Efficiency improved this week: ROAS rose to 6.60x from 6.15x and TACoS fell to 10.0% from 11.91%, on a 15.1% ACOS. Ad CTR was 0.57% with a 1.78% ad CVR, so every ad dollar worked harder while organic carried more of the load.",
+  "**Actions This Week \u2014** We will reinvest part of the saved budget into the Queen topper (1437 sessions, 3.0% CVR) at the current 6.60x ROAS to restore paid volume. We will build dedicated keyword coverage behind the Twin XL's +597.5% lift, and tighten Full topper targeting (718 sessions at a 1.7% CVR) to high-intent terms while testing new ad creative to lift ad CTR above 0.57%."
  ],
  "products": [
   {
