@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"Hapad\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "_source": "Flagship MCP. Sales+Ads refreshed 2026-12-29.",
   "week": {
     "start": "2026-12-20",
     "end": "2026-12-26"
@@ -9,15 +9,15 @@
     "end": "2026-12-19"
   },
   "current": {
-    "revenue": 12982.58,
-    "productSales": 12982.58,
+    "revenue": 12946.11,
+    "productSales": 12946.11,
     "salesTaxes": 0,
     "units": 865,
     "ppcSpend": 2976.78,
-    "ppcSales": 5653.64,
+    "ppcSales": 5834.68,
     "ppcClicks": 1699,
-    "ppcImpressions": 217769,
-    "ppcOrders": 292
+    "ppcImpressions": 217436,
+    "ppcOrders": 302
   },
   "prev": {
     "revenue": 14843.36,
@@ -39,9 +39,9 @@
     },
     {
       "date": "2026-12-21",
-      "revenue": 2537.2,
+      "revenue": 2507.23,
       "salesTaxes": 0,
-      "productSales": 2537.2
+      "productSales": 2507.23
     },
     {
       "date": "2026-12-22",
@@ -63,9 +63,9 @@
     },
     {
       "date": "2026-12-25",
-      "revenue": 1194.89,
+      "revenue": 1188.39,
       "salesTaxes": 0,
-      "productSales": 1194.89
+      "productSales": 1188.39
     },
     {
       "date": "2026-12-26",

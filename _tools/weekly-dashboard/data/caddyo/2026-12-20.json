@@ -1,5 +1,5 @@
 {
-  "_source": "Flagship MCP (brand \"CaddyO\"). Totals/daily: amazon_get_sales_summary (sales = Amazon Ordered Product Sales); ads: amazon_get_ads_summary SP+SB+SD totals per week; products: amazon_get_sales_by_asin (+ amazon_get_ads_by_asin per-ASIN spend/ad sales). Total Sales = productSales. Sales not yet final for 2026-12-26. Ad days still within attribution window (not final). Pulled 2026-12-28.",
+  "_source": "Flagship MCP. Sales+Ads refreshed 2026-12-29.",
   "week": {
     "start": "2026-12-20",
     "end": "2026-12-26"
@@ -13,11 +13,11 @@
     "productSales": 2139.87,
     "salesTaxes": 0,
     "units": 66,
-    "ppcSpend": 734.52,
-    "ppcSales": 1231.17,
-    "ppcClicks": 535,
-    "ppcImpressions": 163459,
-    "ppcOrders": 36
+    "ppcSpend": 735.58,
+    "ppcSales": 1329.02,
+    "ppcClicks": 536,
+    "ppcImpressions": 163351,
+    "ppcOrders": 39
   },
   "prev": {
     "revenue": 4503.81,
